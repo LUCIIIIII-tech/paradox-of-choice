@@ -128,6 +128,17 @@
   "style": "bitter, hurt, slow"
  },
  {
+  "id": "s7b",
+  "shot": "edit",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "bitter, slow",
+  "text": "Paglabas mo, iyon na ang tingin sa'yo ng buong Pilipinas.",
+  "key": [
+   "Pilipinas."
+  ]
+ },
+ {
   "id": "r3",
   "shot": "hospital",
   "voice": "narrator",
@@ -162,6 +173,17 @@
   ]
  },
  {
+  "id": "s9b",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.4,
+  "style": "quiet, broken, almost whispering",
+  "text": "Nalaman mo lang... nang lumabas ka na.",
+  "key": [
+   "lumabas"
+  ]
+ },
+ {
   "id": "r4",
   "shot": "exit",
   "voice": "narrator",
@@ -185,6 +207,18 @@
   "style": "hopeful then crushed, bitter"
  },
  {
+  "id": "s10b",
+  "shot": "exit",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "hurt, tense",
+  "text": "Bawat post mo, may nagmumura. Bawat ngiti mo, plastik daw.",
+  "key": [
+   "nagmumura.",
+   "plastik"
+  ]
+ },
+ {
   "id": "s11",
   "shot": "fade",
   "voice": "narrator",
@@ -195,6 +229,17 @@
    "lahat."
   ],
   "style": "empty, quiet, resigned"
+ },
+ {
+  "id": "s11b",
+  "shot": "fade",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "empty, lonely, slow",
+  "text": "Ang mga kaibigang dumami... isa-isang nawala.",
+  "key": [
+   "nawala."
+  ]
  },
  {
   "id": "s12",
@@ -241,6 +286,18 @@
    "edit."
   ],
   "style": "quiet, sad, final"
+ },
+ {
+  "id": "s14b",
+  "shot": "counter",
+  "voice": "narrator",
+  "gap": 0.5,
+  "style": "heavy, slow, final",
+  "text": "Ang kapalit ng kasikatan... ang pagkatao mo.",
+  "key": [
+   "kasikatan...",
+   "pagkatao"
+  ]
  },
  {
   "id": "cta",
