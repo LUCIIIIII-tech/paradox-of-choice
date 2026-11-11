@@ -1,0 +1,166 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0e1a; }
+    #cm-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #cm-head { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700; color: #fff; text-shadow: 0 4px 24px #000; }
+    #cm-head .k { font-size: 44px; letter-spacing: .3em; color: #ff4b4b; display: block; }
+    #cm-head .n { font-size: 150px; line-height: 1; display: block; }
+    #cm-head .u { font-size: 48px; letter-spacing: .25em; display: block; }
+  </style>
+  <div id="root" data-composition-id="cams" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="cm-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="6.587" data-track-index="1">
+      <defs>
+        <linearGradient id="cm-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2440"/><stop offset="1" stop-color="#0c1022"/></linearGradient>
+        <radialGradient id="cm-spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#dfe8ff" stop-opacity=".35"/><stop offset="1" stop-color="#dfe8ff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="cm-r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3a3a" stop-opacity=".9"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+        <g id="cm-cam">
+          <rect x="-34" y="-22" width="68" height="44" rx="8" fill="#20263f" stroke="#05060b" stroke-width="4"/>
+          <circle cx="0" cy="0" r="15" fill="#05060b" stroke="#3a4570" stroke-width="3"/>
+          <circle cx="24" cy="-12" r="9" fill="url(#cm-r)"/><circle cx="24" cy="-12" r="4" fill="#ff4040"/>
+        </g>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#cm-wall)"/>
+      <rect x="0" y="1320" width="1080" height="600" fill="#080a14"/>
+      <path d="M 0 1320 L 1080 1320" stroke="#2c3866" stroke-width="3"/>
+      <ellipse cx="540" cy="1320" rx="420" ry="70" fill="url(#cm-spot)"/>
+      <path d="M 400 0 L 680 0 L 900 1330 L 180 1330 Z" fill="#cdd9ff" opacity=".05"/>
+      <g id="cm-cams"></g>
+      <g id="cm-me"><g transform="translate(540 1330) scale(1.2 1.2)">
+  <defs><pattern id="cm-me-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="cm-me-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="cm-me-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="cm-me-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="cm-me-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#cm-me-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="cm-me-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="cm-me-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#cm-me-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="cm-me-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="cm-me-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="cm-me-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="cm-me-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="cm-me-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="cm-me-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="cm-me-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="cm-me-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="cm-me-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="cm-me-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="cm-me-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="cm-me-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+      <!-- three places with a red light: bed, mirror, bathroom door -->
+      <g id="cm-p0" opacity="0"><rect x="60" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <rect x="90" y="680" width="240" height="70" rx="10" fill="#c9cbe0"/><rect x="90" y="650" width="70" height="40" rx="10" fill="#f0f0f6"/>
+        <text x="210" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">KAMA</text>
+        <use href="#cm-cam" x="320" y="600"/></g>
+      <g id="cm-p1" opacity="0"><rect x="390" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <ellipse cx="540" cy="700" rx="70" ry="85" fill="#7f97c9" stroke="#c7d3f0" stroke-width="6"/>
+        <text x="540" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">SALAMIN</text>
+        <use href="#cm-cam" x="650" y="600"/></g>
+      <g id="cm-p2" opacity="0"><rect x="720" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <rect x="820" y="640" width="100" height="140" fill="#3a4466" stroke="#c7d3f0" stroke-width="5"/><circle cx="905" cy="712" r="6" fill="#c7d3f0"/>
+        <text x="870" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">BANYO</text>
+        <use href="#cm-cam" x="980" y="600"/></g>
+    </svg>
+    <div id="cm-head" class="clip" data-start="0" data-duration="6.587" data-track-index="2">
+      <span class="k">DAHILAN #1</span><span class="n" id="cm-n">0</span><span class="u">CAMERA</span>
+    </div>
+    <div class="fx-vig"></div><div class="fx-grain" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>&quot;)"></div><style>.fx-vig{position:absolute;inset:0;pointer-events:none;z-index:40;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}.fx-grain{position:absolute;inset:-40px;pointer-events:none;z-index:41;opacity:.13;mix-blend-mode:overlay}</style>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+const MOUTHS = ['smile', 'flat', 'sad', 'open', 'forced', 'cry'];
+const MOODS = {
+  happy:   { m: 'smile',  bl: [0, -6, -8],   br: [0, -6, 8],   blush: .35 },
+  neutral: { m: 'flat',   bl: [0, 0, 0],     br: [0, 0, 0],    blush: 0 },
+  sad:     { m: 'sad',    bl: [0, -2, 16],   br: [0, -2, -16], blush: 0 },
+  cry:     { m: 'cry',    bl: [0, -6, 22],   br: [0, -6, -22], blush: .25 },
+  shock:   { m: 'open',   bl: [0, -16, 0],   br: [0, -16, 0],  blush: 0 },
+  forced:  { m: 'forced', bl: [0, -4, 12],   br: [0, -4, -12], blush: 0 },
+};
+// set a mood at time t (a 0.18 s change); brows turn about their inner ends
+function face(tl, id, mood, t, d = 0.18) {
+  const M = MOODS[mood];
+  MOUTHS.forEach(k => tl.to(`#${id}-m-${k}`, { opacity: k === M.m ? 1 : 0, duration: d * .6 }, t));
+  tl.to(`#${id}-brow-l`, { y: M.bl[1], rotation: M.bl[2], svgOrigin: '-14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-brow-r`, { y: M.br[1], rotation: M.br[2], svgOrigin: '14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-blush`, { opacity: M.blush, duration: d }, t);
+}
+function blink(tl, id, t) {
+  tl.to(`#${id}-eyes`, { scaleY: .1, svgOrigin: '0 -372', duration: .06 }, t);
+  tl.to(`#${id}-eyes`, { scaleY: 1, svgOrigin: '0 -372', duration: .08 }, t + .07);
+}
+// tears roll down from t for n seconds, every 0.9 s
+function tears(tl, id, t, n, side = 'lr') {
+  for (let k = 0; k < Math.max(1, Math.floor(n / .9)); k++) {
+    [...side].forEach((sd, j) => {
+      const s = t + k * .9 + j * .35, sel = `#${id}-tear-${sd}`;
+      tl.fromTo(sel, { y: 0, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .1 }, { y: 70, opacity: 0, duration: .7, ease: 'power1.in' }] }, s);
+    });
+  }
+}
+// small idle breathing for the whole body (finite repeats)
+function breathe(tl, id, dur, amt = .012) {
+  const n = Math.max(1, Math.floor(dur / 2.4));
+  tl.fromTo(`#${id}-body`, { scaleY: 1 }, { scaleY: 1 + amt, svgOrigin: '0 -144', duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, 0);
+}
+
+    const D = 6.587, KAMA = 3.747, SAL = 4.457, BAN = 5.979, CAM = 1.684;
+    // 47 cameras placed by a seeded hash, all around the edges of the frame
+    const g = document.getElementById("cm-cams"), NS = "http://www.w3.org/2000/svg";
+    const rnd = i => { const h = Math.sin(i * 91.17 + 7.3) * 43758.5453; return h - Math.floor(h); };
+    const cams = [];
+    for (let i = 0; i < 47; i++) {
+      let x, y; const side = i % 4, u = rnd(i);
+      if (side === 0) { x = 60 + u * 960; y = 520 + rnd(i + 99) * 60; }
+      else if (side === 1) { x = 50 + rnd(i + 5) * 120; y = 600 + u * 700; }
+      else if (side === 2) { x = 910 + rnd(i + 5) * 120; y = 600 + u * 700; }
+      else { x = 80 + u * 920; y = 860 + rnd(i + 3) * 380; if (x > 380 && x < 700) x = x < 540 ? 300 : 780; }
+      const c = document.createElementNS(NS, "use"); c.setAttribute("href", "#cm-cam");
+      c.setAttribute("x", x.toFixed(1)); c.setAttribute("y", y.toFixed(1)); c.setAttribute("id", "cm-c" + i); c.setAttribute("opacity", "0");
+      g.appendChild(c); cams.push(c);
+    }
+    breathe(tl, "cm-me", D);
+    face(tl, "cm-me", "neutral", 0);
+    const t0 = 0.6, step = Math.max(.03, (CAM - t0) / 47);
+    const counter = { v: 0 };
+    tl.fromTo(counter, { v: 0 }, { v: 47, duration: CAM - t0 + .15, ease: "power1.in", onUpdate: () => { document.getElementById("cm-n").textContent = Math.round(counter.v); } }, t0);
+    cams.forEach((c, i) => tl.fromTo(c, { opacity: 0, scale: .2, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: .15, ease: "back.out(3)" }, t0 + i * step));
+    face(tl, "cm-me", "shock", t0 + 1.0);
+    tl.fromTo("#cm-me-head", { x: 0 }, { keyframes: [{ x: -14, duration: .3 }, { x: 14, duration: .4 }, { x: 0, duration: .3 }], svgOrigin: "0 -300" }, t0 + 1.2);
+    tl.fromTo("#cm-head .n", { scale: 1 }, { keyframes: [{ scale: 1.25, duration: .1 }, { scale: 1, duration: .25 }] }, CAM);
+    // the three places
+    [["#cm-p0", KAMA], ["#cm-p1", SAL], ["#cm-p2", BAN]].forEach(([s, t]) => tl.fromTo(s, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .25, ease: "back.out(2)" }, t - .05));
+    face(tl, "cm-me", "sad", KAMA);
+    // shrinking into yourself: arms in, a small step back
+    tl.fromTo("#cm-me", { scale: 1 }, { scale: .94, transformOrigin: "50% 100%", duration: D - KAMA, ease: "power1.out" }, KAMA);
+    tl.fromTo("#cm-me-arm-l", { rotation: 0, svgOrigin: "-36 -284" }, { rotation: -28, svgOrigin: "-36 -284", duration: .4 }, BAN);
+    tl.fromTo("#cm-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: 28, svgOrigin: "36 -284", duration: .4 }, BAN);
+    
+  (function(){ const g = document.querySelectorAll('.fx-grain'); const n = Math.floor(6.587 * 12);
+    const k = []; for (let i = 0; i < n; i++) { const h = Math.sin(i * 12.9898) * 43758.5453; const r = h - Math.floor(h);
+      k.push({ x: Math.round((r - .5) * 60), y: Math.round(((r * 7.3) % 1 - .5) * 60), duration: 1 / 12, ease: 'steps(1)' }); }
+    if (g.length && k.length) tl.fromTo(g, { x: 0, y: 0 }, { keyframes: k }, 0); })();
+
+    window.__timelines["cams"] = tl;
+  </script>
+</template>

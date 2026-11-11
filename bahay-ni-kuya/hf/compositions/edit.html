@@ -1,0 +1,290 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0c0e16; }
+    #ed-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #ed-day { position: absolute; left: 0; right: 0; top: 178px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700; color: #fff; text-shadow: 0 4px 24px #000; }
+    #ed-day .k { font-size: 44px; letter-spacing: .3em; color: #ff4b4b; display: block; }
+    #ed-day .n { font-size: 84px; line-height: 1; letter-spacing: .06em; display: block; }
+  </style>
+  <div id="root" data-composition-id="edit" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="ed-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="13.174" data-track-index="1">
+      <defs>
+        <clipPath id="ed-mon"><rect x="90" y="430" width="900" height="560" rx="10"/></clipPath>
+        <linearGradient id="ed-kitchen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8b878"/><stop offset="1" stop-color="#9b6a3a"/></linearGradient>
+        <linearGradient id="ed-yard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc2e8"/><stop offset="1" stop-color="#5e9a5a"/></linearGradient>
+        <linearGradient id="ed-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2244"/><stop offset="1" stop-color="#0a0d1c"/></linearGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="#0c0e16"/>
+      <g transform="translate(54 -20) scale(.9)">
+      <!-- the editing desk: a monitor, a timeline, a cursor -->
+      <rect x="70" y="410" width="940" height="600" rx="18" fill="#05060a" stroke="#2a2f45" stroke-width="6"/>
+      <g clip-path="url(#ed-mon)">
+        <!-- clip A: cooking -->
+        <g id="ed-ca"><rect x="90" y="430" width="900" height="560" fill="url(#ed-kitchen)"/>
+          <rect x="560" y="760" width="360" height="40" fill="#5a3a22"/><ellipse cx="740" cy="740" rx="110" ry="26" fill="#2a2a30" stroke="#0a0b12" stroke-width="5"/>
+          <path d="M 700 700 Q 690 650 712 610 M 760 700 Q 772 640 750 600" stroke="#fff" stroke-width="6" fill="none" opacity=".6"/>
+          <g id="ed-a"><g transform="translate(400 1000) scale(0.95 0.95)">
+  <defs><pattern id="ed-a-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="ed-a-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="ed-a-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="ed-a-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ed-a-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ed-a-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="ed-a-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="ed-a-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#ed-a-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="ed-a-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="ed-a-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="ed-a-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-a-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-a-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="ed-a-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="ed-a-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="ed-a-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="ed-a-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-a-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-a-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="ed-a-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g></g>
+        <!-- clip B: helping a housemate carry a box -->
+        <g id="ed-cb" opacity="0"><rect x="90" y="430" width="900" height="560" fill="url(#ed-yard)"/>
+          <g id="ed-b"><g transform="translate(360 1000) scale(0.95 0.95)">
+  <defs><pattern id="ed-b-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="ed-b-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="ed-b-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="ed-b-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ed-b-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ed-b-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="ed-b-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="ed-b-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#ed-b-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="ed-b-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="ed-b-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="ed-b-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-b-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-b-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="ed-b-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="ed-b-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="ed-b-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="ed-b-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-b-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-b-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="ed-b-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+          <g id="ed-b2"><g transform="translate(720 1000) scale(0.95 0.95)">
+  <defs><pattern id="ed-b2-pat" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#7a3fa8"/><circle cx="6" cy="6" r="3.4" fill="#f2efe6" opacity=".85"/><circle cx="17" cy="17" r="3.4" fill="#f2efe6" opacity=".85"/></pattern>
+    <clipPath id="ed-b2-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="ed-b2-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="ed-b2-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#e0b48e" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ed-b2-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ed-b2-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="ed-b2-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#e0b48e" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#a97e5e"/>
+  <g id="ed-b2-head">
+    <circle cx="0" cy="-372" r="78" fill="#e0b48e"/>
+    <g clip-path="url(#ed-b2-headclip)"><circle cx="-34" cy="-372" r="86" fill="#a97e5e" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="ed-b2-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -86 -300 C -98 -420 -50 -468 0 -466 C 50 -468 98 -420 86 -300 L 64 -300 C 74 -380 50 -414 0 -416 C -50 -414 -74 -380 -64 -300 Z" fill="#3a2416" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="ed-b2-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="ed-b2-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-b2-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-b2-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="ed-b2-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="ed-b2-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="ed-b2-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="ed-b2-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-b2-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-b2-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="ed-b2-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+          <rect x="430" y="760" width="220" height="130" fill="#b88a52" stroke="#0a0b12" stroke-width="6"/></g>
+        <!-- clip C: the one night you cried -->
+        <g id="ed-cc" opacity="0"><rect x="90" y="430" width="900" height="560" fill="url(#ed-night)"/>
+          <g id="ed-c"><g transform="translate(540 1060) scale(1.1 1.1)">
+  <defs><pattern id="ed-c-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="ed-c-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="ed-c-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="ed-c-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ed-c-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ed-c-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="ed-c-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="ed-c-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#ed-c-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="ed-c-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="ed-c-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="ed-c-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-c-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="ed-c-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="ed-c-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="ed-c-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="ed-c-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="ed-c-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-c-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="ed-c-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="ed-c-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+          <g id="ed-chyron" opacity="0"><rect x="90" y="880" width="900" height="110" fill="#d62b2b"/>
+            <text x="540" y="958" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="72" fill="#fff" letter-spacing="4">DRAMA QUEEN?!</text></g>
+        </g>
+        <rect x="900" y="450" width="70" height="34" rx="6" fill="#d62b2b"/><text x="935" y="476" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="24" fill="#fff">REC</text>
+      </g>
+      <!-- timeline track -->
+      <rect x="70" y="1050" width="940" height="160" rx="12" fill="#151827" stroke="#2a2f45" stroke-width="4"/>
+      <g id="ed-clips"></g>
+      <rect id="ed-redclip" x="610" y="1080" width="70" height="100" rx="6" fill="#d62b2b" stroke="#ffb3b3" stroke-width="3"/>
+      <rect id="ed-head" x="96" y="1062" width="5" height="136" fill="#fff"/>
+      <!-- a pointer that does the cutting -->
+      <path id="ed-cursor" d="M 0 0 L 0 46 L 12 34 L 22 56 L 30 52 L 20 31 L 37 31 Z" fill="#fff" stroke="#05060b" stroke-width="3" transform="translate(860 1280)"/>
+      </g>
+    </svg>
+    <div id="ed-day" class="clip" data-start="0" data-duration="13.174" data-track-index="2"><span class="k">DAHILAN #2</span><span class="n">ARAW <span id="ed-n">1</span></span></div>
+    <div class="fx-vig"></div><div class="fx-grain" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>&quot;)"></div><style>.fx-vig{position:absolute;inset:0;pointer-events:none;z-index:40;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}.fx-grain{position:absolute;inset:-40px;pointer-events:none;z-index:41;opacity:.13;mix-blend-mode:overlay}</style>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+const MOUTHS = ['smile', 'flat', 'sad', 'open', 'forced', 'cry'];
+const MOODS = {
+  happy:   { m: 'smile',  bl: [0, -6, -8],   br: [0, -6, 8],   blush: .35 },
+  neutral: { m: 'flat',   bl: [0, 0, 0],     br: [0, 0, 0],    blush: 0 },
+  sad:     { m: 'sad',    bl: [0, -2, 16],   br: [0, -2, -16], blush: 0 },
+  cry:     { m: 'cry',    bl: [0, -6, 22],   br: [0, -6, -22], blush: .25 },
+  shock:   { m: 'open',   bl: [0, -16, 0],   br: [0, -16, 0],  blush: 0 },
+  forced:  { m: 'forced', bl: [0, -4, 12],   br: [0, -4, -12], blush: 0 },
+};
+// set a mood at time t (a 0.18 s change); brows turn about their inner ends
+function face(tl, id, mood, t, d = 0.18) {
+  const M = MOODS[mood];
+  MOUTHS.forEach(k => tl.to(`#${id}-m-${k}`, { opacity: k === M.m ? 1 : 0, duration: d * .6 }, t));
+  tl.to(`#${id}-brow-l`, { y: M.bl[1], rotation: M.bl[2], svgOrigin: '-14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-brow-r`, { y: M.br[1], rotation: M.br[2], svgOrigin: '14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-blush`, { opacity: M.blush, duration: d }, t);
+}
+function blink(tl, id, t) {
+  tl.to(`#${id}-eyes`, { scaleY: .1, svgOrigin: '0 -372', duration: .06 }, t);
+  tl.to(`#${id}-eyes`, { scaleY: 1, svgOrigin: '0 -372', duration: .08 }, t + .07);
+}
+// tears roll down from t for n seconds, every 0.9 s
+function tears(tl, id, t, n, side = 'lr') {
+  for (let k = 0; k < Math.max(1, Math.floor(n / .9)); k++) {
+    [...side].forEach((sd, j) => {
+      const s = t + k * .9 + j * .35, sel = `#${id}-tear-${sd}`;
+      tl.fromTo(sel, { y: 0, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .1 }, { y: 70, opacity: 0, duration: .7, ease: 'power1.in' }] }, s);
+    });
+  }
+}
+// small idle breathing for the whole body (finite repeats)
+function breathe(tl, id, dur, amt = .012) {
+  const n = Math.max(1, Math.floor(dur / 2.4));
+  tl.fromTo(`#${id}-body`, { scaleY: 1 }, { scaleY: 1 + amt, svgOrigin: '0 -144', duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, 0);
+}
+
+    const D = 13.174, S6 = 4.848, LUTO = 6.975, TULONG = 7.825, S7 = 8.961, IYAK = 10.295, PALABAS = 11.896;
+    // the timeline fills with green clips, the playhead walks
+    const g = document.getElementById("ed-clips"), NS = "http://www.w3.org/2000/svg", greens = [];
+    for (let i = 0; i < 12; i++) {
+      const x = 90 + i * 76; if (x > 590 && x < 690) continue;
+      const r = document.createElementNS(NS, "rect");
+      ["x", "y", "width", "height", "rx"].forEach((a, j) => r.setAttribute(a, [x, 1080, 66, 100, 6][j]));
+      r.setAttribute("fill", "#2f9a5a"); r.setAttribute("stroke", "#9be3b6"); r.setAttribute("stroke-width", "3"); r.setAttribute("id", "ed-g" + i);
+      g.appendChild(r); greens.push(r);
+    }
+    tl.fromTo("#ed-head", { x: 0 }, { x: 860, duration: PALABAS, ease: "none" }, 0);
+    face(tl, "ed-a", "happy", 0); face(tl, "ed-b", "happy", 0); face(tl, "ed-b2", "happy", 0); face(tl, "ed-c", "cry", 0);
+    breathe(tl, "ed-a", D); breathe(tl, "ed-c", D);
+    tears(tl, "ed-c", IYAK - .4, D - IYAK + .4);
+    // the day counter: 1 -> 100 across the kind days
+    const day = { v: 1 };
+    tl.fromTo(day, { v: 1 }, { v: 100, duration: Math.max(.5, S7 - S6), ease: "power1.inOut", onUpdate: () => { document.getElementById("ed-n").textContent = Math.round(day.v); } }, S6);
+    // kind moments: cooking (stirring), then helping
+    tl.fromTo("#ed-a-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { keyframes: [{ rotation: -50, duration: .25 }, { rotation: -20, duration: .25 }, { rotation: -50, duration: .25 }, { rotation: -20, duration: .25 }], svgOrigin: "36 -284" }, S6);
+    tl.fromTo("#ed-cb", { opacity: 0 }, { opacity: 1, duration: .08 }, TULONG - .2);
+    tl.fromTo("#ed-cc", { opacity: 0 }, { opacity: 1, duration: .08 }, IYAK - .3);
+    tl.fromTo("#ed-day", { opacity: 1 }, { opacity: 0, duration: .3 }, IYAK - .3);
+    // the edit: the cursor walks over every green clip and deletes it; only the red one stays
+    tl.fromTo("#ed-cursor", { x: 0, y: 0 }, { x: -700, y: -150, duration: .3, ease: "power2.out" }, IYAK + .1);
+    greens.forEach((r, i) => {
+      const t = IYAK + .45 + i * Math.min(.14, (PALABAS - IYAK - .3) / greens.length);
+      tl.to("#ed-cursor", { x: -790 + (parseFloat(r.getAttribute("x")) - 90), y: -150, duration: .08 }, t - .08);
+      tl.fromTo(r, { opacity: 1, scaleY: 1, transformOrigin: "50% 50%" }, { opacity: 0, scaleY: 0, transformOrigin: "50% 50%", duration: .1 }, t);
+    });
+    tl.fromTo("#ed-redclip", { scale: 1, transformOrigin: "50% 50%" }, { keyframes: [{ scale: 1.25, duration: .12 }, { scale: 1.1, duration: .3 }] }, PALABAS);
+    tl.fromTo("#ed-chyron", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .25, ease: "back.out(2)" }, PALABAS + .1);
+    
+  (function(){ const g = document.querySelectorAll('.fx-grain'); const n = Math.floor(13.174 * 12);
+    const k = []; for (let i = 0; i < n; i++) { const h = Math.sin(i * 12.9898) * 43758.5453; const r = h - Math.floor(h);
+      k.push({ x: Math.round((r - .5) * 60), y: Math.round(((r * 7.3) % 1 - .5) * 60), duration: 1 / 12, ease: 'steps(1)' }); }
+    if (g.length && k.length) tl.fromTo(g, { x: 0, y: 0 }, { keyframes: k }, 0); })();
+
+    window.__timelines["edit"] = tl;
+  </script>
+</template>

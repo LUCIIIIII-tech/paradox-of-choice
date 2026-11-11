@@ -1,0 +1,238 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2a1b14; }
+    #fa-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="family" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="fa-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="4.913" data-track-index="1">
+      <defs>
+        <linearGradient id="fa-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a2a"/><stop offset="1" stop-color="#2e1d15"/></linearGradient>
+        <radialGradient id="fa-tvglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#9fd0ff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="fa-lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".7"/><stop offset="1" stop-color="#ff9a40" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="fa-world">
+        <rect width="1080" height="1920" fill="url(#fa-wall)"/>
+        <rect x="0" y="1260" width="1080" height="660" fill="#24170f"/>
+        <path d="M 0 1260 L 1080 1260" stroke="#7a5238" stroke-width="4"/>
+        <!-- a wall with family photos and a lamp -->
+        <rect x="90" y="520" width="150" height="190" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="108" y="538" width="114" height="154" fill="#7d6a58"/>
+        <rect x="840" y="560" width="140" height="170" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="856" y="576" width="108" height="138" fill="#8a7460"/>
+        <circle cx="160" cy="980" r="320" fill="url(#fa-lamp)"/>
+        <!-- the TV with you on it -->
+        <circle cx="540" cy="560" r="430" fill="url(#fa-tvglow)" id="fa-glow"/>
+        <rect x="330" y="380" width="420" height="270" rx="14" fill="#0b0c12" stroke="#1a1b22" stroke-width="10"/>
+        <g id="fa-screen">
+          <rect x="345" y="395" width="390" height="240" fill="#4a7dc4"/>
+          <circle cx="540" cy="500" r="60" fill="#c08a63" stroke="#0a0b12" stroke-width="4"/>
+          <path d="M 482 492 C 482 430 598 430 598 492 C 584 462 496 462 482 492 Z" fill="#15141b"/>
+          <circle cx="520" cy="500" r="7" fill="#0a0b12"/><circle cx="560" cy="500" r="7" fill="#0a0b12"/>
+          <path d="M 516 528 Q 540 548 564 528" stroke="#0a0b12" stroke-width="5" fill="none"/>
+          <rect x="345" y="590" width="390" height="45" fill="#d62b2b"/>
+          <text x="540" y="624" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="30" fill="#fff" letter-spacing="2">BAGONG HOUSEMATE!</text>
+        </g>
+        <rect x="430" y="650" width="220" height="20" fill="#14100c"/>
+        <!-- the sofa -->
+        <path d="M 60 1290 L 60 1150 Q 60 1100 110 1100 L 970 1100 Q 1020 1100 1020 1150 L 1020 1290 Z" fill="#6b2f2a" stroke="#1a0f09" stroke-width="6"/>
+        <g id="fa-tatay"><g transform="translate(250 1260) scale(0.98 0.98)">
+  <defs><pattern id="fa-tatay-pat" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#2f5d3a"/><rect x="0" y="12" width="30" height="6" fill="#000" opacity=".2"/><rect x="12" y="0" width="6" height="30" fill="#000" opacity=".2"/><rect x="0" y="26" width="30" height="2" fill="#fff" opacity=".18"/></pattern>
+    <clipPath id="fa-tatay-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="fa-tatay-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="fa-tatay-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="fa-tatay-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#fa-tatay-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="fa-tatay-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="fa-tatay-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#fa-tatay-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="fa-tatay-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="fa-tatay-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="fa-tatay-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-tatay-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-tatay-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="fa-tatay-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="fa-tatay-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="fa-tatay-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="fa-tatay-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-tatay-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-tatay-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="fa-tatay-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+        <g id="fa-nanay"><g transform="translate(540 1270) scale(1.04 1.04)">
+  <defs><pattern id="fa-nanay-pat" width="22" height="22" patternUnits="userSpaceOnUse"><rect width="22" height="22" fill="#a83a5a"/><circle cx="6" cy="6" r="3.4" fill="#f2efe6" opacity=".85"/><circle cx="17" cy="17" r="3.4" fill="#f2efe6" opacity=".85"/></pattern>
+    <clipPath id="fa-nanay-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="fa-nanay-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="fa-nanay-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="fa-nanay-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#fa-nanay-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="fa-nanay-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="fa-nanay-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#fa-nanay-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="fa-nanay-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <circle cx="0" cy="-458" r="26" fill="#2a2730" stroke="#0a0b12" stroke-width="5"/><path d="M -81 -366 C -86 -448 -30 -462 0 -460 C 34 -462 86 -448 81 -366 C 74 -410 30 -428 0 -424 C -30 -428 -74 -410 -81 -366 Z" fill="#2a2730" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/><path d="M -40 -430 Q 0 -446 40 -430" stroke="#b9b6c4" stroke-width="3" fill="none" opacity=".7"/>
+    <g id="fa-nanay-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="fa-nanay-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-nanay-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-nanay-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="fa-nanay-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="fa-nanay-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="fa-nanay-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="fa-nanay-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-nanay-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-nanay-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="fa-nanay-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+        <g id="fa-bunso"><g transform="translate(820 1270) scale(0.78 0.78)">
+  <defs><pattern id="fa-bunso-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#d9a03a"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="fa-bunso-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="fa-bunso-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="fa-bunso-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="fa-bunso-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#fa-bunso-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="fa-bunso-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="fa-bunso-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#fa-bunso-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="fa-bunso-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="fa-bunso-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="fa-bunso-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-bunso-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="fa-bunso-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="fa-bunso-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="fa-bunso-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="fa-bunso-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="fa-bunso-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-bunso-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="fa-bunso-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="fa-bunso-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+      </g>
+      <!-- the warmth drains out on "Pero" -->
+      <rect id="fa-cold" width="1080" height="1920" fill="#0d1a33" opacity="0" style="mix-blend-mode:multiply"/>
+      <rect id="fa-cold2" width="1080" height="1920" fill="#1c2b55" opacity="0" style="mix-blend-mode:color"/>
+    </svg>
+    <div class="fx-vig"></div><div class="fx-grain" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>&quot;)"></div><style>.fx-vig{position:absolute;inset:0;pointer-events:none;z-index:40;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}.fx-grain{position:absolute;inset:-40px;pointer-events:none;z-index:41;opacity:.13;mix-blend-mode:overlay}</style>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+const MOUTHS = ['smile', 'flat', 'sad', 'open', 'forced', 'cry'];
+const MOODS = {
+  happy:   { m: 'smile',  bl: [0, -6, -8],   br: [0, -6, 8],   blush: .35 },
+  neutral: { m: 'flat',   bl: [0, 0, 0],     br: [0, 0, 0],    blush: 0 },
+  sad:     { m: 'sad',    bl: [0, -2, 16],   br: [0, -2, -16], blush: 0 },
+  cry:     { m: 'cry',    bl: [0, -6, 22],   br: [0, -6, -22], blush: .25 },
+  shock:   { m: 'open',   bl: [0, -16, 0],   br: [0, -16, 0],  blush: 0 },
+  forced:  { m: 'forced', bl: [0, -4, 12],   br: [0, -4, -12], blush: 0 },
+};
+// set a mood at time t (a 0.18 s change); brows turn about their inner ends
+function face(tl, id, mood, t, d = 0.18) {
+  const M = MOODS[mood];
+  MOUTHS.forEach(k => tl.to(`#${id}-m-${k}`, { opacity: k === M.m ? 1 : 0, duration: d * .6 }, t));
+  tl.to(`#${id}-brow-l`, { y: M.bl[1], rotation: M.bl[2], svgOrigin: '-14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-brow-r`, { y: M.br[1], rotation: M.br[2], svgOrigin: '14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-blush`, { opacity: M.blush, duration: d }, t);
+}
+function blink(tl, id, t) {
+  tl.to(`#${id}-eyes`, { scaleY: .1, svgOrigin: '0 -372', duration: .06 }, t);
+  tl.to(`#${id}-eyes`, { scaleY: 1, svgOrigin: '0 -372', duration: .08 }, t + .07);
+}
+// tears roll down from t for n seconds, every 0.9 s
+function tears(tl, id, t, n, side = 'lr') {
+  for (let k = 0; k < Math.max(1, Math.floor(n / .9)); k++) {
+    [...side].forEach((sd, j) => {
+      const s = t + k * .9 + j * .35, sel = `#${id}-tear-${sd}`;
+      tl.fromTo(sel, { y: 0, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .1 }, { y: 70, opacity: 0, duration: .7, ease: 'power1.in' }] }, s);
+    });
+  }
+}
+// small idle breathing for the whole body (finite repeats)
+function breathe(tl, id, dur, amt = .012) {
+  const n = Math.max(1, Math.floor(dur / 2.4));
+  tl.fromTo(`#${id}-body`, { scaleY: 1 }, { scaleY: 1 + amt, svgOrigin: '0 -144', duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, 0);
+}
+
+    const D = 4.913, PERO = 2.005;
+    ["fa-tatay", "fa-nanay", "fa-bunso"].forEach(id => { breathe(tl, id, D); face(tl, id, "happy", 0); });
+    face(tl, "fa-nanay", "cry", 0.1);
+    tears(tl, "fa-nanay", 0.3, PERO - 0.3);
+    // jumping for joy (bunso jumps the most), arms up
+    const jump = (id, h, t) => tl.fromTo("#" + id, { y: 0 }, { keyframes: [{ y: -h, duration: .2, ease: "power2.out" }, { y: 0, duration: .22, ease: "power2.in" }] }, t);
+    for (let t = 0.1; t < PERO - 0.4; t += 0.5) { jump("fa-bunso", 70, t); }
+    for (let t = 0.25; t < PERO - 0.5; t += 0.75) { jump("fa-tatay", 28, t); }
+    ["fa-tatay", "fa-bunso"].forEach(id => {
+      tl.fromTo(`#${id}-arm-l`, { rotation: 0, svgOrigin: "-36 -284" }, { rotation: 150, svgOrigin: "-36 -284", duration: .3, ease: "back.out(2)" }, .1);
+      tl.fromTo(`#${id}-arm-r`, { rotation: 0, svgOrigin: "36 -284" }, { rotation: -150, svgOrigin: "36 -284", duration: .3, ease: "back.out(2)" }, .1);
+    });
+    tl.fromTo("#fa-nanay-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -95, svgOrigin: "36 -284", duration: .3 }, .2);
+    tl.fromTo("#fa-glow", { opacity: .8 }, { keyframes: [{ opacity: 1, duration: .3 }, { opacity: .7, duration: .3 }, { opacity: 1, duration: .3 }, { opacity: .8, duration: .3 }] }, 0);
+    // "Pero walang nagsabi sa'yo ng totoo": freeze, cold, push toward the TV
+    ["fa-tatay", "fa-bunso"].forEach(id => {
+      tl.to(`#${id}-arm-l`, { rotation: 0, svgOrigin: "-36 -284", duration: .5, ease: "power2.inOut" }, PERO);
+      tl.to(`#${id}-arm-r`, { rotation: 0, svgOrigin: "36 -284", duration: .5, ease: "power2.inOut" }, PERO);
+      face(tl, id, "neutral", PERO + 0.2);
+    });
+    face(tl, "fa-nanay", "sad", PERO + 0.3);
+    tl.to("#fa-nanay-arm-r", { rotation: 0, svgOrigin: "36 -284", duration: .5 }, PERO);
+    tl.fromTo("#fa-cold", { opacity: 0 }, { opacity: .75, duration: 1.2, ease: "power2.inOut" }, PERO);
+    tl.fromTo("#fa-cold2", { opacity: 0 }, { opacity: .55, duration: 1.2, ease: "power2.inOut" }, PERO);
+    tl.fromTo("#fa-world", { scale: 1, svgOrigin: "540 560" }, { scale: 1.12, svgOrigin: "540 560", duration: D - PERO, ease: "power1.inOut" }, PERO);
+    
+  (function(){ const g = document.querySelectorAll('.fx-grain'); const n = Math.floor(4.913 * 12);
+    const k = []; for (let i = 0; i < n; i++) { const h = Math.sin(i * 12.9898) * 43758.5453; const r = h - Math.floor(h);
+      k.push({ x: Math.round((r - .5) * 60), y: Math.round(((r * 7.3) % 1 - .5) * 60), duration: 1 / 12, ease: 'steps(1)' }); }
+    if (g.length && k.length) tl.fromTo(g, { x: 0, y: 0 }, { keyframes: k }, 0); })();
+
+    window.__timelines["family"] = tl;
+  </script>
+</template>

@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0b0e1a; }
+    #cm-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #cm-head { position: absolute; left: 0; right: 0; top: 200px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700; color: #fff; text-shadow: 0 4px 24px #000; }
+    #cm-head .k { font-size: 44px; letter-spacing: .3em; color: #ff4b4b; display: block; }
+    #cm-head .n { font-size: 150px; line-height: 1; display: block; }
+    #cm-head .u { font-size: 48px; letter-spacing: .25em; display: block; }
+  </style>
+  <div id="root" data-composition-id="cams" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="cm-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <linearGradient id="cm-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2440"/><stop offset="1" stop-color="#0c1022"/></linearGradient>
+        <radialGradient id="cm-spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#dfe8ff" stop-opacity=".35"/><stop offset="1" stop-color="#dfe8ff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="cm-r" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3a3a" stop-opacity=".9"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+        <g id="cm-cam">
+          <rect x="-34" y="-22" width="68" height="44" rx="8" fill="#20263f" stroke="#05060b" stroke-width="4"/>
+          <circle cx="0" cy="0" r="15" fill="#05060b" stroke="#3a4570" stroke-width="3"/>
+          <circle cx="24" cy="-12" r="9" fill="url(#cm-r)"/><circle cx="24" cy="-12" r="4" fill="#ff4040"/>
+        </g>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#cm-wall)"/>
+      <rect x="0" y="1320" width="1080" height="600" fill="#080a14"/>
+      <path d="M 0 1320 L 1080 1320" stroke="#2c3866" stroke-width="3"/>
+      <ellipse cx="540" cy="1320" rx="420" ry="70" fill="url(#cm-spot)"/>
+      <path d="M 400 0 L 680 0 L 900 1330 L 180 1330 Z" fill="#cdd9ff" opacity=".05"/>
+      <g id="cm-cams"></g>
+      {{PERSON:{"id":"cm-me","x":540,"y":1330,"s":1.2,"shirt":"#3f6aa8","pattern":"stripes"}}}
+      <!-- three places with a red light: bed, mirror, bathroom door -->
+      <g id="cm-p0" opacity="0"><rect x="60" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <rect x="90" y="680" width="240" height="70" rx="10" fill="#c9cbe0"/><rect x="90" y="650" width="70" height="40" rx="10" fill="#f0f0f6"/>
+        <text x="210" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">KAMA</text>
+        <use href="#cm-cam" x="320" y="600"/></g>
+      <g id="cm-p1" opacity="0"><rect x="390" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <ellipse cx="540" cy="700" rx="70" ry="85" fill="#7f97c9" stroke="#c7d3f0" stroke-width="6"/>
+        <text x="540" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">SALAMIN</text>
+        <use href="#cm-cam" x="650" y="600"/></g>
+      <g id="cm-p2" opacity="0"><rect x="720" y="560" width="300" height="230" rx="16" fill="#141a30" stroke="#ff4040" stroke-width="5"/>
+        <rect x="820" y="640" width="100" height="140" fill="#3a4466" stroke="#c7d3f0" stroke-width="5"/><circle cx="905" cy="712" r="6" fill="#c7d3f0"/>
+        <text x="870" y="620" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">BANYO</text>
+        <use href="#cm-cam" x="980" y="600"/></g>
+    </svg>
+    <div id="cm-head" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2">
+      <span class="k">DAHILAN #1</span><span class="n" id="cm-n">0</span><span class="u">CAMERA</span>
+    </div>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, KAMA = {{CUE:s4:1}}, SAL = {{CUE:s4:3}}, BAN = {{CUE:s4:6}}, CAM = {{CUE:r1:3}};
+    // 47 cameras placed by a seeded hash, all around the edges of the frame
+    const g = document.getElementById("cm-cams"), NS = "http://www.w3.org/2000/svg";
+    const rnd = i => { const h = Math.sin(i * 91.17 + 7.3) * 43758.5453; return h - Math.floor(h); };
+    const cams = [];
+    for (let i = 0; i < 47; i++) {
+      let x, y; const side = i % 4, u = rnd(i);
+      if (side === 0) { x = 60 + u * 960; y = 520 + rnd(i + 99) * 60; }
+      else if (side === 1) { x = 50 + rnd(i + 5) * 120; y = 600 + u * 700; }
+      else if (side === 2) { x = 910 + rnd(i + 5) * 120; y = 600 + u * 700; }
+      else { x = 80 + u * 920; y = 860 + rnd(i + 3) * 380; if (x > 380 && x < 700) x = x < 540 ? 300 : 780; }
+      const c = document.createElementNS(NS, "use"); c.setAttribute("href", "#cm-cam");
+      c.setAttribute("x", x.toFixed(1)); c.setAttribute("y", y.toFixed(1)); c.setAttribute("id", "cm-c" + i); c.setAttribute("opacity", "0");
+      g.appendChild(c); cams.push(c);
+    }
+    breathe(tl, "cm-me", D);
+    face(tl, "cm-me", "neutral", 0);
+    const t0 = 0.6, step = Math.max(.03, (CAM - t0) / 47);
+    const counter = { v: 0 };
+    tl.fromTo(counter, { v: 0 }, { v: 47, duration: CAM - t0 + .15, ease: "power1.in", onUpdate: () => { document.getElementById("cm-n").textContent = Math.round(counter.v); } }, t0);
+    cams.forEach((c, i) => tl.fromTo(c, { opacity: 0, scale: .2, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: .15, ease: "back.out(3)" }, t0 + i * step));
+    face(tl, "cm-me", "shock", t0 + 1.0);
+    tl.fromTo("#cm-me-head", { x: 0 }, { keyframes: [{ x: -14, duration: .3 }, { x: 14, duration: .4 }, { x: 0, duration: .3 }], svgOrigin: "0 -300" }, t0 + 1.2);
+    tl.fromTo("#cm-head .n", { scale: 1 }, { keyframes: [{ scale: 1.25, duration: .1 }, { scale: 1, duration: .25 }] }, CAM);
+    // the three places
+    [["#cm-p0", KAMA], ["#cm-p1", SAL], ["#cm-p2", BAN]].forEach(([s, t]) => tl.fromTo(s, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: .25, ease: "back.out(2)" }, t - .05));
+    face(tl, "cm-me", "sad", KAMA);
+    // shrinking into yourself: arms in, a small step back
+    tl.fromTo("#cm-me", { scale: 1 }, { scale: .94, transformOrigin: "50% 100%", duration: D - KAMA, ease: "power1.out" }, KAMA);
+    tl.fromTo("#cm-me-arm-l", { rotation: 0, svgOrigin: "-36 -284" }, { rotation: -28, svgOrigin: "-36 -284", duration: .4 }, BAN);
+    tl.fromTo("#cm-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: 28, svgOrigin: "36 -284", duration: .4 }, BAN);
+    {{FXJS}}
+    window.__timelines["cams"] = tl;
+  </script>
+</template>

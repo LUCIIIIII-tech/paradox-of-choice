@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #05060b; }
+    #ca-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #ca-q { position: absolute; left: 60px; right: 60px; top: 200px; text-align: center; font-family: "Montserrat", sans-serif; font-weight: 900;
+      color: #fff; font-size: 74px; line-height: 1.05; text-shadow: 5px 0 0 #000, -5px 0 0 #000, 0 5px 0 #000, 0 -5px 0 #000, 0 14px 30px rgba(0,0,0,.8); }
+    #ca-q .r { color: #ff4040; }
+    #ca-cm { position: absolute; left: 0; right: 0; top: 1500px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 600;
+      font-size: 44px; letter-spacing: .12em; color: rgba(255,255,255,.85); }
+    #ca-cm b { color: #ffd54a; }
+  </style>
+  <div id="root" data-composition-id="cta" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="ca-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <radialGradient id="ca-wall" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="#1b2140"/><stop offset=".55" stop-color="#0b0d1c"/><stop offset="1" stop-color="#030409"/></radialGradient>
+        <radialGradient id="ca-lens" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#3b4a7a"/><stop offset=".35" stop-color="#121733"/><stop offset="1" stop-color="#020208"/></radialGradient>
+        <radialGradient id="ca-red" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5050" stop-opacity=".95"/><stop offset=".25" stop-color="#ff2a2a" stop-opacity=".45"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#ca-wall)"/>
+      <g id="ca-cam">
+        <circle cx="540" cy="860" r="330" fill="#0c0f1d" stroke="#232b52" stroke-width="10"/>
+        <circle cx="540" cy="860" r="300" fill="#141a33"/>
+        <circle cx="540" cy="860" r="230" fill="url(#ca-lens)" stroke="#2c3768" stroke-width="6"/>
+        <circle cx="540" cy="860" r="120" fill="#04050c" stroke="#1d2650" stroke-width="5"/>
+        <!-- you, small, reflected in the lens -->
+        <g id="ca-refl" opacity=".0">{{PERSON:{"id":"ca-me","x":540,"y":960,"s":0.42,"shirt":"#3f6aa8","pattern":"stripes"}}}</g>
+        <circle id="ca-pupil" cx="540" cy="860" r="118" fill="#ff2b2b" opacity=".12"/>
+        <circle id="ca-recglow" cx="790" cy="610" r="120" fill="url(#ca-red)"/>
+        <circle cx="790" cy="610" r="20" fill="#ff3030" stroke="#05060b" stroke-width="5"/>
+      </g>
+    </svg>
+    <div id="ca-q" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2"><span id="ca-q-in">PAPASOK KA PA RIN BA SA <span class="r">BAHAY NI KUYA?</span></span></div>
+    <div id="ca-cm" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="3"><span id="ca-cm-in">I-COMMENT: <b>OO</b> o <b>HINDI</b></span></div>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}};
+    face(tl, "ca-me", "sad", 0);
+    tl.fromTo("#ca-cam", { scale: 1.3, svgOrigin: "540 860" }, { scale: 1.16, svgOrigin: "540 860", duration: D, ease: "power2.out" }, 0);
+    tl.fromTo("#ca-refl", { opacity: 0 }, { opacity: .55, duration: 1.2 }, .3);
+    tl.fromTo("#ca-q-in", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .4, ease: "power3.out" }, .4);
+    tl.fromTo("#ca-cm-in", { opacity: 0 }, { opacity: 1, duration: .4 }, 1.2);
+    const n = Math.max(1, Math.floor(D / 1.0));
+    tl.fromTo("#ca-recglow", { scale: 1, svgOrigin: "790 610" }, { scale: 1.25, svgOrigin: "790 610", duration: .5, yoyo: true, repeat: n * 2 - 1, ease: "sine.inOut" }, 0);
+    {{FXJS}}
+    window.__timelines["cta"] = tl;
+  </script>
+</template>

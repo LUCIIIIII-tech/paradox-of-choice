@@ -1,0 +1,8 @@
+hf/assets/
+hf/.hyperframes/
+hf/renders/
+voices/
+tts.log
+tts.runs
+*.mp4
+__pycache__/

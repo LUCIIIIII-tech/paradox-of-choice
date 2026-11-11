@@ -1,0 +1,69 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0d0f18; }
+    #fd-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="fade" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="fd-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <linearGradient id="fd-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3f58"/><stop offset="1" stop-color="#1c1f2e"/></linearGradient>
+        <linearGradient id="fd-poster" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd54a"/><stop offset="1" stop-color="#e0662b"/></linearGradient>
+      </defs>
+      <g id="fd-world">
+        <rect width="1080" height="1920" fill="url(#fd-wall)"/>
+        <rect x="0" y="1180" width="1080" height="740" fill="#14161f"/>
+        <!-- the calendar -->
+        <rect x="390" y="300" width="300" height="300" rx="14" fill="#f2efe6" stroke="#0a0b12" stroke-width="6"/>
+        <rect x="390" y="300" width="300" height="80" rx="14" fill="#d62b2b"/>
+        <text id="fd-month" x="540" y="356" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#fff" letter-spacing="4">ENERO</text>
+        <text x="540" y="530" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="130" fill="#0a0b12" id="fd-big">1</text>
+        <g id="fd-page"><rect x="390" y="380" width="300" height="220" fill="#ebe7dc" stroke="#0a0b12" stroke-width="4"/></g>
+        <!-- endorsement posters of you -->
+        <g id="fd-po0"><rect x="70" y="650" width="260" height="360" rx="8" fill="url(#fd-poster)" stroke="#0a0b12" stroke-width="6"/>
+          <circle cx="200" cy="790" r="70" fill="#c08a63" stroke="#0a0b12" stroke-width="5"/><path d="M 132 784 C 132 712 268 712 268 784 C 252 752 148 752 132 784 Z" fill="#15141b"/>
+          <path d="M 170 820 Q 200 846 230 820" stroke="#0a0b12" stroke-width="5" fill="none"/>
+          <text x="200" y="960" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">SHAMPOO</text></g>
+        <g id="fd-po1"><rect x="750" y="650" width="260" height="360" rx="8" fill="#5ab0e0" stroke="#0a0b12" stroke-width="6"/>
+          <circle cx="880" cy="790" r="70" fill="#c08a63" stroke="#0a0b12" stroke-width="5"/><path d="M 812 784 C 812 712 948 712 948 784 C 932 752 828 752 812 784 Z" fill="#15141b"/>
+          <path d="M 850 820 Q 880 846 910 820" stroke="#0a0b12" stroke-width="5" fill="none"/>
+          <text x="880" y="960" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#fff">LOAD 99</text></g>
+        <!-- you, on the edge of the bed, the phone in your hands -->
+        <rect x="300" y="1060" width="480" height="160" rx="20" fill="#2a3150" stroke="#0a0b12" stroke-width="6"/>
+        {{PERSON:{"id":"fd-me","x":540,"y":1240,"s":1.0,"shirt":"#59607a","pattern":"plain"}}}
+        <g id="fd-ph"><rect x="505" y="1000" width="70" height="110" rx="10" fill="#0d0f16" stroke="#0a0b12" stroke-width="4"/>
+          <rect id="fd-phs" x="511" y="1008" width="58" height="92" rx="6" fill="#6a8fd6"/>
+          <text id="fd-notif" x="540" y="1066" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="28" fill="#fff">99+</text></g>
+      </g>
+      <rect id="fd-dark" width="1080" height="1920" fill="#000" opacity="0"/>
+    </svg>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, WALA = {{CUE:s11:4}};
+    face(tl, "fd-me", "sad", 0);
+    tl.fromTo(["#fd-me-arm-l"], { rotation: 0, svgOrigin: "-36 -284" }, { rotation: -40, svgOrigin: "-36 -284", duration: .01 }, 0);
+    tl.fromTo(["#fd-me-arm-r"], { rotation: 0, svgOrigin: "36 -284" }, { rotation: 40, svgOrigin: "36 -284", duration: .01 }, 0);
+    const months = ["ENERO", "PEBRERO", "MARSO", "ABRIL", "MAYO", "HUNYO"];
+    const notif = ["99+", "48", "12", "3", "1", "0"];
+    const step = Math.min(.45, (WALA - .2) / 6);
+    months.forEach((m, i) => {
+      const t = .2 + i * step;
+      tl.set("#fd-month", { textContent: m }, t);
+      tl.set("#fd-notif", { textContent: notif[i] }, t);
+      tl.fromTo("#fd-page", { opacity: 1, y: 0, rotation: 0, svgOrigin: "540 380" }, { opacity: 0, y: -80, rotation: -12, svgOrigin: "540 380", duration: step * .9, ease: "power2.in" }, t);
+    });
+    tl.fromTo("#fd-phs", { attr: { fill: "#6a8fd6" } }, { attr: { fill: "#1a1d28" }, duration: WALA, ease: "none" }, 0);
+    // "Wala na ang lahat": the posters drop off the wall, the light goes
+    tl.fromTo("#fd-po0", { y: 0, rotation: 0, svgOrigin: "200 650", opacity: 1 }, { y: 700, rotation: -35, svgOrigin: "200 650", opacity: .0, duration: .6, ease: "power2.in" }, WALA - .1);
+    tl.fromTo("#fd-po1", { y: 0, rotation: 0, svgOrigin: "880 650", opacity: 1 }, { y: 700, rotation: 30, svgOrigin: "880 650", opacity: .0, duration: .6, ease: "power2.in" }, WALA + .1);
+    face(tl, "fd-me", "cry", WALA);
+    tears(tl, "fd-me", WALA + .2, Math.max(.9, D - WALA - .2), "l");
+    tl.fromTo("#fd-me-head", { y: 0 }, { y: 18, duration: 1, ease: "power2.inOut" }, WALA);
+    tl.fromTo("#fd-dark", { opacity: 0 }, { opacity: .45, duration: Math.max(.3, D - WALA), ease: "power1.in" }, WALA);
+    tl.fromTo("#fd-world", { scale: 1, svgOrigin: "540 1000" }, { scale: 1.1, svgOrigin: "540 1000", duration: D, ease: "none" }, 0);
+    {{FXJS}}
+    window.__timelines["fade"] = tl;
+  </script>
+</template>

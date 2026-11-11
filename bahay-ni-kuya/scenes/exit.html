@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07080e; }
+    #ex-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #ex-tag { position: absolute; left: 0; right: 0; top: 190px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700;
+      font-size: 44px; letter-spacing: .3em; color: #ff4b4b; text-shadow: 0 4px 20px #000; }
+    .ex-c { position: absolute; left: 150px; width: 780px; padding: 12px 22px; border-radius: 22px; background: rgba(250,250,252,.96);
+      font-family: "Montserrat", sans-serif; font-size: 28px; color: #111; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
+    .ex-c b { font-weight: 800; color: #3a3d55; font-size: 21px; display: block; margin-bottom: 4px; }
+  </style>
+  <div id="root" data-composition-id="exit" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="ex-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <radialGradient id="ex-door" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc" stop-opacity="1"/><stop offset=".4" stop-color="#ffe2a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="ex-fl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="ex-stage">
+        <rect width="1080" height="1920" fill="#0b0d18"/>
+        <circle cx="540" cy="760" r="620" fill="url(#ex-door)" opacity=".75"/>
+        <rect x="380" y="430" width="320" height="640" fill="#fff8e6"/>
+        <rect x="380" y="430" width="320" height="640" fill="none" stroke="#2b2f45" stroke-width="14"/>
+        <rect x="0" y="1070" width="1080" height="850" fill="#11131f"/>
+        <!-- the crowd, phones up -->
+        <g id="ex-crowd" fill="#05060b">
+          <circle cx="90" cy="1110" r="62"/><rect x="40" y="1160" width="100" height="300" rx="40"/>
+          <circle cx="250" cy="1150" r="58"/><rect x="204" y="1196" width="92" height="300" rx="38"/>
+          <circle cx="830" cy="1150" r="58"/><rect x="784" y="1196" width="92" height="300" rx="38"/>
+          <circle cx="990" cy="1110" r="62"/><rect x="940" y="1160" width="100" height="300" rx="40"/>
+        </g>
+        <g fill="#9fd4ff"><rect x="150" y="1020" width="34" height="56" rx="5"/><rect x="300" y="1060" width="34" height="56" rx="5"/>
+          <rect x="760" y="1060" width="34" height="56" rx="5"/><rect x="920" y="1020" width="34" height="56" rx="5"/></g>
+        {{PERSON:{"id":"ex-me","x":540,"y":1080,"s":1.12,"shirt":"#3f6aa8","pattern":"stripes"}}}
+        <g id="ex-flashes">
+          <circle id="ex-f0" cx="167" cy="1048" r="180" fill="url(#ex-fl)" opacity="0"/>
+          <circle id="ex-f1" cx="937" cy="1048" r="180" fill="url(#ex-fl)" opacity="0"/>
+          <circle id="ex-f2" cx="317" cy="1088" r="160" fill="url(#ex-fl)" opacity="0"/>
+          <circle id="ex-f3" cx="777" cy="1088" r="160" fill="url(#ex-fl)" opacity="0"/>
+          <circle id="ex-f4" cx="540" cy="1150" r="240" fill="url(#ex-fl)" opacity="0"/>
+        </g>
+      </g>
+      <!-- the phone, filling the frame -->
+      <g id="ex-phone" opacity="0">
+        <rect width="1080" height="1920" fill="#000" opacity=".55"/>
+        <rect x="110" y="250" width="860" height="1560" rx="70" fill="#0d0f16" stroke="#2a2e44" stroke-width="10"/>
+        <rect x="140" y="290" width="800" height="1480" rx="48" fill="#1b1f2c"/>
+      </g>
+    </svg>
+    <div id="ex-tag" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2">DAHILAN #4</div>
+    <div id="ex-cs" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="3">
+      <div class="ex-c" id="ex-c0" style="top:320px;left:130px"><b>user_8812</b>ang arte mo naman 🙄</div>
+      <div class="ex-c" id="ex-c1" style="top:408px;left:200px"><b>pinoy.tambay</b>PLASTIK. halatang pa-victim</div>
+      <div class="ex-c" id="ex-c2" style="top:496px;left:130px"><b>m4rites</b>drama queen talaga 😂😂</div>
+      <div class="ex-c" id="ex-c3" style="top:584px;left:200px"><b>anon_22</b>sana hindi ka na lang pumasok</div>
+      <div class="ex-c" id="ex-c4" style="top:672px;left:130px"><b>kuyafan01</b>UMUWI KA NA 👎👎👎</div>
+      <div class="ex-c" id="ex-c5" style="top:760px;left:200px"><b>user_0057</b>iyakin. walang talent</div>
+      <div class="ex-c" id="ex-c6" style="top:848px;left:130px"><b>xx.rants</b>overrated 🤮</div>
+      <div class="ex-c" id="ex-c7" style="top:936px;left:200px"><b>tita.vlogs</b>kawawa naman pamilya mo sa'yo</div>
+      <div class="ex-c" id="ex-c8" style="top:1024px;left:130px"><b>no.name</b>sino ka ba?</div>
+    </div>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, SIKAT = {{CUE:s10:2}}, BASH = {{CUE:s10:5}};
+    face(tl, "ex-me", "shock", 0);
+    face(tl, "ex-me", "happy", .5);
+    breathe(tl, "ex-me", D);
+    tl.fromTo("#ex-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -140, svgOrigin: "36 -284", duration: .35, ease: "back.out(2)" }, .6);
+    tl.fromTo("#ex-me", { y: 120, scale: .8, transformOrigin: "50% 100%" }, { y: 0, scale: 1, transformOrigin: "50% 100%", duration: 1.0, ease: "power2.out" }, 0);
+    [0.3, 0.63, 0.96, 1.29, 1.62, 1.9, 2.2].forEach((t, i) => tl.fromTo("#ex-f" + (i % 5), { opacity: 0 }, { keyframes: [{ opacity: 1, duration: .04 }, { opacity: 0, duration: .22 }] }, t));
+    tl.fromTo("#ex-stage", { scale: 1, svgOrigin: "540 800" }, { scale: 1.08, svgOrigin: "540 800", duration: Math.max(.5, BASH), ease: "none" }, 0);
+    tl.to("#ex-me-head", { y: -10, duration: .2 }, SIKAT);
+    // "bashers": the phone fills the frame and the comments pile in
+    tl.fromTo("#ex-phone", { opacity: 0, scale: .6, svgOrigin: "540 1030" }, { opacity: 1, scale: 1, svgOrigin: "540 1030", duration: .3, ease: "power3.out" }, BASH - .25);
+    for (let i = 0; i < 9; i++) tl.fromTo("#ex-c" + i, { opacity: 0, y: 40, scale: .9 }, { opacity: 1, y: 0, scale: 1, duration: .16, ease: "back.out(2)" }, BASH + i * .17);
+    tl.fromTo("#ex-cs", { y: 0 }, { y: -40, duration: Math.max(.3, D - BASH), ease: "none" }, BASH);
+    tl.fromTo("#ex-tag", { opacity: 1 }, { opacity: 0, duration: .2 }, BASH - .2);
+    {{FXJS}}
+    window.__timelines["exit"] = tl;
+  </script>
+</template>

@@ -1,0 +1,256 @@
+[
+ {
+  "id": "h1",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.5,
+  "seed": 11,
+  "text": "Bakit nga ba panget pumasok sa bahay ni Kuya?",
+  "key": [
+   "panget",
+   "Kuya?"
+  ],
+  "style": "low, ominous, slow, like telling a dark secret"
+ },
+ {
+  "id": "s1",
+  "shot": "audition",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Limang beses kang nag-audition. Limang beses kang tinanggihan.",
+  "key": [
+   "Limang",
+   "tinanggihan."
+  ],
+  "style": "tired, bitter, slow"
+ },
+ {
+  "id": "s2",
+  "shot": "audition",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Sa ikaanim, nakapasok ka.",
+  "key": [
+   "nakapasok"
+  ],
+  "style": "soft, a small hopeful lift"
+ },
+ {
+  "id": "n1",
+  "shot": "family",
+  "voice": "nanay",
+  "gap": 0.2,
+  "text": "Anak! Nakapasok ka!",
+  "key": [
+   "Nakapasok"
+  ],
+  "style": "crying with joy, excited, voice cracking"
+ },
+ {
+  "id": "s3",
+  "shot": "family",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Pero walang nagsabi sa'yo ng totoo.",
+  "key": [
+   "totoo."
+  ],
+  "style": "suddenly cold and serious, low"
+ },
+ {
+  "id": "r1",
+  "shot": "cams",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Una. Apatnapu't pitong camera ang nakatutok sa'yo.",
+  "key": [
+   "Una.",
+   "camera"
+  ],
+  "style": "serious, heavy, slow"
+ },
+ {
+  "id": "s4",
+  "shot": "cams",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Sa kama. Sa salamin. Kahit sa banyo.",
+  "key": [
+   "banyo."
+  ],
+  "style": "uneasy, quiet, tense"
+ },
+ {
+  "id": "s5",
+  "shot": "blanket",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "quiet, sad, voice almost breaking",
+  "text": "Gusto mong umiyak. Pero kahit ang iyak mo, may nanonood.",
+  "key": [
+   "umiyak.",
+   "nanonood."
+  ]
+ },
+ {
+  "id": "r2",
+  "shot": "edit",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Pangalawa. Hindi ikaw ang gagawa ng kwento mo. Ang edit.",
+  "key": [
+   "Pangalawa.",
+   "edit."
+  ],
+  "style": "serious, heavy"
+ },
+ {
+  "id": "s6",
+  "shot": "edit",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Isang daang araw kang mabait. Nagluto ka. Tumulong ka.",
+  "key": [
+   "mabait."
+  ],
+  "style": "warm, gentle, nostalgic"
+ },
+ {
+  "id": "s7",
+  "shot": "edit",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Isang gabi ka lang umiyak. Iyon lang ang ipinalabas.",
+  "key": [
+   "umiyak.",
+   "ipinalabas."
+  ],
+  "style": "bitter, hurt, slow"
+ },
+ {
+  "id": "r3",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Pangatlo. Hiwalay ka sa mundo.",
+  "key": [
+   "Pangatlo.",
+   "Hiwalay"
+  ],
+  "style": "heavy, quiet"
+ },
+ {
+  "id": "s8",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Habang sumasayaw ka sa task, nasa ospital si Nanay.",
+  "key": [
+   "ospital"
+  ],
+  "style": "sad, slow, voice shaking slightly"
+ },
+ {
+  "id": "s9",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "quiet, heavy, holding back tears",
+  "text": "At bawal kang sabihan.",
+  "key": [
+   "bawal"
+  ]
+ },
+ {
+  "id": "r4",
+  "shot": "exit",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Pang-apat. Ang paglabas.",
+  "key": [
+   "Pang-apat."
+  ],
+  "style": "serious, low"
+ },
+ {
+  "id": "s10",
+  "shot": "exit",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Akala mo, sikat ka na. Libu-libong bashers ang sumalubong sa'yo.",
+  "key": [
+   "sikat",
+   "bashers"
+  ],
+  "style": "hopeful then crushed, bitter"
+ },
+ {
+  "id": "s11",
+  "shot": "fade",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Anim na buwan lang. Wala na ang lahat.",
+  "key": [
+   "Anim",
+   "lahat."
+  ],
+  "style": "empty, quiet, resigned"
+ },
+ {
+  "id": "s12",
+  "shot": "counter",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Bumalik ka sa dating trabaho.",
+  "key": [
+   "dating"
+  ],
+  "style": "tired, flat, resigned"
+ },
+ {
+  "id": "c1",
+  "shot": "counter",
+  "voice": "lalaki",
+  "gap": 0.2,
+  "text": "Uy! Ikaw 'yung umiiyak sa PBB, 'di ba?",
+  "key": [
+   "umiiyak"
+  ],
+  "style": "loud, cheerful, teasing"
+ },
+ {
+  "id": "s13",
+  "shot": "counter",
+  "voice": "narrator",
+  "gap": 0.5,
+  "style": "slow, soft, bittersweet",
+  "text": "Ngumiti ka na lang. Kasi hindi ikaw ang kilala nila.",
+  "key": [
+   "Ngumiti",
+   "hindi"
+  ]
+ },
+ {
+  "id": "s14",
+  "shot": "counter",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Kilala nila ang karakter na ginawa ng edit.",
+  "key": [
+   "karakter",
+   "edit."
+  ],
+  "style": "quiet, sad, final"
+ },
+ {
+  "id": "cta",
+  "shot": "cta",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Ikaw? Papasok ka pa rin ba?",
+  "key": [
+   "Papasok"
+  ],
+  "style": "soft, haunting, asking"
+ }
+]

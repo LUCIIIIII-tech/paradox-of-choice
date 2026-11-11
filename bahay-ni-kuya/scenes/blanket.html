@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #04050a; }
+    #bl-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="blanket" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="bl-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <radialGradient id="bl-moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6f86c9" stop-opacity=".45"/><stop offset="1" stop-color="#6f86c9" stop-opacity="0"/></radialGradient>
+        <radialGradient id="bl-red" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff2a2a" stop-opacity=".55"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+        <linearGradient id="bl-sheet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4a78"/><stop offset="1" stop-color="#1a2240"/></linearGradient>
+      </defs>
+      <g id="bl-world">
+        <rect width="1080" height="1920" fill="#070912"/>
+        <!-- window light falling across the bed -->
+        <path d="M 120 0 L 520 0 L 900 1500 L 200 1500 Z" fill="#7f97d9" opacity=".07"/>
+        <circle cx="540" cy="760" r="520" fill="url(#bl-moon)"/>
+        <!-- the bed -->
+        <rect x="80" y="980" width="920" height="420" rx="30" fill="#141a30" stroke="#05060b" stroke-width="6"/>
+        <rect x="120" y="640" width="380" height="200" rx="60" fill="#d8dcea" stroke="#05060b" stroke-width="6"/>
+        <!-- you, lying down, the head turned to us -->
+        <g id="bl-head-wrap" transform="translate(330 900) rotate(-8)">
+          {{PERSON:{"id":"bl-me","x":0,"y":372,"s":1.0,"shirt":"#3f6aa8","pattern":"stripes"}}}
+        </g>
+        <!-- the blanket pulled up to the chin -->
+        <path id="bl-sheet" d="M 60 1010 C 300 960 560 990 1010 940 L 1040 1420 L 40 1420 Z" fill="url(#bl-sheet)" stroke="#05060b" stroke-width="6" stroke-linejoin="round"/>
+        <path id="bl-fold" d="M 120 1040 C 380 1000 620 1030 980 985" stroke="#5f73b0" stroke-width="5" fill="none" opacity=".7"/>
+        <!-- the red light in the corner, and its glow on you -->
+        <circle id="bl-rglow" cx="900" cy="420" r="260" fill="url(#bl-red)"/>
+        <rect x="860" y="390" width="80" height="54" rx="9" fill="#20263f" stroke="#05060b" stroke-width="5"/>
+        <circle cx="890" cy="417" r="16" fill="#05060b" stroke="#3a4570" stroke-width="3"/>
+        <circle id="bl-rec" cx="924" cy="403" r="7" fill="#ff3a3a"/>
+        <circle cx="380" cy="880" r="280" fill="url(#bl-red)" opacity=".35" id="bl-redon"/>
+      </g>
+    </svg>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, PERO = {{CUE:s5:3}}, NAN = {{CUE:s5:9}};
+    face(tl, "bl-me", "sad", 0);
+    // slow push in toward your face
+    tl.fromTo("#bl-world", { scale: 1, svgOrigin: "330 900" }, { scale: 1.32, svgOrigin: "330 900", duration: D, ease: "power1.inOut" }, 0);
+    // shaking under the blanket: small, quick, seeded
+    const k = []; for (let i = 0; i < Math.floor(D / .09); i++) { const h = Math.sin(i * 17.31) * 4375.85; k.push({ y: ((h - Math.floor(h)) - .5) * 6, duration: .09, ease: "none" }); }
+    tl.fromTo(["#bl-sheet", "#bl-fold"], { y: 0 }, { keyframes: k }, 0);
+    face(tl, "bl-me", "cry", 0.6);
+    tears(tl, "bl-me", 0.7, D - 0.8);
+    blink(tl, "bl-me", 2.2);
+    // "Pero...": the eyes cut to the red light, and you go still
+    tl.fromTo("#bl-me-eyes", { x: 0 }, { x: 14, duration: .25, ease: "power2.out" }, PERO);
+    face(tl, "bl-me", "shock", NAN - .1);
+    const n = Math.max(1, Math.floor(D / .8));
+    tl.fromTo("#bl-rec", { opacity: 1 }, { opacity: .25, duration: .4, yoyo: true, repeat: n * 2 - 1, ease: "steps(1)" }, 0);
+    tl.fromTo("#bl-redon", { opacity: .2 }, { opacity: .55, duration: 1.2, ease: "sine.inOut" }, NAN - .4);
+    {{FXJS}}
+    window.__timelines["blanket"] = tl;
+  </script>
+</template>

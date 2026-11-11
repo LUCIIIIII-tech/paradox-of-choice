@@ -1,0 +1,63 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1a1612; }
+    #ct-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="counter" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="ct-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <linearGradient id="ct-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9d8b0"/><stop offset="1" stop-color="#b69a6a"/></linearGradient>
+        <linearGradient id="ct-ctr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0392b"/><stop offset="1" stop-color="#7d2018"/></linearGradient>
+        <radialGradient id="ct-tv" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5050" stop-opacity=".45"/><stop offset="1" stop-color="#ff5050" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="ct-world">
+        <rect width="1080" height="1920" fill="url(#ct-wall)"/>
+        <!-- menu boards -->
+        <rect x="70" y="300" width="300" height="190" rx="10" fill="#2a1e14" stroke="#0a0b12" stroke-width="5"/>
+        <g stroke="#e9d8b0" stroke-width="6" stroke-linecap="round" opacity=".7"><path d="M 100 350 L 260 350"/><path d="M 100 395 L 300 395"/><path d="M 100 440 L 230 440"/></g>
+        <!-- the TV on the wall, still replaying you -->
+        <circle cx="800" cy="400" r="260" fill="url(#ct-tv)" id="ct-tvglow" opacity="0"/>
+        <rect x="620" y="290" width="380" height="230" rx="10" fill="#0b0c12" stroke="#0a0b12" stroke-width="8"/>
+        <g id="ct-tvimg" opacity="0"><rect x="632" y="302" width="356" height="206" fill="#1a2244"/>
+          <circle cx="810" cy="395" r="50" fill="#c08a63" stroke="#0a0b12" stroke-width="4"/><path d="M 762 390 C 762 336 858 336 858 390 C 846 364 774 364 762 390 Z" fill="#15141b"/>
+          <path d="M 790 425 Q 810 405 830 425" stroke="#0a0b12" stroke-width="4" fill="none"/>
+          <path d="M 790 400 Q 786 412 790 418 Q 794 412 790 400 Z" fill="#9fd4ff"/>
+          <rect x="632" y="462" width="356" height="46" fill="#d62b2b"/><text x="810" y="496" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="30" fill="#fff">DRAMA QUEEN?!</text></g>
+        <!-- you behind the counter, a cap and an apron -->
+        {{PERSON:{"id":"ct-me","x":330,"y":1250,"s":1.15,"shirt":"#c0392b","pattern":"plain","hair":"cap","hair_col":"#c0392b"}}}
+        <!-- the customer, pointing -->
+        {{PERSON:{"id":"ct-cu","x":830,"y":1300,"s":1.08,"skin":"light","shirt":"#2f8a6a","pattern":"plaid","hair":"short","flip":true}}}
+        <rect x="0" y="1020" width="640" height="300" fill="url(#ct-ctr)" stroke="#0a0b12" stroke-width="6"/>
+        <rect x="0" y="1000" width="660" height="34" fill="#efe6d2" stroke="#0a0b12" stroke-width="5"/>
+        <rect x="430" y="930" width="150" height="72" rx="8" fill="#2b2f3a" stroke="#0a0b12" stroke-width="5"/>
+        <rect x="0" y="1320" width="1080" height="600" fill="#2a2018"/>
+      </g>
+    </svg>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, C1 = {{LINE:c1}}, NGITI = {{LINE:s13}}, HINDI = {{CUE:s13:5}}, S14 = {{LINE:s14}}, KAR = {{CUE:s14:3}};
+    breathe(tl, "ct-me", D); breathe(tl, "ct-cu", D);
+    face(tl, "ct-me", "neutral", 0); face(tl, "ct-cu", "neutral", 0);
+    blink(tl, "ct-me", .9);
+    // the customer recognises you, points and laughs
+    face(tl, "ct-cu", "shock", C1 - .3);
+    tl.fromTo("#ct-cu-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -75, svgOrigin: "36 -284", duration: .25, ease: "back.out(2)" }, C1 - .1);
+    face(tl, "ct-cu", "happy", C1 + .5);
+    const nl = Math.max(1, Math.floor((NGITI - C1 - .5) / .3));
+    tl.fromTo("#ct-cu-body", { y: 0 }, { y: -8, duration: .15, yoyo: true, repeat: nl * 2 - 1, ease: "sine.inOut" }, C1 + .5);
+    face(tl, "ct-me", "shock", C1 + .2);
+    tl.fromTo("#ct-tvglow", { opacity: 0 }, { opacity: 1, duration: .3 }, C1 + .4);
+    tl.fromTo("#ct-tvimg", { opacity: 0 }, { opacity: 1, duration: .15 }, C1 + .4);
+    // the forced smile, then a tear runs down it
+    face(tl, "ct-me", "forced", NGITI);
+    tears(tl, "ct-me", HINDI, Math.max(.9, D - HINDI), "l");
+    // push in on your face for the last lines
+    tl.fromTo("#ct-world", { scale: 1, svgOrigin: "330 800" }, { scale: 1.0, svgOrigin: "330 800", duration: .01 }, 0);
+    tl.to("#ct-world", { scale: 1.55, svgOrigin: "330 800", duration: Math.max(.5, D - NGITI), ease: "power2.inOut" }, NGITI);
+    {{FXJS}}
+    window.__timelines["counter"] = tl;
+  </script>
+</template>

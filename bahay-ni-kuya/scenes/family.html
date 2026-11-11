@@ -1,0 +1,77 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #2a1b14; }
+    #fa-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="family" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="fa-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <linearGradient id="fa-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3a2a"/><stop offset="1" stop-color="#2e1d15"/></linearGradient>
+        <radialGradient id="fa-tvglow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fd0ff" stop-opacity=".55"/><stop offset="1" stop-color="#9fd0ff" stop-opacity="0"/></radialGradient>
+        <radialGradient id="fa-lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".7"/><stop offset="1" stop-color="#ff9a40" stop-opacity="0"/></radialGradient>
+      </defs>
+      <g id="fa-world">
+        <rect width="1080" height="1920" fill="url(#fa-wall)"/>
+        <rect x="0" y="1260" width="1080" height="660" fill="#24170f"/>
+        <path d="M 0 1260 L 1080 1260" stroke="#7a5238" stroke-width="4"/>
+        <!-- a wall with family photos and a lamp -->
+        <rect x="90" y="520" width="150" height="190" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="108" y="538" width="114" height="154" fill="#7d6a58"/>
+        <rect x="840" y="560" width="140" height="170" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="856" y="576" width="108" height="138" fill="#8a7460"/>
+        <circle cx="160" cy="980" r="320" fill="url(#fa-lamp)"/>
+        <!-- the TV with you on it -->
+        <circle cx="540" cy="560" r="430" fill="url(#fa-tvglow)" id="fa-glow"/>
+        <rect x="330" y="380" width="420" height="270" rx="14" fill="#0b0c12" stroke="#1a1b22" stroke-width="10"/>
+        <g id="fa-screen">
+          <rect x="345" y="395" width="390" height="240" fill="#4a7dc4"/>
+          <circle cx="540" cy="500" r="60" fill="#c08a63" stroke="#0a0b12" stroke-width="4"/>
+          <path d="M 482 492 C 482 430 598 430 598 492 C 584 462 496 462 482 492 Z" fill="#15141b"/>
+          <circle cx="520" cy="500" r="7" fill="#0a0b12"/><circle cx="560" cy="500" r="7" fill="#0a0b12"/>
+          <path d="M 516 528 Q 540 548 564 528" stroke="#0a0b12" stroke-width="5" fill="none"/>
+          <rect x="345" y="590" width="390" height="45" fill="#d62b2b"/>
+          <text x="540" y="624" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="30" fill="#fff" letter-spacing="2">BAGONG HOUSEMATE!</text>
+        </g>
+        <rect x="430" y="650" width="220" height="20" fill="#14100c"/>
+        <!-- the sofa -->
+        <path d="M 60 1290 L 60 1150 Q 60 1100 110 1100 L 970 1100 Q 1020 1100 1020 1150 L 1020 1290 Z" fill="#6b2f2a" stroke="#1a0f09" stroke-width="6"/>
+        {{PERSON:{"id":"fa-tatay","x":250,"y":1260,"s":0.98,"skin":"tan","shirt":"#2f5d3a","pattern":"plaid","hair":"short"}}}
+        {{PERSON:{"id":"fa-nanay","x":540,"y":1270,"s":1.04,"skin":"tan","shirt":"#a83a5a","pattern":"dots","hair":"bun","hair_col":"#2a2730"}}}
+        {{PERSON:{"id":"fa-bunso","x":820,"y":1270,"s":0.78,"skin":"tan","shirt":"#d9a03a","pattern":"stripes","hair":"short"}}}
+      </g>
+      <!-- the warmth drains out on "Pero" -->
+      <rect id="fa-cold" width="1080" height="1920" fill="#0d1a33" opacity="0" style="mix-blend-mode:multiply"/>
+      <rect id="fa-cold2" width="1080" height="1920" fill="#1c2b55" opacity="0" style="mix-blend-mode:color"/>
+    </svg>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, PERO = {{CUE:s3:0}};
+    ["fa-tatay", "fa-nanay", "fa-bunso"].forEach(id => { breathe(tl, id, D); face(tl, id, "happy", 0); });
+    face(tl, "fa-nanay", "cry", 0.1);
+    tears(tl, "fa-nanay", 0.3, PERO - 0.3);
+    // jumping for joy (bunso jumps the most), arms up
+    const jump = (id, h, t) => tl.fromTo("#" + id, { y: 0 }, { keyframes: [{ y: -h, duration: .2, ease: "power2.out" }, { y: 0, duration: .22, ease: "power2.in" }] }, t);
+    for (let t = 0.1; t < PERO - 0.4; t += 0.5) { jump("fa-bunso", 70, t); }
+    for (let t = 0.25; t < PERO - 0.5; t += 0.75) { jump("fa-tatay", 28, t); }
+    ["fa-tatay", "fa-bunso"].forEach(id => {
+      tl.fromTo(`#${id}-arm-l`, { rotation: 0, svgOrigin: "-36 -284" }, { rotation: 150, svgOrigin: "-36 -284", duration: .3, ease: "back.out(2)" }, .1);
+      tl.fromTo(`#${id}-arm-r`, { rotation: 0, svgOrigin: "36 -284" }, { rotation: -150, svgOrigin: "36 -284", duration: .3, ease: "back.out(2)" }, .1);
+    });
+    tl.fromTo("#fa-nanay-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -95, svgOrigin: "36 -284", duration: .3 }, .2);
+    tl.fromTo("#fa-glow", { opacity: .8 }, { keyframes: [{ opacity: 1, duration: .3 }, { opacity: .7, duration: .3 }, { opacity: 1, duration: .3 }, { opacity: .8, duration: .3 }] }, 0);
+    // "Pero walang nagsabi sa'yo ng totoo": freeze, cold, push toward the TV
+    ["fa-tatay", "fa-bunso"].forEach(id => {
+      tl.to(`#${id}-arm-l`, { rotation: 0, svgOrigin: "-36 -284", duration: .5, ease: "power2.inOut" }, PERO);
+      tl.to(`#${id}-arm-r`, { rotation: 0, svgOrigin: "36 -284", duration: .5, ease: "power2.inOut" }, PERO);
+      face(tl, id, "neutral", PERO + 0.2);
+    });
+    face(tl, "fa-nanay", "sad", PERO + 0.3);
+    tl.to("#fa-nanay-arm-r", { rotation: 0, svgOrigin: "36 -284", duration: .5 }, PERO);
+    tl.fromTo("#fa-cold", { opacity: 0 }, { opacity: .75, duration: 1.2, ease: "power2.inOut" }, PERO);
+    tl.fromTo("#fa-cold2", { opacity: 0 }, { opacity: .55, duration: 1.2, ease: "power2.inOut" }, PERO);
+    tl.fromTo("#fa-world", { scale: 1, svgOrigin: "540 560" }, { scale: 1.12, svgOrigin: "540 560", duration: D - PERO, ease: "power1.inOut" }, PERO);
+    {{FXJS}}
+    window.__timelines["family"] = tl;
+  </script>
+</template>

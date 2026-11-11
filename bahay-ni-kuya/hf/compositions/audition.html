@@ -1,0 +1,170 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1a1d2b; }
+    #au-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #au-count { position: absolute; left: 0; right: 0; top: 210px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700;
+      font-size: 64px; letter-spacing: .12em; color: #fff; text-shadow: 0 4px 20px #000; }
+    #au-count .n { display: inline-block; color: #ff4b4b; min-width: 60px; }
+  </style>
+  <div id="root" data-composition-id="audition" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="au-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="5.717" data-track-index="1">
+      <defs>
+        <linearGradient id="au-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4058"/><stop offset=".6" stop-color="#6b6a78"/><stop offset="1" stop-color="#2b2d3a"/></linearGradient>
+        <linearGradient id="au-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2b0"/><stop offset=".45" stop-color="#f3c14b"/><stop offset="1" stop-color="#b5801c"/></linearGradient>
+        <radialGradient id="au-shine" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe07a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd040" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#au-sky)"/>
+      <!-- an audition hall: a banner, a long queue in the rain-grey light -->
+      <rect x="0" y="1180" width="1080" height="740" fill="#22242f"/>
+      <rect x="120" y="330" width="840" height="120" rx="10" fill="#2a2e44" stroke="#151724" stroke-width="5"/>
+      <text x="540" y="410" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="64" fill="#e9e6da" letter-spacing="6">AUDITION</text>
+      <g opacity=".55">
+        <g fill="#141621">
+          <circle cx="640" cy="1000" r="38"/><rect x="616" y="1036" width="48" height="120" rx="18"/>
+          <circle cx="740" cy="985" r="36"/><rect x="718" y="1019" width="44" height="118" rx="17"/>
+          <circle cx="840" cy="975" r="34"/><rect x="820" y="1007" width="40" height="114" rx="16"/>
+          <circle cx="930" cy="968" r="31"/><rect x="912" y="997" width="36" height="108" rx="15"/>
+          <circle cx="1010" cy="962" r="29"/><rect x="994" y="989" width="32" height="104" rx="14"/>
+        </g>
+      </g>
+      <!-- the form with your photo -->
+      <g id="au-form">
+        <rect x="560" y="520" width="430" height="560" rx="12" fill="#ecebe4" stroke="#0a0b12" stroke-width="6"/>
+        <rect x="600" y="560" width="160" height="190" fill="#c9c7bd" stroke="#0a0b12" stroke-width="4"/>
+        <circle cx="680" cy="630" r="44" fill="#c08a63" stroke="#0a0b12" stroke-width="4"/>
+        <path d="M 636 628 C 636 580 724 580 724 628 C 712 606 648 606 636 628 Z" fill="#15141b"/>
+        <rect x="640" y="676" width="80" height="74" rx="20" fill="#3f6aa8"/>
+        <g stroke="#9a978a" stroke-width="8" stroke-linecap="round"><path d="M 790 590 L 950 590"/><path d="M 790 630 L 930 630"/><path d="M 790 670 L 950 670"/>
+          <path d="M 610 800 L 950 800"/><path d="M 610 845 L 900 845"/><path d="M 610 890 L 950 890"/><path d="M 610 935 L 860 935"/></g>
+        <g id="au-stamps" font-family="Oswald" font-weight="700" text-anchor="middle">
+          <g id="au-st-0"><g transform="rotate(-14 775 980)"><rect x="625" y="940" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="775" y="1004" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-1"><g transform="rotate(9 760 760)"><rect x="610" y="720" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="760" y="784" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-2"><g transform="rotate(-4 790 640)"><rect x="640" y="600" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="790" y="664" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-3"><g transform="rotate(18 740 880)"><rect x="590" y="840" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="740" y="904" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-4"><g transform="rotate(-22 770 820)"><rect x="620" y="780" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="770" y="844" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+        </g>
+      </g>
+      <!-- the gold housemate pass -->
+      <g id="au-pass" opacity="0">
+        <circle cx="775" cy="790" r="420" fill="url(#au-shine)"/>
+        <rect x="575" y="610" width="400" height="250" rx="22" fill="url(#au-gold)" stroke="#5a3d06" stroke-width="7"/>
+        <text x="775" y="700" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#5a3d06" letter-spacing="4">OFFICIAL</text>
+        <text x="775" y="775" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="72" fill="#3d2900">HOUSEMATE</text>
+        <circle cx="775" cy="822" r="10" fill="#3d2900"/>
+      </g>
+      <g id="au-me"><g transform="translate(300 1330) scale(1.18 1.18)">
+  <defs><pattern id="au-me-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
+    <clipPath id="au-me-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
+  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+  <g id="au-me-legs">
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
+    <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
+  </g>
+  <g id="au-me-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="au-me-body">
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#au-me-pat)" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
+    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+  </g>
+  <g id="au-me-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
+  <g id="au-me-head">
+    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
+    <g clip-path="url(#au-me-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
+    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse id="au-me-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
+    <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
+    <g id="au-me-eyes">
+      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
+      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+    </g>
+    <path id="au-me-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="au-me-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
+    <path id="au-me-m-smile" d="M -22 -336 Q 0 -314 22 -336" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <path id="au-me-m-flat" d="M -15 -328 L 15 -328" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path id="au-me-m-sad" d="M -19 -320 Q 0 -338 19 -320" stroke="#0a0b12" stroke-width="5" fill="none" stroke-linecap="round" opacity="0"/>
+    <ellipse id="au-me-m-open" cx="0" cy="-324" rx="11" ry="15" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" opacity="0"/>
+    <path id="au-me-m-forced" d="M -30 -336 Q 0 -322 30 -336 Q 0 -310 -30 -336 Z" fill="#f4f1ea" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="au-me-m-cry" d="M -22 -316 Q 0 -342 22 -316 Q 0 -326 -22 -316 Z" fill="#3a0f14" stroke="#0a0b12" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <path id="au-me-tear-l" d="M -30 -356 Q -36 -342 -30 -336 Q -24 -342 -30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+    <path id="au-me-tear-r" d="M 30 -356 Q 24 -342 30 -336 Q 36 -342 30 -356 Z" fill="#9fd4ff" stroke="#e8f6ff" stroke-width="1.5" opacity="0"/>
+  </g>
+  
+</g></g>
+      <!-- the number you held -->
+      <g id="au-tag"><rect x="230" y="1010" width="140" height="80" rx="8" fill="#f2efe6" stroke="#0a0b12" stroke-width="5"/>
+        <text x="300" y="1066" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#0a0b12">#451</text></g>
+    </svg>
+    <div id="au-count" class="clip" data-start="0" data-duration="5.717" data-track-index="2">TANGKA <span class="n" id="au-n">1</span></div>
+    <div class="fx-vig"></div><div class="fx-grain" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>&quot;)"></div><style>.fx-vig{position:absolute;inset:0;pointer-events:none;z-index:40;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}.fx-grain{position:absolute;inset:-40px;pointer-events:none;z-index:41;opacity:.13;mix-blend-mode:overlay}</style>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+const MOUTHS = ['smile', 'flat', 'sad', 'open', 'forced', 'cry'];
+const MOODS = {
+  happy:   { m: 'smile',  bl: [0, -6, -8],   br: [0, -6, 8],   blush: .35 },
+  neutral: { m: 'flat',   bl: [0, 0, 0],     br: [0, 0, 0],    blush: 0 },
+  sad:     { m: 'sad',    bl: [0, -2, 16],   br: [0, -2, -16], blush: 0 },
+  cry:     { m: 'cry',    bl: [0, -6, 22],   br: [0, -6, -22], blush: .25 },
+  shock:   { m: 'open',   bl: [0, -16, 0],   br: [0, -16, 0],  blush: 0 },
+  forced:  { m: 'forced', bl: [0, -4, 12],   br: [0, -4, -12], blush: 0 },
+};
+// set a mood at time t (a 0.18 s change); brows turn about their inner ends
+function face(tl, id, mood, t, d = 0.18) {
+  const M = MOODS[mood];
+  MOUTHS.forEach(k => tl.to(`#${id}-m-${k}`, { opacity: k === M.m ? 1 : 0, duration: d * .6 }, t));
+  tl.to(`#${id}-brow-l`, { y: M.bl[1], rotation: M.bl[2], svgOrigin: '-14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-brow-r`, { y: M.br[1], rotation: M.br[2], svgOrigin: '14 -400', duration: d, ease: 'power2.out' }, t);
+  tl.to(`#${id}-blush`, { opacity: M.blush, duration: d }, t);
+}
+function blink(tl, id, t) {
+  tl.to(`#${id}-eyes`, { scaleY: .1, svgOrigin: '0 -372', duration: .06 }, t);
+  tl.to(`#${id}-eyes`, { scaleY: 1, svgOrigin: '0 -372', duration: .08 }, t + .07);
+}
+// tears roll down from t for n seconds, every 0.9 s
+function tears(tl, id, t, n, side = 'lr') {
+  for (let k = 0; k < Math.max(1, Math.floor(n / .9)); k++) {
+    [...side].forEach((sd, j) => {
+      const s = t + k * .9 + j * .35, sel = `#${id}-tear-${sd}`;
+      tl.fromTo(sel, { y: 0, opacity: 0 }, { keyframes: [{ opacity: 1, duration: .1 }, { y: 70, opacity: 0, duration: .7, ease: 'power1.in' }] }, s);
+    });
+  }
+}
+// small idle breathing for the whole body (finite repeats)
+function breathe(tl, id, dur, amt = .012) {
+  const n = Math.max(1, Math.floor(dur / 2.4));
+  tl.fromTo(`#${id}-body`, { scaleY: 1 }, { scaleY: 1 + amt, svgOrigin: '0 -144', duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, 0);
+}
+
+    const D = 5.717, WIN = 4.869;
+    breathe(tl, "au-me", D);
+    face(tl, "au-me", "neutral", 0);
+    tl.fromTo("#au-form", { y: 0, rotation: 0, svgOrigin: "775 800" }, { y: -10, rotation: 1.5, svgOrigin: "775 800", duration: D, ease: "none" }, 0);
+    for (let k = 0; k < 5; k++) {
+      const t = 0.5 + k * 0.42;
+      tl.fromTo("#au-st-" + k, { opacity: 0, scale: 2.4, svgOrigin: "775 800" }, { opacity: 1, scale: 1, svgOrigin: "775 800", duration: 0.12, ease: "power4.in" }, t);
+      tl.fromTo("#au-form", { x: 0 }, { keyframes: [{ x: -10, duration: .03 }, { x: 8, duration: .03 }, { x: 0, duration: .05 }] }, t + 0.12);
+      tl.set("#au-n", { textContent: String(k + 1) }, t);
+      face(tl, "au-me", k < 2 ? "sad" : "cry", t + 0.15);
+    }
+    tears(tl, "au-me", 1.5, Math.max(1, WIN - 1.8));
+    // the sixth try: the pass flips in, the stamps fall away, the face lights up
+    tl.set("#au-n", { textContent: "6" }, WIN - 0.6);
+    tl.to("#au-stamps", { opacity: 0, y: 120, duration: 0.3, ease: "power2.in" }, WIN - 0.5);
+    face(tl, "au-me", "shock", WIN - 0.45);
+    tl.fromTo("#au-pass", { opacity: 0, scale: .3, rotation: -25, svgOrigin: "775 735" }, { opacity: 1, scale: 1, rotation: 0, svgOrigin: "775 735", duration: 0.45, ease: "back.out(2)" }, WIN - 0.2);
+    face(tl, "au-me", "happy", WIN + 0.35);
+    tl.fromTo("#au-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -150, svgOrigin: "36 -284", duration: 0.35, ease: "back.out(2)" }, WIN + 0.3);
+    tl.fromTo("#au-me", { y: 0 }, { keyframes: [{ y: -40, duration: .18, ease: "power2.out" }, { y: 0, duration: .25, ease: "bounce.out" }] }, WIN + 0.35);
+    
+  (function(){ const g = document.querySelectorAll('.fx-grain'); const n = Math.floor(5.717 * 12);
+    const k = []; for (let i = 0; i < n; i++) { const h = Math.sin(i * 12.9898) * 43758.5453; const r = h - Math.floor(h);
+      k.push({ x: Math.round((r - .5) * 60), y: Math.round(((r * 7.3) % 1 - .5) * 60), duration: 1 / 12, ease: 'steps(1)' }); }
+    if (g.length && k.length) tl.fromTo(g, { x: 0, y: 0 }, { keyframes: k }, 0); })();
+
+    window.__timelines["audition"] = tl;
+  </script>
+</template>

@@ -1,0 +1,89 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1a1d2b; }
+    #au-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #au-count { position: absolute; left: 0; right: 0; top: 210px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700;
+      font-size: 64px; letter-spacing: .12em; color: #fff; text-shadow: 0 4px 20px #000; }
+    #au-count .n { display: inline-block; color: #ff4b4b; min-width: 60px; }
+  </style>
+  <div id="root" data-composition-id="audition" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="au-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <linearGradient id="au-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4058"/><stop offset=".6" stop-color="#6b6a78"/><stop offset="1" stop-color="#2b2d3a"/></linearGradient>
+        <linearGradient id="au-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2b0"/><stop offset=".45" stop-color="#f3c14b"/><stop offset="1" stop-color="#b5801c"/></linearGradient>
+        <radialGradient id="au-shine" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe07a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd040" stop-opacity="0"/></radialGradient>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#au-sky)"/>
+      <!-- an audition hall: a banner, a long queue in the rain-grey light -->
+      <rect x="0" y="1180" width="1080" height="740" fill="#22242f"/>
+      <rect x="120" y="330" width="840" height="120" rx="10" fill="#2a2e44" stroke="#151724" stroke-width="5"/>
+      <text x="540" y="410" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="64" fill="#e9e6da" letter-spacing="6">AUDITION</text>
+      <g opacity=".55">
+        <g fill="#141621">
+          <circle cx="640" cy="1000" r="38"/><rect x="616" y="1036" width="48" height="120" rx="18"/>
+          <circle cx="740" cy="985" r="36"/><rect x="718" y="1019" width="44" height="118" rx="17"/>
+          <circle cx="840" cy="975" r="34"/><rect x="820" y="1007" width="40" height="114" rx="16"/>
+          <circle cx="930" cy="968" r="31"/><rect x="912" y="997" width="36" height="108" rx="15"/>
+          <circle cx="1010" cy="962" r="29"/><rect x="994" y="989" width="32" height="104" rx="14"/>
+        </g>
+      </g>
+      <!-- the form with your photo -->
+      <g id="au-form">
+        <rect x="560" y="520" width="430" height="560" rx="12" fill="#ecebe4" stroke="#0a0b12" stroke-width="6"/>
+        <rect x="600" y="560" width="160" height="190" fill="#c9c7bd" stroke="#0a0b12" stroke-width="4"/>
+        <circle cx="680" cy="630" r="44" fill="#c08a63" stroke="#0a0b12" stroke-width="4"/>
+        <path d="M 636 628 C 636 580 724 580 724 628 C 712 606 648 606 636 628 Z" fill="#15141b"/>
+        <rect x="640" y="676" width="80" height="74" rx="20" fill="#3f6aa8"/>
+        <g stroke="#9a978a" stroke-width="8" stroke-linecap="round"><path d="M 790 590 L 950 590"/><path d="M 790 630 L 930 630"/><path d="M 790 670 L 950 670"/>
+          <path d="M 610 800 L 950 800"/><path d="M 610 845 L 900 845"/><path d="M 610 890 L 950 890"/><path d="M 610 935 L 860 935"/></g>
+        <g id="au-stamps" font-family="Oswald" font-weight="700" text-anchor="middle">
+          <g id="au-st-0"><g transform="rotate(-14 775 980)"><rect x="625" y="940" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="775" y="1004" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-1"><g transform="rotate(9 760 760)"><rect x="610" y="720" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="760" y="784" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-2"><g transform="rotate(-4 790 640)"><rect x="640" y="600" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="790" y="664" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-3"><g transform="rotate(18 740 880)"><rect x="590" y="840" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="740" y="904" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+          <g id="au-st-4"><g transform="rotate(-22 770 820)"><rect x="620" y="780" width="300" height="84" rx="8" fill="none" stroke="#d62b2b" stroke-width="8"/><text x="770" y="844" font-size="56" fill="#d62b2b">HINDI PASADO</text></g></g>
+        </g>
+      </g>
+      <!-- the gold housemate pass -->
+      <g id="au-pass" opacity="0">
+        <circle cx="775" cy="790" r="420" fill="url(#au-shine)"/>
+        <rect x="575" y="610" width="400" height="250" rx="22" fill="url(#au-gold)" stroke="#5a3d06" stroke-width="7"/>
+        <text x="775" y="700" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="40" fill="#5a3d06" letter-spacing="4">OFFICIAL</text>
+        <text x="775" y="775" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="72" fill="#3d2900">HOUSEMATE</text>
+        <circle cx="775" cy="822" r="10" fill="#3d2900"/>
+      </g>
+      {{PERSON:{"id":"au-me","x":300,"y":1330,"s":1.18,"shirt":"#3f6aa8","pattern":"stripes"}}}
+      <!-- the number you held -->
+      <g id="au-tag"><rect x="230" y="1010" width="140" height="80" rx="8" fill="#f2efe6" stroke="#0a0b12" stroke-width="5"/>
+        <text x="300" y="1066" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="44" fill="#0a0b12">#451</text></g>
+    </svg>
+    <div id="au-count" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2">TANGKA <span class="n" id="au-n">1</span></div>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, WIN = {{CUE:s2:2}};
+    breathe(tl, "au-me", D);
+    face(tl, "au-me", "neutral", 0);
+    tl.fromTo("#au-form", { y: 0, rotation: 0, svgOrigin: "775 800" }, { y: -10, rotation: 1.5, svgOrigin: "775 800", duration: D, ease: "none" }, 0);
+    for (let k = 0; k < 5; k++) {
+      const t = 0.5 + k * 0.42;
+      tl.fromTo("#au-st-" + k, { opacity: 0, scale: 2.4, svgOrigin: "775 800" }, { opacity: 1, scale: 1, svgOrigin: "775 800", duration: 0.12, ease: "power4.in" }, t);
+      tl.fromTo("#au-form", { x: 0 }, { keyframes: [{ x: -10, duration: .03 }, { x: 8, duration: .03 }, { x: 0, duration: .05 }] }, t + 0.12);
+      tl.set("#au-n", { textContent: String(k + 1) }, t);
+      face(tl, "au-me", k < 2 ? "sad" : "cry", t + 0.15);
+    }
+    tears(tl, "au-me", 1.5, Math.max(1, WIN - 1.8));
+    // the sixth try: the pass flips in, the stamps fall away, the face lights up
+    tl.set("#au-n", { textContent: "6" }, WIN - 0.6);
+    tl.to("#au-stamps", { opacity: 0, y: 120, duration: 0.3, ease: "power2.in" }, WIN - 0.5);
+    face(tl, "au-me", "shock", WIN - 0.45);
+    tl.fromTo("#au-pass", { opacity: 0, scale: .3, rotation: -25, svgOrigin: "775 735" }, { opacity: 1, scale: 1, rotation: 0, svgOrigin: "775 735", duration: 0.45, ease: "back.out(2)" }, WIN - 0.2);
+    face(tl, "au-me", "happy", WIN + 0.35);
+    tl.fromTo("#au-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -150, svgOrigin: "36 -284", duration: 0.35, ease: "back.out(2)" }, WIN + 0.3);
+    tl.fromTo("#au-me", { y: 0 }, { keyframes: [{ y: -40, duration: .18, ease: "power2.out" }, { y: 0, duration: .25, ease: "bounce.out" }] }, WIN + 0.35);
+    {{FXJS}}
+    window.__timelines["audition"] = tl;
+  </script>
+</template>

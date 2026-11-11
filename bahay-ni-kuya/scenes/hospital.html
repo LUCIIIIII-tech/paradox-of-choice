@@ -1,0 +1,90 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #0a0b12; }
+    #hs-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #hs-tag { position: absolute; left: 0; right: 0; top: 190px; text-align: center; font-family: "Oswald", sans-serif; font-weight: 700;
+      font-size: 44px; letter-spacing: .3em; color: #ff4b4b; text-shadow: 0 4px 20px #000; }
+  </style>
+  <div id="root" data-composition-id="hospital" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="hs-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="1">
+      <defs>
+        <clipPath id="hs-top"><rect x="0" y="0" width="1080" height="700"/></clipPath>
+        <clipPath id="hs-bot"><rect x="0" y="720" width="1080" height="1200"/></clipPath>
+        <radialGradient id="hs-disco1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff4fd8" stop-opacity=".55"/><stop offset="1" stop-color="#ff4fd8" stop-opacity="0"/></radialGradient>
+        <radialGradient id="hs-disco2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4fd6ff" stop-opacity=".5"/><stop offset="1" stop-color="#4fd6ff" stop-opacity="0"/></radialGradient>
+        <linearGradient id="hs-ward" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c8cf"/><stop offset="1" stop-color="#6d7f88"/></linearGradient>
+        <radialGradient id="hs-phone" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9fe0ff" stop-opacity=".6"/><stop offset="1" stop-color="#9fe0ff" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- INSIDE: the task, music, lights, you dancing and smiling -->
+      <g clip-path="url(#hs-top)">
+        <rect width="1080" height="700" fill="#1b1036"/>
+        <circle id="hs-d1" cx="250" cy="320" r="380" fill="url(#hs-disco1)"/>
+        <circle id="hs-d2" cx="830" cy="380" r="380" fill="url(#hs-disco2)"/>
+        <rect x="0" y="600" width="1080" height="100" fill="#120a24"/>
+        <g id="hs-dancer">{{PERSON:{"id":"hs-me","x":540,"y":680,"s":0.92,"shirt":"#3f6aa8","pattern":"stripes"}}}</g>
+        <text x="60" y="660" font-family="Oswald" font-weight="700" font-size="40" fill="#ffd54a" letter-spacing="3">WEEKLY TASK</text>
+      </g>
+      <!-- the wall between -->
+      <rect x="0" y="700" width="1080" height="20" fill="#05060b"/>
+      <g id="hs-lock" opacity="0"><circle cx="540" cy="710" r="58" fill="#d62b2b" stroke="#05060b" stroke-width="6"/>
+        <rect x="514" y="700" width="52" height="40" rx="6" fill="#fff"/><path d="M 522 702 L 522 686 Q 540 664 558 686 L 558 702" stroke="#fff" stroke-width="8" fill="none"/></g>
+      <!-- OUTSIDE: the ward, Nanay, the monitor, a phone ringing that no one may answer -->
+      <g clip-path="url(#hs-bot)" id="hs-ward-g">
+        <rect x="0" y="720" width="1080" height="1200" fill="url(#hs-ward)"/>
+        <rect x="0" y="1110" width="1080" height="810" fill="#55646c"/>
+        <g transform="translate(0 -250)">
+        <rect x="120" y="1150" width="760" height="190" rx="18" fill="#e9eef0" stroke="#0a0b12" stroke-width="6"/>
+        <rect x="130" y="1110" width="190" height="90" rx="30" fill="#f7f9fa" stroke="#0a0b12" stroke-width="5"/>
+        <g transform="translate(225 1160) rotate(-78)">
+          {{PERSON:{"id":"hs-nanay","x":0,"y":372,"s":0.82,"skin":"tan","shirt":"#a8c4d6","pattern":"dots","hair":"bun","hair_col":"#4a4752"}}}
+        </g>
+        <path d="M 300 1160 C 500 1140 700 1150 880 1170 L 880 1340 L 300 1340 Z" fill="#dfe7ea" stroke="#0a0b12" stroke-width="5"/>
+        </g>
+        <!-- the monitor -->
+        <rect x="830" y="820" width="200" height="150" rx="10" fill="#0b1416" stroke="#0a0b12" stroke-width="6"/>
+        <polyline id="hs-ecg" points="840,900 880,900 892,870 904,935 916,900 1020,900" stroke="#4dff9a" stroke-width="4" fill="none"/>
+        <text x="930" y="955" text-anchor="middle" font-family="Oswald" font-size="28" fill="#4dff9a">♥ 58</text>
+        <!-- the phone on the table -->
+        <g transform="translate(-60 -250)">
+        <circle id="hs-pglow" cx="960" cy="1250" r="150" fill="url(#hs-phone)" opacity="0"/>
+        <g id="hs-phone-g"><rect x="915" y="1180" width="90" height="150" rx="14" fill="#11151c" stroke="#0a0b12" stroke-width="5"/>
+          <rect id="hs-pscreen" x="923" y="1190" width="74" height="122" rx="8" fill="#1a2430"/>
+          <text x="960" y="1240" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="20" fill="#fff">ANAK</text>
+          <text x="960" y="1268" text-anchor="middle" font-family="Oswald" font-size="15" fill="#9fe0ff">tumatawag...</text></g>
+        </g>
+      </g>
+    </svg>
+    <div id="hs-tag" class="clip" data-start="0" data-duration="{{DUR}}" data-track-index="2">DAHILAN #3</div>
+    {{FX}}
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    {{FACEJS}}
+    const D = {{DUR}}, S8 = {{LINE:s8}}, OSP = {{CUE:s8:6}}, BAWAL = {{CUE:s9:1}};
+    // dancing: a seeded, finite bounce with arms up
+    face(tl, "hs-me", "happy", 0);
+    const nb = Math.floor(D / .5);
+    tl.fromTo("#hs-me", { y: 0 }, { y: -26, duration: .25, ease: "sine.inOut", yoyo: true, repeat: nb * 2 - 1 }, 0);
+    tl.fromTo("#hs-me-arm-l", { rotation: 140, svgOrigin: "-36 -284" }, { rotation: 100, svgOrigin: "-36 -284", duration: .25, yoyo: true, repeat: nb * 2 - 1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hs-me-arm-r", { rotation: -100, svgOrigin: "36 -284" }, { rotation: -140, svgOrigin: "36 -284", duration: .25, yoyo: true, repeat: nb * 2 - 1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hs-d1", { x: 0 }, { x: 420, duration: 1, yoyo: true, repeat: 2 * Math.max(1, Math.floor(D / 2)) - 1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#hs-d2", { x: 0 }, { x: -420, duration: 1, yoyo: true, repeat: 2 * Math.max(1, Math.floor(D / 2)) - 1, ease: "sine.inOut" }, 0);
+    // Nanay: eyes closed most of the time, a weak breath
+    face(tl, "hs-nanay", "sad", 0);
+    tl.fromTo("#hs-nanay-eyes", { scaleY: 1, svgOrigin: "0 -372" }, { scaleY: .12, svgOrigin: "0 -372", duration: .5 }, .2);
+    // the monitor line scrolls, the beat on the heartbeat
+    const nE = Math.max(1, Math.floor(D / 1.0));
+    tl.fromTo("#hs-ecg", { x: 0 }, { x: -60, duration: 1, ease: "none", repeat: nE - 1 }, 0);
+    // the phone rings (light + buzz) from "ospital", unanswered
+    tl.fromTo("#hs-pglow", { opacity: 0 }, { opacity: 1, duration: .1 }, OSP);
+    const k = []; for (let i = 0; i < Math.floor((D - OSP) / .06); i++) k.push({ x: (i % 2 ? 4 : -4), duration: .06, ease: "none" });
+    if (k.length) tl.fromTo("#hs-phone-g", { x: 0 }, { keyframes: k }, OSP);
+    tl.fromTo("#hs-pscreen", { attr: { fill: "#1a2430" } }, { attr: { fill: "#2b5a7a" }, duration: .1 }, OSP);
+    // "bawal": the red lock slams onto the wall; your smile turns forced
+    tl.fromTo("#hs-lock", { opacity: 0, scale: 2.2, svgOrigin: "540 710" }, { opacity: 1, scale: 1, svgOrigin: "540 710", duration: .2, ease: "power4.in" }, BAWAL - .1);
+    face(tl, "hs-me", "forced", BAWAL + .2);
+    tl.fromTo("#hs-ward-g", { scale: 1, svgOrigin: "540 1250" }, { scale: 1.08, svgOrigin: "540 1250", duration: D, ease: "none" }, 0);
+    {{FXJS}}
+    window.__timelines["hospital"] = tl;
+  </script>
+</template>

@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #05060b; }
+    #hk-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #hk-title { position: absolute; left: 0; right: 0; top: 230px; text-align: center; font-family: "Oswald", sans-serif;
+      font-weight: 700; font-size: 58px; letter-spacing: .28em; color: rgba(235,238,250,.9); text-shadow: 0 4px 24px #000; }
+    #hk-title b { color: #ff3b3b; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="hk-svg" viewBox="0 0 1080 1920" class="clip" data-start="0" data-duration="4.713" data-track-index="1">
+      <defs>
+        <radialGradient id="hk-wall" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#1b2140"/><stop offset=".55" stop-color="#0b0d1c"/><stop offset="1" stop-color="#030409"/></radialGradient>
+        <radialGradient id="hk-lens" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#3b4a7a"/><stop offset=".35" stop-color="#121733"/><stop offset="1" stop-color="#020208"/></radialGradient>
+        <radialGradient id="hk-red" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5050" stop-opacity=".95"/><stop offset=".25" stop-color="#ff2a2a" stop-opacity=".45"/><stop offset="1" stop-color="#ff0000" stop-opacity="0"/></radialGradient>
+        <radialGradient id="hk-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fa8ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fa8ff" stop-opacity="0"/></radialGradient>
+        <clipPath id="hk-eyeclip"><path id="hk-eyeshape" d="M 140 860 Q 540 860 940 860 Q 540 860 140 860 Z"/></clipPath>
+      </defs>
+      <rect width="1080" height="1920" fill="url(#hk-wall)"/>
+      <!-- the house at night: a ceiling line, two doors, a couch silhouette -->
+      <path d="M 0 1360 L 1080 1360 L 1080 1920 L 0 1920 Z" fill="#06070e"/>
+      <path d="M 0 1360 L 1080 1360" stroke="#2a3360" stroke-width="3" opacity=".6"/>
+      <rect x="70" y="980" width="170" height="380" rx="6" fill="#080a16" stroke="#1d2445" stroke-width="4"/>
+      <rect x="840" y="980" width="170" height="380" rx="6" fill="#080a16" stroke="#1d2445" stroke-width="4"/>
+      <path d="M 300 1360 L 300 1270 Q 300 1235 340 1235 L 740 1235 Q 780 1235 780 1270 L 780 1360 Z" fill="#090b18" stroke="#1b2242" stroke-width="4"/>
+      <circle cx="540" cy="860" r="520" fill="url(#hk-glow)"/>
+      <g id="hk-cam">
+        <!-- housing -->
+        <circle cx="540" cy="860" r="330" fill="#0c0f1d" stroke="#232b52" stroke-width="10"/>
+        <circle cx="540" cy="860" r="300" fill="#141a33"/>
+        <!-- the eye: lens visible through the lids -->
+        <g clip-path="url(#hk-eyeclip)">
+          <rect x="120" y="500" width="840" height="720" fill="#0a0d1d"/>
+          <g id="hk-iris">
+            <circle cx="540" cy="860" r="230" fill="url(#hk-lens)" stroke="#2c3768" stroke-width="6"/>
+            <circle cx="540" cy="860" r="170" fill="none" stroke="#3a4a86" stroke-width="3" opacity=".7"/>
+            <circle cx="540" cy="860" r="120" fill="#04050c" stroke="#1d2650" stroke-width="5"/>
+            <path d="M 540 740 L 600 860 L 540 980 L 480 860 Z" fill="#070914" opacity=".85"/>
+            <path d="M 420 860 L 540 800 L 660 860 L 540 920 Z" fill="#070914" opacity=".6"/>
+            <ellipse cx="480" cy="790" rx="58" ry="30" fill="#c7d6ff" opacity=".28" transform="rotate(-30 480 790)"/>
+            <circle cx="610" cy="930" r="14" fill="#c7d6ff" opacity=".25"/>
+          </g>
+          <circle id="hk-pupil-red" cx="540" cy="860" r="34" fill="#ff2b2b" opacity="0"/>
+        </g>
+        <path id="hk-lidline" d="M 140 860 Q 540 860 940 860" stroke="#3a4680" stroke-width="6" fill="none"/>
+        <!-- REC light -->
+        <circle id="hk-recglow" cx="790" cy="610" r="120" fill="url(#hk-red)" opacity="0"/>
+        <circle id="hk-rec" cx="790" cy="610" r="20" fill="#3a0d10" stroke="#05060b" stroke-width="5"/>
+      </g>
+      <rect id="hk-redwash" width="1080" height="1920" fill="#ff1a1a" opacity="0" style="mix-blend-mode:overlay"/>
+    </svg>
+    <div id="hk-title" class="clip" data-start="0" data-duration="4.713" data-track-index="2"><span id="hk-title-in">BAHAY NI <b>KUYA</b></span></div>
+    <div class="fx-vig"></div><div class="fx-grain" style="background-image:url(&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .55 0'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>&quot;)"></div><style>.fx-vig{position:absolute;inset:0;pointer-events:none;z-index:40;background:radial-gradient(ellipse 75% 60% at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.62) 100%)}.fx-grain{position:absolute;inset:-40px;pointer-events:none;z-index:41;opacity:.13;mix-blend-mode:overlay}</style>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = 4.713;
+    tl.fromTo("#hk-cam", { scale: 1, svgOrigin: "540 860" }, { scale: 1.16, svgOrigin: "540 860", duration: D, ease: "none" }, 0);
+    // the lids open like an eye
+    tl.fromTo("#hk-eyeshape", { attr: { d: "M 140 860 Q 540 830 940 860 Q 540 890 140 860 Z" } },
+      { attr: { d: "M 140 860 Q 540 520 940 860 Q 540 1200 140 860 Z" }, duration: 0.9, ease: "power3.inOut" }, 0.35);
+    tl.fromTo("#hk-lidline", { attr: { d: "M 140 860 Q 540 830 940 860" }, opacity: 1 }, { attr: { d: "M 140 860 Q 540 520 940 860" }, opacity: 0, duration: 0.9, ease: "power3.inOut" }, 0.35);
+    tl.fromTo("#hk-iris", { scale: 1.25, rotation: -40, svgOrigin: "540 860" }, { scale: 1, rotation: 0, svgOrigin: "540 860", duration: 1.4, ease: "power3.out" }, 0.4);
+    // REC on
+    tl.fromTo("#hk-rec", { attr: { fill: "#3a0d10" } }, { attr: { fill: "#ff3030" }, duration: 0.08 }, 1.1);
+    tl.fromTo("#hk-recglow", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.1);
+    tl.fromTo("#hk-pupil-red", { opacity: 0, scale: .4, svgOrigin: "540 860" }, { opacity: .85, scale: 1, svgOrigin: "540 860", duration: 0.5, ease: "power2.out" }, 1.15);
+    tl.fromTo("#hk-redwash", { opacity: 0 }, { keyframes: [{ opacity: .35, duration: .08 }, { opacity: .1, duration: .6 }] }, 1.1);
+    const n = Math.max(1, Math.floor((D - 1.4) / 1.0));
+    tl.fromTo("#hk-recglow", { scale: 1, svgOrigin: "790 610" }, { scale: 1.25, svgOrigin: "790 610", duration: .5, yoyo: true, repeat: n * 2 - 1, ease: "sine.inOut" }, 1.4);
+    tl.fromTo("#hk-title-in", { opacity: .85 }, { opacity: 1, duration: D, ease: "none" }, 0);
+    
+  (function(){ const g = document.querySelectorAll('.fx-grain'); const n = Math.floor(4.713 * 12);
+    const k = []; for (let i = 0; i < n; i++) { const h = Math.sin(i * 12.9898) * 43758.5453; const r = h - Math.floor(h);
+      k.push({ x: Math.round((r - .5) * 60), y: Math.round(((r * 7.3) % 1 - .5) * 60), duration: 1 / 12, ease: 'steps(1)' }); }
+    if (g.length && k.length) tl.fromTo(g, { x: 0, y: 0 }, { keyframes: k }, 0); })();
+
+    window.__timelines["hook"] = tl;
+  </script>
+</template>
