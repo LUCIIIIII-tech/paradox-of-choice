@@ -1,2 +1,6 @@
 out/
 main.js
+voices/
+tts.log
+*.mp4
+poster.jpg

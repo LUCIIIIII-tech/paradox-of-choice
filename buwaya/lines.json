@@ -1,50 +1,343 @@
 [
- {"id": "h1", "shot": "hook", "voice": "narrator", "gap": 0.4, "seed": 11, "style": "low, ominous, slow",
-  "text": "Ang Pilipinas daw... ang bansang may pinakamaraming buwaya.", "key": ["buwaya."]},
- {"id": "h2", "shot": "hook", "voice": "narrator", "gap": 0.3, "style": "low, bitter",
-  "text": "Pero hindi sila nakatira sa ilog.", "key": ["hindi", "ilog."]},
- {"id": "c1", "shot": "bridge", "voice": "narrator", "gap": 0.6, "style": "soft, sad, nostalgic",
-  "text": "Bata ka pa lang, dalawang oras ka nang naglalakad papuntang eskwela.", "key": ["dalawang"]},
- {"id": "c2", "shot": "bridge", "voice": "narrator", "gap": 0.2, "style": "tense, quiet",
-  "text": "Tumatawid ka ng ilog... sa isang lubid.", "key": ["lubid."]},
- {"id": "c3", "shot": "bridge", "voice": "narrator", "gap": 0.3, "style": "bitter, slow",
-  "text": "Ang tulay? Isang tarpaulin lang. Proyekto ng inyong lingkod.", "key": ["tarpaulin", "lingkod."]},
- {"id": "k1", "shot": "classroom", "voice": "narrator", "gap": 0.5, "style": "sad, heavy",
-  "text": "Animnapu kayo sa isang kwarto. Butas ang bubong. Umuulan sa kwaderno mo.", "key": ["Animnapu", "Butas"]},
- {"id": "w1", "shot": "salary", "voice": "narrator", "gap": 0.6, "style": "tired, flat",
-  "text": "Lumaki ka. Nagtrabaho ka. Bawat sweldo, may kaltas.", "key": ["kaltas."]},
- {"id": "w2", "shot": "salary", "voice": "narrator", "gap": 0.2, "style": "dry, bitter",
-  "text": "Buwis daw. Para sa bayan.", "key": ["bayan."]},
- {"id": "w3", "shot": "salary", "voice": "narrator", "gap": 0.2, "style": "ominous, slow",
-  "text": "Pero ang piso mo, lumilipad... papunta sa iisang bahay.", "key": ["iisang"]},
- {"id": "m1", "shot": "mansion", "voice": "narrator", "gap": 0.4, "style": "cold, disgusted, slow",
-  "text": "Doon nakatira ang buwaya. Naka-barong. Nakangiti. Nagbibilang.", "key": ["buwaya.", "Nagbibilang."]},
- {"id": "f1", "shot": "flood", "voice": "narrator", "gap": 0.6, "style": "bitter",
-  "text": "Bilyon-bilyon daw ang flood control.", "key": ["Bilyon-bilyon"]},
- {"id": "f2", "shot": "flood", "voice": "narrator", "gap": 0.2, "style": "sad, heavy",
-  "text": "Pero tuwing umuulan, lubog pa rin ang bahay n'yo.", "key": ["lubog"]},
- {"id": "o1", "shot": "hospital", "voice": "narrator", "gap": 0.6, "style": "urgent, worried",
-  "text": "Isinugod mo si Nanay sa ospital.", "key": ["Nanay"]},
- {"id": "o2", "shot": "hospital", "voice": "narrator", "gap": 0.2, "style": "sad, voice shaking",
-  "text": "Walang kama. Sa hallway siya nakahiga.", "key": ["Walang", "hallway"]},
- {"id": "o3", "shot": "hospital", "voice": "narrator", "gap": 0.2, "style": "tired, bitter",
-  "text": "Ikaw pa ang bumili ng gamot.", "key": ["gamot."]},
- {"id": "e1", "shot": "election", "voice": "narrator", "gap": 0.6, "style": "ominous",
-  "text": "Tapos dumating ang eleksyon.", "key": ["eleksyon."]},
- {"id": "e2", "shot": "election", "voice": "narrator", "gap": 0.2, "style": "cold, slow",
-  "text": "Nasa harap ng bahay mo ang buwaya. May dalang bigas... at limang daan.", "key": ["buwaya.", "limang"]},
- {"id": "e3", "shot": "election", "voice": "narrator", "gap": 0.2, "style": "quiet, bitter",
-  "text": "Nakangiti. Parang kaibigan.", "key": ["kaibigan."]},
- {"id": "t1", "shot": "twist", "voice": "narrator", "gap": 0.6, "style": "slow, heavy, revealing",
-  "text": "Hindi sila lumalaki sa ilog.", "key": ["ilog."]},
- {"id": "t2", "shot": "twist", "voice": "narrator", "gap": 0.3, "style": "slow, haunting",
-  "text": "Lumalaki sila... dahil pinapakain natin.", "key": ["pinapakain"]},
- {"id": "z1", "shot": "end", "voice": "narrator", "gap": 0.6, "style": "firm, quiet",
-  "text": "Kaya sa susunod na iabot sa'yo ang sobre...", "key": ["sobre..."]},
- {"id": "z2", "shot": "end", "voice": "narrator", "gap": 0.2, "style": "firm, emotional",
-  "text": "Tandaan mo ang lubid. Ang bubong. Ang hallway.", "key": ["lubid.", "hallway."]},
- {"id": "z3", "shot": "end", "voice": "narrator", "gap": 0.3, "style": "strong, determined",
-  "text": "Ikaw ang may kapangyarihan. Hindi sila.", "key": ["kapangyarihan.", "Hindi"]},
- {"id": "cta", "shot": "cta", "voice": "narrator", "gap": 0.5, "style": "soft, asking",
-  "text": "Tatanggapin mo ba ang sobre?", "key": ["sobre?"]}
+ {
+  "id": "h1",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.4,
+  "seed": 11,
+  "style": "low, ominous, slow",
+  "text": "Ang Pilipinas daw... ang bansang may pinakamaraming buwaya.",
+  "key": [
+   "buwaya."
+  ]
+ },
+ {
+  "id": "h2",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "low, bitter",
+  "text": "Pero hindi sila nakatira sa ilog.",
+  "key": [
+   "hindi",
+   "ilog."
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "bridge",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "soft, sad, nostalgic",
+  "text": "Bata ka pa lang, dalawang oras ka nang naglalakad papuntang eskwela.",
+  "key": [
+   "dalawang"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "bridge",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "tense, quiet",
+  "text": "Tumatawid ka ng ilog... sa isang lubid.",
+  "key": [
+   "lubid."
+  ]
+ },
+ {
+  "id": "c3",
+  "shot": "bridge",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "bitter, slow",
+  "text": "Ang tulay? Isang tarpaulin lang. Proyekto ng inyong lingkod.",
+  "key": [
+   "tarpaulin",
+   "lingkod."
+  ]
+ },
+ {
+  "id": "c3b",
+  "shot": "bridge",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "sad, tired",
+  "text": "Araw-araw. Basa ang sapatos mo pagdating sa klase.",
+  "key": [
+   "Basa"
+  ]
+ },
+ {
+  "id": "k1",
+  "shot": "classroom",
+  "voice": "narrator",
+  "gap": 0.5,
+  "style": "sad, heavy",
+  "text": "Animnapu kayo sa isang kwarto. Butas ang bubong. Umuulan sa kwaderno mo.",
+  "key": [
+   "Animnapu",
+   "Butas"
+  ]
+ },
+ {
+  "id": "k1b",
+  "shot": "classroom",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "bitter, dry",
+  "text": "Pero sa balita, may bagong school building daw. Sa papel lang.",
+  "key": [
+   "papel"
+  ]
+ },
+ {
+  "id": "w1",
+  "shot": "salary",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "tired, flat",
+  "text": "Lumaki ka. Nagtrabaho ka. Bawat sweldo, may kaltas.",
+  "key": [
+   "kaltas."
+  ]
+ },
+ {
+  "id": "w2",
+  "shot": "salary",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "dry, bitter",
+  "text": "Buwis daw. Para sa bayan.",
+  "key": [
+   "bayan."
+  ]
+ },
+ {
+  "id": "w3",
+  "shot": "salary",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "ominous, slow",
+  "text": "Pero ang piso mo, lumilipad... papunta sa iisang bahay.",
+  "key": [
+   "iisang"
+  ]
+ },
+ {
+  "id": "m1",
+  "shot": "mansion",
+  "voice": "narrator",
+  "gap": 0.4,
+  "style": "cold, disgusted, slow",
+  "text": "Doon nakatira ang buwaya. Naka-barong. Nakangiti. Nagbibilang.",
+  "key": [
+   "buwaya.",
+   "Nagbibilang."
+  ]
+ },
+ {
+  "id": "m1b",
+  "shot": "mansion",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "cold, slow",
+  "text": "Ang perang para sa tulay mo... nasa mesa niya.",
+  "key": [
+   "tulay",
+   "mesa"
+  ]
+ },
+ {
+  "id": "f1",
+  "shot": "flood",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "bitter",
+  "text": "Bilyon-bilyon daw ang flood control.",
+  "key": [
+   "Bilyon-bilyon"
+  ]
+ },
+ {
+  "id": "f2",
+  "shot": "flood",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "sad, heavy",
+  "text": "Pero tuwing umuulan, lubog pa rin ang bahay n'yo.",
+  "key": [
+   "lubog"
+  ]
+ },
+ {
+  "id": "f2b",
+  "shot": "flood",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "tired, broken",
+  "text": "Nawala ang lahat ng gamit n'yo. Ulit.",
+  "key": [
+   "Ulit."
+  ]
+ },
+ {
+  "id": "o1",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "urgent, worried",
+  "text": "Isinugod mo si Nanay sa ospital.",
+  "key": [
+   "Nanay"
+  ]
+ },
+ {
+  "id": "o2",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "sad, voice shaking",
+  "text": "Walang kama. Sa hallway siya nakahiga.",
+  "key": [
+   "Walang",
+   "hallway"
+  ]
+ },
+ {
+  "id": "o3",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "tired, bitter",
+  "text": "Ikaw pa ang bumili ng gamot.",
+  "key": [
+   "gamot."
+  ]
+ },
+ {
+  "id": "o3b",
+  "shot": "hospital",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "bitter, quiet",
+  "text": "Habang ang buwaya, sa abroad nagpapagamot.",
+  "key": [
+   "abroad"
+  ]
+ },
+ {
+  "id": "e1",
+  "shot": "election",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "ominous",
+  "text": "Tapos dumating ang eleksyon.",
+  "key": [
+   "eleksyon."
+  ]
+ },
+ {
+  "id": "e2",
+  "shot": "election",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "cold, slow",
+  "text": "Nasa harap ng bahay mo ang buwaya. May dalang bigas... at limang daan.",
+  "key": [
+   "buwaya.",
+   "limang"
+  ]
+ },
+ {
+  "id": "e3",
+  "shot": "election",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "quiet, bitter",
+  "text": "Nakangiti. Parang kaibigan.",
+  "key": [
+   "kaibigan."
+  ]
+ },
+ {
+  "id": "e3b",
+  "shot": "election",
+  "voice": "narrator",
+  "gap": 0.4,
+  "style": "ashamed, quiet, slow",
+  "text": "Noong una... tinanggap mo. Gutom ka eh.",
+  "key": [
+   "tinanggap",
+   "Gutom"
+  ]
+ },
+ {
+  "id": "t1",
+  "shot": "twist",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "slow, heavy, revealing",
+  "text": "Hindi sila lumalaki sa ilog.",
+  "key": [
+   "ilog."
+  ]
+ },
+ {
+  "id": "t2",
+  "shot": "twist",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "slow, haunting",
+  "text": "Lumalaki sila... dahil pinapakain natin.",
+  "key": [
+   "pinapakain"
+  ]
+ },
+ {
+  "id": "z1",
+  "shot": "end",
+  "voice": "narrator",
+  "gap": 0.6,
+  "style": "firm, quiet",
+  "text": "Kaya sa susunod na iabot sa'yo ang sobre...",
+  "key": [
+   "sobre..."
+  ]
+ },
+ {
+  "id": "z2",
+  "shot": "end",
+  "voice": "narrator",
+  "gap": 0.2,
+  "style": "firm, emotional",
+  "text": "Tandaan mo ang lubid. Ang bubong. Ang hallway.",
+  "key": [
+   "lubid.",
+   "hallway."
+  ]
+ },
+ {
+  "id": "z3",
+  "shot": "end",
+  "voice": "narrator",
+  "gap": 0.3,
+  "style": "strong, determined",
+  "text": "Ikaw ang may kapangyarihan. Hindi sila.",
+  "key": [
+   "kapangyarihan.",
+   "Hindi"
+  ]
+ },
+ {
+  "id": "cta",
+  "shot": "cta",
+  "voice": "narrator",
+  "gap": 0.5,
+  "style": "soft, asking",
+  "text": "Tatanggapin mo ba ang sobre?",
+  "key": [
+   "sobre?"
+  ]
+ }
 ]
