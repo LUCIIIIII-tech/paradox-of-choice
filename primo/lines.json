@@ -1,0 +1,192 @@
+[
+ {
+  "id": "h1",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.15,
+  "seed": 11,
+  "text": "Mahigit isandaang reklamo sa MTRCB.",
+  "key": [
+   "isandaang",
+   "MTRCB."
+  ]
+ },
+ {
+  "id": "h2",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.15,
+  "text": "At isa sa mga eksenang pinag-uusapan... ay ito.",
+  "key": [
+   "ito."
+  ]
+ },
+ {
+  "id": "i1",
+  "shot": "intro",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Si Primo. Ang kwelang creator ng Taguig. Pumasok sa bahay ni Kuya para magpasaya.",
+  "key": [
+   "Primo.",
+   "magpasaya."
+  ]
+ },
+ {
+  "id": "i2",
+  "shot": "intro",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Pero sa loob, iba ang naging laro.",
+  "key": [
+   "iba"
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "calix",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sa unang linggo pa lang, may nagsabing pumipili raw siya ng kinakausap.",
+  "key": [
+   "pumipili"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "calix",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Hinarap niya. Nag-sorry siya. Pero inamin niya, minsan, nag-iisa siya sa loob.",
+  "key": [
+   "nag-iisa"
+  ]
+ },
+ {
+  "id": "m1",
+  "shot": "mikee",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Tapos, ramdam daw niyang may ayaw sa kanya. Biro lang daw, sabi ng kasama niya.",
+  "key": [
+   "ayaw",
+   "Biro"
+  ]
+ },
+ {
+  "id": "n1",
+  "shot": "nomination",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Na-nominate siya. Isa sa tatlong pwedeng lumabas.",
+  "key": [
+   "Na-nominate"
+  ]
+ },
+ {
+  "id": "p1",
+  "shot": "punish",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Pero ang eksenang nagpainit sa internet... ay ang parusa.",
+  "key": [
+   "parusa."
+  ]
+ },
+ {
+  "id": "p2",
+  "shot": "punish",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Sa harap ng camera, tinawag siyang dookie. Pinaikot ang bote sa bibig niya habang pinapainom.",
+  "key": [
+   "dookie.",
+   "bote"
+  ]
+ },
+ {
+  "id": "r1",
+  "shot": "robbie",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Mamaya, tahimik niyang ikinuwento sa isang kaibigan ang sama ng loob niya.",
+  "key": [
+   "tahimik",
+   "sama"
+  ]
+ },
+ {
+  "id": "o1",
+  "shot": "online",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Nagalit ang netizens. Bullying na 'yan, sabi ng marami. Laro lang, sabi ng iba.",
+  "key": [
+   "Bullying",
+   "Laro"
+  ]
+ },
+ {
+  "id": "o2",
+  "shot": "online",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Ayon sa mga ulat, sinusuri na ng MTRCB ang mga reklamo. Pero hindi nila sinabi kung aling eksena.",
+  "key": [
+   "MTRCB",
+   "hindi"
+  ]
+ },
+ {
+  "id": "o3",
+  "shot": "online",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "At sa mga ulat na 'yon, wala pang paliwanag ang PBB.",
+  "key": [
+   "wala"
+  ]
+ },
+ {
+  "id": "v1",
+  "shot": "votes",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sa labas, may nangako pang isandaang libong boto para iligtas siya.",
+  "key": [
+   "isandaang",
+   "iligtas"
+  ]
+ },
+ {
+  "id": "t1",
+  "shot": "twist",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sa loob ng bahay, kapag ikaw ang naiiba...",
+  "key": [
+   "naiiba..."
+  ]
+ },
+ {
+  "id": "t2",
+  "shot": "twist",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Ikaw ang pinakamadaling pagtulungan.",
+  "key": [
+   "pagtulungan."
+  ]
+ },
+ {
+  "id": "cta",
+  "shot": "cta",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Ikaw, bullying ba 'yon, o laro lang? I-comment mo.",
+  "key": [
+   "bullying",
+   "laro"
+  ]
+ }
+]
