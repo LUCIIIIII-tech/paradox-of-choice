@@ -1,0 +1,230 @@
+[
+ {
+  "id": "h1",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.1,
+  "text": "Binigyan niya sila ng lahat. Pagkain. Tubig. Tirahan. Walang kaaway.",
+  "key": [
+   "lahat.",
+   "Pagkain.",
+   "Tubig.",
+   "Tirahan."
+  ],
+  "seed": 7
+ },
+ {
+  "id": "h2",
+  "shot": "hook",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "At namatay silang lahat.",
+  "key": [
+   "namatay",
+   "lahat."
+  ]
+ },
+ {
+  "id": "i1",
+  "shot": "build",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Noong 1968, gumawa ang scientist na si John Calhoun ng paraiso para sa mga daga. Tinawag niya itong Universe Twenty-Five.",
+  "key": [
+   "1968,",
+   "paraiso",
+   "Universe"
+  ]
+ },
+ {
+  "id": "i2",
+  "shot": "build",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Walong daga lang ang inilagay niya. Apat na lalaki, apat na babae.",
+  "key": [
+   "Walong"
+  ]
+ },
+ {
+  "id": "g1",
+  "shot": "grow",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Sa una, parang langit. Mabilis silang dumami.",
+  "key": [
+   "langit.",
+   "dumami."
+  ]
+ },
+ {
+  "id": "g2",
+  "shot": "grow",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Hanggang umabot sila sa mahigit dalawang libo.",
+  "key": [
+   "dalawang",
+   "libo."
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "crowd",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Tapos, may nasira. Hindi naubos ang pagkain. Naubos ang lugar ng bawat isa.",
+  "key": [
+   "nasira.",
+   "lugar"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "crowd",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Ang mga lalaki, nag-away nang walang dahilan. Ang mga ina, iniwan ang sarili nilang anak.",
+  "key": [
+   "nag-away",
+   "iniwan"
+  ]
+ },
+ {
+  "id": "b1",
+  "shot": "beauty",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "At may lumitaw na kakaibang grupo. Tinawag silang the beautiful ones.",
+  "key": [
+   "beautiful",
+   "ones."
+  ]
+ },
+ {
+  "id": "b2",
+  "shot": "beauty",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Hindi sila nakikipag-away. Hindi nanliligaw. Kumakain, natutulog, at nag-aayos lang ng balahibo.",
+  "key": [
+   "Kumakain,",
+   "natutulog,",
+   "balahibo."
+  ]
+ },
+ {
+  "id": "b3",
+  "shot": "dead",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Maganda silang tingnan. Pero patay na sila sa loob.",
+  "key": [
+   "patay",
+   "loob."
+  ]
+ },
+ {
+  "id": "d1",
+  "shot": "decline",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sa ika-siyam na raan at dalawampung araw, tumigil na silang magparami.",
+  "key": [
+   "ika-siyam",
+   "tumigil"
+  ]
+ },
+ {
+  "id": "d2",
+  "shot": "decline",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "May pagkain pa. May tubig pa. Pero wala nang marunong mabuhay.",
+  "key": [
+   "pagkain",
+   "tubig",
+   "mabuhay."
+  ]
+ },
+ {
+  "id": "d3",
+  "shot": "last",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Hanggang sa wala nang natira.",
+  "key": [
+   "wala",
+   "natira."
+  ]
+ },
+ {
+  "id": "t1",
+  "shot": "you",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Ngayon, tingnan mo ang sarili mo. Kain. Scroll. Tulog. Ulit.",
+  "key": [
+   "Kain.",
+   "Scroll.",
+   "Tulog.",
+   "Ulit."
+  ]
+ },
+ {
+  "id": "t2",
+  "shot": "you",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "May lahat ka na. Pero may dahilan ka pa bang bumangon?",
+  "key": [
+   "dahilan",
+   "bumangon?"
+  ]
+ },
+ {
+  "id": "t3",
+  "shot": "cells",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Hindi gutom ang pumatay sa kanila. Kawalan ng layunin.",
+  "key": [
+   "gutom",
+   "Kawalan",
+   "layunin."
+  ]
+ },
+ {
+  "id": "x1",
+  "shot": "cells",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Daga sila, hindi tao. Pero kilala mo na ang beautiful ones, 'di ba?",
+  "key": [
+   "beautiful",
+   "ones,"
+  ]
+ },
+ {
+  "id": "q1",
+  "shot": "end",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "I-send mo 'to sa kaibigan mong may lahat na, pero wala nang gana.",
+  "key": [
+   "I-send",
+   "gana."
+  ]
+ },
+ {
+  "id": "q2",
+  "shot": "cta",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Comment mo: ano'ng dahilan mo para bumangon bukas?",
+  "key": [
+   "dahilan",
+   "bumangon"
+  ]
+ }
+]
