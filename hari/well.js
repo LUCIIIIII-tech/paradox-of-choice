@@ -1,0 +1,72 @@
+
+const SK = { fair: ['#f3d3b6', '#d5a385', '#93634e'], tan: ['#d8a882', '#b07a58', '#6a4430'], morena: ['#c48a64', '#9a6444', '#5a3624'] }, HB = ['#1a141c', '#2a2232', '#4c4364'];
+// ================= Ang Hari ng mga Daga: the well, the rats, the field, the building =================
+// ---------- brown rat sprites for crowds: walking, eating, still, thin ----------
+const RSPR = {};
+function ratSpr(x, y, s, o = {}) { const kind = o.kind || 'walk', f = Math.floor((((o.ph || 0) / TAU) % 1 + 1) % 1 * 8), key = kind + (kind === 'walk' || kind === 'eat' ? f : '') + (o.thin ? 't' : '');
+  if (!RSPR[key]) { const S_ = 170, c = mk(Math.round(S_ * 2.6), Math.round(S_ * 1.15)); paint(c, () => { const cx = S_ * 1.55, cy = S_ * .62, base = { dens: .55, tailDroop: .25, dirt: o.thin ? .3 : 0 };
+      if (kind === 'walk') rat(cx, cy, S_, { ...base, t: f * .4, walk: f / 8 * TAU });
+      else if (kind === 'eat') rat(cx, cy + S_ * .04, S_, { ...base, t: f * .4, fore: 1.0 + Math.sin(f / 8 * TAU) * .25, hind: .2, rot: .18 + Math.sin(f / 8 * TAU) * .05 });
+      else if (kind === 'dead') rat(cx, cy + S_ * .12, S_, { ...base, limp: 1, eye: 0, rot: .1, fore: 1.3, hind: 1.25, tailSway: 0, tailDroop: .1 });
+      else rat(cx, cy, S_, { ...base, t: 0, fore: .35, hind: -.1 }); }); c.ox = S_ * 1.55; c.oy = S_ * .62; c.s = S_; RSPR[key] = c; }
+  const c = RSPR[key], k = s / c.s; g.save(); g.globalAlpha *= o.a === undefined ? 1 : o.a; g.translate(x, y); g.rotate(o.rot || 0); g.scale((o.dir || 1) * k * (o.thin ? .92 : 1), k * (o.thin ? .82 : 1)); g.drawImage(c, -c.ox, -c.oy); g.restore(); }
+// ---------- the well, seen in cross-section: mossy stone, a circle of moonlight above ----------
+function stone(x, y, w, h, seed, wet) { g.beginPath(); const j = k => (hash(seed + k) - .5) * 8; g.moveTo(x + 8 + j(1), y + j(2)); g.lineTo(x + w - 8 + j(3), y + j(4)); g.quadraticCurveTo(x + w + j(5), y + j(6), x + w + j(7), y + 10); g.lineTo(x + w + j(8), y + h - 8); g.quadraticCurveTo(x + w + j(9), y + h, x + w - 10, y + h + j(10)); g.lineTo(x + 8 + j(11), y + h + j(12)); g.quadraticCurveTo(x + j(13), y + h, x + j(14), y + h - 10); g.lineTo(x + j(15), y + 8); g.closePath();
+  g.fillStyle = lg(x, y, x + w, y + h, [mixC('#7a7468', '#5a5a4a', hash(seed)), mixC('#4a463c', '#3a3a2e', hash(seed + 2)), mixC('#2a2822', '#20201a', hash(seed + 3))]); g.fill(); g.strokeStyle = INKC; g.lineWidth = 3; g.stroke();
+  g.save(); g.clip(); hatch(x, y + h * .4, x + w, y + h, 7, .6, 'rgba(8,6,4,.4)', 1.4); for (let k = 0; k < 6; k++) circ(x + hash(seed * 3 + k) * w, y + hash(seed * 5 + k) * h, 1.5 + 2 * hash(k + seed), 'rgba(10,8,6,.5)');
+  if (hash(seed * 7) > .55) { for (let k = 0; k < 14; k++) circ(x + hash(seed + k * 3) * w, y + hash(seed + k * 5) * h * .35, 4 + 6 * hash(k + seed * 2), `rgba(${60 + 30 * hash(k)},${90 + 40 * hash(k * 2)},40,.75)`); }
+  if (wet) { g.fillStyle = 'rgba(200,220,240,.18)'; g.fillRect(x, y, w * .3, h); } g.restore(); }
+const WELLTEX = paint(mk(1600, 4200), (w, h) => { g.translate(260, 0); g.fillStyle = '#0c0c0a'; g.fillRect(-260, 0, 1600, 4200);
+  for (let r = 0; r < 48; r++) { const y = r * 86, off = (r % 2) * 90; for (let c = -2; c < 8; c++) stone(-200 + c * 180 + off, y, 172, 80, r * 31 + c, r < 30); }
+  // the wall curves away at the sides: darken toward the edges
+  g.fillStyle = lg(-260, 0, 1340, 0, ['rgba(0,0,0,.85)', 'rgba(0,0,0,.15)', 'rgba(0,0,0,0)', 'rgba(0,0,0,.15)', 'rgba(0,0,0,.85)']); g.fillRect(-260, 0, 1600, 4200);
+  g.fillStyle = lg(0, 0, 0, 4200, ['rgba(0,0,0,0)', 'rgba(0,0,0,.25)', 'rgba(0,0,0,.7)']); g.fillRect(-260, 0, 1600, 4200);
+  for (let i = 0; i < 40; i++) { const x = -200 + hash(i * 3.3) * 1500, y = hash(i * 5.7) * 2600, l = 200 + 500 * hash(i); g.fillStyle = lg(0, y, 0, y + l, ['rgba(160,190,220,0)', 'rgba(160,190,220,.12)', 'rgba(160,190,220,0)']); g.fillRect(x, y, 5 + 6 * hash(i * 2), l); }
+  for (let i = 0; i < 30; i++) { let x = -200 + hash(i * 7.1) * 1500, y = hash(i * 2.9) * 2000; g.strokeStyle = 'rgba(40,70,30,.8)'; g.lineWidth = 3; g.beginPath(); g.moveTo(x, y); for (let k = 0; k < 6; k++) { x += (hash(i + k) - .5) * 30; y += 20 + 20 * hash(i * k); g.lineTo(x, y); } g.stroke(); }
+});
+// the well floor: wet mud, straw, stones; y0 = floor line in world coords
+function wellFloor(y0) { g.fillStyle = lg(0, y0 - 40, 0, y0 + 700, ['#2a2418', '#18140c', '#0a0806']); g.fillRect(-400, y0 - 40, 1900, 1200); grain(-400, y0 - 40, 1900, 800, 900, 'rgba(0,0,0,A)', 0, 131);
+  for (let i = 0; i < 90; i++) pebble(-360 + hash(i * 3.3) * 1820, y0 + hash(i * 5.7) * 500, 4 + 9 * hash(i), '#4a4434', i);
+  for (let i = 0; i < 70; i++) { const x = -380 + hash(i * 6.1) * 1860, y = y0 + hash(i * 2.3) * 400, a = hash(i) * 3; line([[x, y], [x + Math.cos(a) * 60, y + Math.sin(a) * 14]], 3, 'rgba(160,130,60,.6)'); }
+  for (let i = 0; i < 6; i++) { ell(-200 + hash(i * 8.8) * 1500, y0 + 80 + hash(i * 4.4) * 300, 90 + 80 * hash(i), 14 + 8 * hash(i)); g.fillStyle = 'rgba(120,140,170,.25)'; g.fill(); } }
+function moonDisc(t, k = 1) { g.save(); g.globalCompositeOperation = 'screen'; path([[380, -600], [700, -600], [1100, 2400], [-20, 2400]]); g.closePath(); g.fillStyle = lg(0, -600, 0, 2300, [`rgba(190,210,255,${.32 * k})`, `rgba(190,210,255,${.05 * k})`, 'rgba(190,210,255,0)']); g.fill(); g.restore(); }
+// a pig lying on its side, drawn dark and simple: the shape tells you, the detail is withheld
+function pig(x, y, s, o = {}) { const eaten = o.eaten || 0; g.save(); g.translate(x, y); g.scale(s, s);
+  if (eaten < .95) { g.save(); g.globalAlpha = 1 - eaten; g.beginPath(); g.moveTo(-260, -20); g.bezierCurveTo(-250, -150, 140, -170, 220, -80); g.quadraticCurveTo(300, -90, 320, -40); g.quadraticCurveTo(330, 10, 280, 20); g.bezierCurveTo(200, 70, -200, 80, -260, -20); g.closePath(); g.fillStyle = lg(0, -160, 0, 60, ['#8a6a5a', '#4a3430', '#1e1412']); g.fill(); g.strokeStyle = INKC; g.lineWidth = 6; g.stroke();
+    g.save(); g.clip(); hatch(-280, -40, 340, 80, 8, .5, 'rgba(10,6,4,.45)', 1.6); g.restore(); path([[200, -120], [250, -170], [262, -110]]); g.closePath(); fs('#5a4038', 5, INKC); for (const lx of [-160, -80, 60, 140]) line([[lx, 40], [lx - 10, 110]], 22, INKC); for (const lx of [-160, -80, 60, 140]) line([[lx, 40], [lx - 10, 108]], 14, '#3a2a26'); g.restore(); }
+  if (eaten > 0) { g.save(); g.globalAlpha = Math.min(1, eaten * 1.5); g.lineCap = 'round'; for (let k = 0; k < 11; k++) { const bx = -190 + k * 34; g.beginPath(); g.moveTo(bx, -20); g.quadraticCurveTo(bx + 14, -110 + Math.abs(k - 5) * 8, bx + 30, -24); g.strokeStyle = INKC; g.lineWidth = 15; g.stroke(); g.strokeStyle = '#d8ccb0'; g.lineWidth = 9; g.stroke(); }
+    line([[-230, -20], [190, -10]], 18, INKC); line([[-230, -20], [190, -10]], 11, '#d8ccb0'); g.save(); g.translate(260, -40); ell(0, 0, 70, 44, -.2); fs('#d8ccb0', 6, INKC); circ(10, -6, 14, '#1a1410'); path([[50, 0], [96, 14], [50, 26]]); g.closePath(); fs('#d8ccb0', 5, INKC); g.restore(); g.restore(); }
+  g.restore(); }
+function eyeGlints(t, n, k, seed = 0) { g.save(); g.globalCompositeOperation = 'screen'; for (let i = 0; i < n; i++) { const x = -100 + hash(i * 3.1 + seed) * 1280, y = 700 + hash(i * 7.3 + seed) * 1100, on = (Math.sin(t * (1 + hash(i)) + i * 7) > -.2) ? 1 : 0; if (!on) continue; for (const d of [0, 16]) { circ(x + d, y, 4, `rgba(255,${k > .5 ? 80 : 210},${k > .5 ? 60 : 150},${.85})`); glow(x + d, y, 18, k > .5 ? '255,70,50' : '255,210,150', .5); } } g.restore(); }
+// ---------- a field of rice at night under the moon ----------
+const FIELDTEX = paint(mk(1600, 2600), (w, h) => { g.translate(260, 300);
+  g.fillStyle = lg(0, -300, 0, 1000, ['#05070f', '#14203a', '#2a3456']); g.fillRect(-260, -300, 1600, 1400); for (let i = 0; i < 160; i++) circ(-260 + hash(i * 3.3) * 1600, -300 + hash(i * 5.1) * 1000, .8 + 1.8 * hash(i), `rgba(255,250,235,${.3 + .6 * hash(i * 7)})`);
+  glow(820, 180, 360, '200,215,255', .5); circ(820, 180, 86, '#eef0ff'); for (let i = 0; i < 6; i++) circ(790 + hash(i) * 70, 150 + hash(i * 3) * 60, 6 + 10 * hash(i * 5), 'rgba(170,180,210,.45)');
+  for (let r = 0; r < 2; r++) { g.fillStyle = r ? '#0e1424' : '#121a2e'; g.beginPath(); g.moveTo(-260, 900); for (let x = -260; x <= 1340; x += 40) g.lineTo(x, 760 + r * 60 - Math.abs(Math.sin(x * .004 + r)) * 130); g.lineTo(1340, 900); g.closePath(); g.fill(); }
+  // a nipa hut with a lit window, far off
+  g.save(); g.translate(150, 880); path([[-80, 0], [0, -90], [80, 0]]); g.closePath(); fs('#1a1a16', 3, INKC); rr(-60, 0, 120, 70, 0); fs('#24201a', 3, INKC); rr(-14, 16, 28, 30, 2); g.fillStyle = '#ffcc70'; g.fill(); glow(0, 30, 90, '255,200,110', .5); for (const lx of [-50, 50]) line([[lx, 70], [lx, 110]], 6, INKC); g.restore();
+  // paddies: water strips with the moon in them, dikes between
+  for (let r = 0; r < 9; r++) { const y = 900 + r * r * 14 + r * 30, hgt = 20 + r * 14; g.fillStyle = lg(0, y, 0, y + hgt, ['#1a2440', '#0e1426']); g.fillRect(-260, y, 1600, hgt); line([[620, y + hgt * .4], [1020, y + hgt * .4]], 2 + r * .5, `rgba(220,230,255,${.35 - r * .03})`); g.fillStyle = '#0a0e18'; g.fillRect(-260, y + hgt, 1600, 6 + r * 2); }
+  for (let i = 0; i < 1400; i++) { const y = 900 + hash(i * 2.1) * 1600, d = (y - 900) / 1600, x = -260 + hash(i * 3.7) * 1600, l = 20 + 120 * d; for (let k = 0; k < 3; k++) curve([x + k * 4, y], [x + k * 6 + 6, y - l * .6], [x + (k - 1) * 10 + 10 * (hash(i) - .5), y - l], 1.5 + 2 * d, mixC('#1e3a24', '#5a7a3a', d * .7 + hash(i + k) * .2)); }
+});
+// ---------- the building split in two, watchers above ----------
+function brawl(x, y, s, t, seed) { const a = Math.sin(t * 6 + seed) * .5 + .5; person(x - 70 * s, y, 380 * s, { t: t + seed, arms: a > .5 ? 'out' : 'point', turn: .7, lx: 1, eyes: 'open', mouth: .7, skin: SK.morena, hood: ['#5a6a8a', '#3a4a6a', '#1a2234'], hair: HB, hairStyle: ['buzz', 'parted', 'curly', 'spiky'][seed % 4] });
+  person(x + 70 * s, y, 380 * s, { t: t + seed * 2, arms: a > .5 ? 'point' : 'out', turn: -.7, lx: -1, eyes: 'open', mouth: .6, skin: SK.tan, hood: ['#8a5a4a', '#6a3a2a', '#2a1a14'], hair: HB, hairStyle: ['long', 'bun', 'tousled', 'ponytail'][seed % 4] }); }
+function splitBuilding(t, o = {}) { const cw = 330, ch = 330, cols = 4, rows = 5, x0 = 540 - cols * cw / 2, y0 = 640, split = o.split || 0;
+  g.fillStyle = '#0a0c12'; g.fillRect(-400, -400, 1900, 2800);
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const side = c < cols / 2 ? -1 : 1, x = x0 + c * cw + side * split * 30, y = y0 + r * ch;
+    rr(x + 12, y + 12, cw - 24, ch - 24, 4); g.fillStyle = lg(0, y, 0, y + ch, side < 0 ? ['#2a3248', '#161a28'] : ['#3a2a30', '#1e1418']); g.fill(); g.strokeStyle = INKC; g.lineWidth = 5; g.stroke();
+    rr(x + cw - 110, y + 36, 70, 90, 3); g.fillStyle = side < 0 ? '#3a4a70' : '#704a3a'; g.fill(); g.strokeStyle = INKC; g.lineWidth = 3; g.stroke();
+    g.save(); g.beginPath(); g.rect(x + 12, y + 12, cw - 24, ch - 24); g.clip(); brawl(x + cw / 2, y + ch - 30, .62, t, r * 4 + c); g.restore(); L(x + cw / 2, y + ch / 2, 200, side < 0 ? '150,180,255' : '255,150,120', .7, 0); }
+  // the dividing line, a crack of light down the middle
+  if (split > 0) { g.save(); g.globalCompositeOperation = 'screen'; line([[540, y0 - 40], [540 + Math.sin(t) * 4, y0 + rows * ch + 40]], 6 + 10 * split, `rgba(255,80,70,${.8 * split})`); glow(540, y0 + rows * ch / 2, 300, '255,70,60', .3 * split); g.restore(); }
+  // the glass box on top: suits, wine, watching
+  const by = y0 - 330; rr(140, by, 800, 280, 10); g.fillStyle = 'rgba(255,214,150,.18)'; g.fill(); g.strokeStyle = INKC; g.lineWidth = 6; g.stroke(); g.save(); g.globalCompositeOperation = 'screen'; glow(540, by + 140, 420, '255,214,150', .4); g.restore();
+  for (let i = 0; i < 4; i++) { const sx = 260 + i * 190, sy = by + 260; g.save(); g.translate(sx, sy); ell(0, -200, 40, 46); fs('#0a0a0e', 0); rr(-70, -150, 140, 160, 30); fs('#0a0a0e', 0); path([[-14, -150], [0, -110], [14, -150]]); g.closePath(); g.fillStyle = '#e8e4dc'; g.fill(); path([[-6, -146], [0, -80], [6, -146]]); g.closePath(); g.fillStyle = '#a8202a'; g.fill(); line([[60, -100], [80, -150]], 10, '#0a0a0e'); line([[80, -150], [80, -175]], 3, 'rgba(255,255,255,.7)'); g.beginPath(); g.moveTo(66, -200); g.quadraticCurveTo(80, -170, 94, -200); g.closePath(); g.fillStyle = 'rgba(150,20,40,.9)'; g.fill(); g.strokeStyle = 'rgba(255,255,255,.7)'; g.lineWidth = 2; g.stroke(); g.restore(); }
+  g.fillStyle = 'rgba(255,240,210,.12)'; g.fillRect(150, by + 10, 780, 30); }
+// ---------- the winner on the pile, strings from above ----------
+function puppetWinner(t, k, sk) { const x = 540, y = 1250; for (let i = 0; i < 14; i++) { const a = (hash(i * 3.3) - .5) * 1.4, px = x + (hash(i * 5.1) - .5) * 600, py = 1380 + hash(i * 7.7) * 220; g.save(); g.translate(px, py); g.rotate(a * 1.6 - .2); g.fillStyle = '#14161e'; ell(0, 0, 90, 34); g.fill(); circ(90, -6, 28, '#14161e'); g.restore(); }
+  figure(x, y, 760, { hip: [0, 0], kn: [.06, .22], ft: [.02, .46], kn2: [-.06, .22], ft2: [-.08, .46], sh: [0, -.3], nk: [.01, -.345], hd: [.02, -.425], el: [.18, -.48], ha: [.22, -.66], el2: [-.18, -.48], ha2: [-.22, -.66], tilt: -.2 }, { lx: 1, ly: -1, rim: 'rgba(255,214,150,.9)', body: '#6a5a2a', leg: '#2a2418', skin: '#8a6040' });
+  if (sk > 0) { const pts = [[x + .22 * 760, y - .66 * 760], [x - .22 * 760, y - .66 * 760], [x + .02 * 760, y - .47 * 760], [x + .2 * 760, y + 0], [x - .2 * 760, y + 0]]; g.save(); g.lineCap = 'round'; pts.forEach(([px, py], i) => { const top = -400; line([[px, top], [px + Math.sin(t * 2 + i) * 4, lerp(top, py, sk)]], 3, `rgba(240,230,210,${.85 * sk})`); }); g.restore();
+    g.save(); g.translate(x, -340 + 220 * sk); rr(-260, -20, 520, 40, 8); fs('#3a2a1a', 4, INKC); handDown(-180, 20, 150, { curl: .4, sleeve: false }); handDown(180, 20, 150, { curl: .4, sleeve: false }); g.restore(); } }
+function pebble(x, y, r, col, rot = 0) { g.save(); g.translate(x, y); g.rotate(rot); g.beginPath(); for (let k = 0; k <= 9; k++) { const a = k / 9 * TAU, rr_ = r * (.75 + .25 * hash(x * .1 + k * 3.1)); k ? g.lineTo(Math.cos(a) * rr_ * 1.25, Math.sin(a) * rr_) : g.moveTo(Math.cos(a) * rr_ * 1.25, Math.sin(a) * rr_); } g.closePath(); g.fillStyle = col; g.fill(); g.strokeStyle = INKC; g.lineWidth = Math.max(1.5, r * .12); g.stroke(); g.save(); g.clip(); g.fillStyle = 'rgba(255,240,210,.25)'; ell(-r * .35, -r * .35, r * .5, r * .3); g.fill(); hatch(-r * 1.3, 0, r * 1.3, r, Math.max(3, r * .22), .6, 'rgba(20,12,6,.35)', 1.2); g.restore(); g.restore(); }
