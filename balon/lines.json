@@ -1,0 +1,275 @@
+[
+ {
+  "id": "k1",
+  "shot": "k1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "text": "Isang ahas. Mahigit isang daang daga.",
+  "key": [
+   "ahas",
+   "daga"
+  ],
+  "scene": "hook",
+  "seed": 7
+ },
+ {
+  "id": "h3",
+  "shot": "h3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Kung sabay-sabay silang lumaban, patay ang ahas sa loob ng isang minuto.",
+  "key": [
+   "sabay-sabay",
+   "minuto"
+  ],
+  "scene": "swarm"
+ },
+ {
+  "id": "h4",
+  "shot": "h4",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Pero pagkalipas ng isang buwan... ahas na lang ang natira.",
+  "key": [
+   "buwan",
+   "natira"
+  ],
+  "scene": "empty"
+ },
+ {
+  "id": "k4",
+  "shot": "k4",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "At ang pumatay sa kanila... hindi ang ahas.",
+  "key": [
+   "pumatay",
+   "hindi"
+  ],
+  "scene": "twist"
+ },
+ {
+  "id": "k5",
+  "shot": "k5",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Ganito ang nangyari.",
+  "key": [
+   "nangyari"
+  ],
+  "scene": "twist"
+ },
+ {
+  "id": "a1",
+  "shot": "a1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Unang gabi. Takot ang lahat. Nagsiksikan sila sa kabilang sulok.",
+  "key": [
+   "takot",
+   "sulok"
+  ],
+  "scene": "night1"
+ },
+ {
+  "id": "a2",
+  "shot": "a2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Hindi umaatake ang ahas. Nanonood lang siya.",
+  "key": [
+   "nanonood"
+  ],
+  "scene": "night1"
+ },
+ {
+  "id": "a3",
+  "shot": "a3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Kinabukasan, may isang dagang nawala. Walang nakakita.",
+  "key": [
+   "nawala",
+   "walang"
+  ],
+  "scene": "day2"
+ },
+ {
+  "id": "b1",
+  "shot": "b1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sabi ng isang daga, sugurin natin siya. Sabay-sabay.",
+  "key": [
+   "sugurin",
+   "sabay-sabay"
+  ],
+  "scene": "plan"
+ },
+ {
+  "id": "b2",
+  "shot": "b2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pero walang gustong mauna. Kasi ang mauuna, siguradong mamamatay.",
+  "key": [
+   "mauna",
+   "mamamatay"
+  ],
+  "scene": "plan"
+ },
+ {
+  "id": "b3",
+  "shot": "b3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Kaya naghintay sila. Baka bukas, iba na ang kukunin.",
+  "key": [
+   "naghintay",
+   "iba"
+  ],
+  "scene": "plan"
+ },
+ {
+  "id": "c1",
+  "shot": "c1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Ikalawang linggo. Kalahati na lang sila.",
+  "key": [
+   "kalahati"
+  ],
+  "scene": "week2"
+ },
+ {
+  "id": "c2",
+  "shot": "c2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Hindi na sila nagtitinginan. Nagtatago na sila sa likod ng isa't isa.",
+  "key": [
+   "nagtatago",
+   "likod"
+  ],
+  "scene": "week2"
+ },
+ {
+  "id": "c3",
+  "shot": "c3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Ang bawat isa, umaasang ang katabi niya ang susunod.",
+  "key": [
+   "katabi",
+   "susunod"
+  ],
+  "scene": "week2"
+ },
+ {
+  "id": "d1",
+  "shot": "d1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "May isang batang daga na nagsalita. Kung lalaban tayo ngayon, kaya pa natin.",
+  "key": [
+   "batang",
+   "kaya"
+  ],
+  "scene": "young"
+ },
+ {
+  "id": "d2",
+  "shot": "d2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pinagtawanan siya. Siya ang sumunod na nawala.",
+  "key": [
+   "pinagtawanan",
+   "nawala"
+  ],
+  "scene": "young"
+ },
+ {
+  "id": "e1",
+  "shot": "e1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Ikatlong linggo. Sampung daga na lang. Kaya pa rin sana nilang talunin ang ahas.",
+  "key": [
+   "sampung",
+   "talunin"
+  ],
+  "scene": "week3"
+ },
+ {
+  "id": "e2",
+  "shot": "e2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pero iisa lang ang iniisip ng bawat isa. Huwag sana ako.",
+  "key": [
+   "huwag",
+   "ako"
+  ],
+  "scene": "week3"
+ },
+ {
+  "id": "f1",
+  "shot": "f1",
+  "voice": "narrator",
+  "gap": 0.6,
+  "text": "Pagkalipas ng isang buwan, tahimik na ang balon.",
+  "key": [
+   "tahimik"
+  ],
+  "scene": "end"
+ },
+ {
+  "id": "f2",
+  "shot": "f2",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Hindi lakas ng ahas ang pumatay sa kanila. Ang pumatay sa kanila, ang paghihintay na may ibang lalaban.",
+  "key": [
+   "lakas",
+   "paghihintay"
+  ],
+  "scene": "end"
+ },
+ {
+  "id": "g1",
+  "shot": "g1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Sa trabaho, sa barangay, sa bansa. Ganito rin.",
+  "key": [
+   "trabaho",
+   "bansa"
+  ],
+  "scene": "lesson"
+ },
+ {
+  "id": "g2",
+  "shot": "g2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Hindi natatakot ang ahas sa marami. Natatakot siya sa marami na nagkakaisa.",
+  "key": [
+   "marami",
+   "nagkakaisa"
+  ],
+  "scene": "lesson"
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "I-comment mo kung saan mo nakita ang balon na ito.",
+  "key": [
+   "i-comment",
+   "balon"
+  ],
+  "scene": "cta"
+ }
+]
