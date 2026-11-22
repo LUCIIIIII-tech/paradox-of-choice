@@ -1,0 +1,16 @@
+[
+ {"id": "k1", "shot": "k1", "voice": "narrator", "gap": 0.1, "text": "Akala niya, mahal siya ng alaga niya.", "key": ["mahal", "alaga"], "scene": "hook", "seed": 7},
+ {"id": "k2", "shot": "k2", "voice": "narrator", "gap": 0.2, "text": "Sinusukat na pala siya.", "key": ["sinusukat"], "scene": "hook"},
+ {"id": "k3", "shot": "k3", "voice": "narrator", "gap": 0.3, "text": "Ilang linggong hindi kumain. Gabi-gabi, tumatabi sa kanya. Para malaman kung kasya siya.", "key": ["gabi-gabi", "kasya"], "scene": "eye"},
+ {"id": "k4", "shot": "k4", "voice": "narrator", "gap": 0.3, "text": "Kuwento lang daw ito. Pero ang ginagawa ng ahas, ginagawa rin ng tao.", "key": ["kuwento", "tao"], "scene": "stamp"},
+ {"id": "k5", "shot": "k5", "voice": "narrator", "gap": 0.2, "text": "At baka may gumagawa nito sa'yo ngayon. Grooming ang tawag dito.", "key": ["ngayon", "grooming"], "scene": "phone0"},
+ {"id": "a1", "shot": "a1", "voice": "narrator", "gap": 0.4, "text": "Una, pinipili ka niya. Yung malungkot. Yung nag-iisa.", "key": ["pinipili", "nag-iisa"], "scene": "s1"},
+ {"id": "a2", "shot": "a2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa, lambing. Regalo, oras, atensyon na hindi mo nakuha sa iba.", "key": ["lambing", "atensyon"], "scene": "s2"},
+ {"id": "a3", "shot": "a3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo, unti-unti ka niyang inilalayo. Hindi ka nila naiintindihan. Ako lang.", "key": ["inilalayo", "ako"], "scene": "s3"},
+ {"id": "a4", "shot": "a4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat, tinitest ka. Maliit na hiling. Tapos palaki nang palaki.", "key": ["tinitest", "palaki"], "scene": "s4"},
+ {"id": "a5", "shot": "a5", "voice": "narrator", "gap": 0.3, "text": "Panglima, sikreto. Atin lang 'to.", "key": ["sikreto", "atin"], "scene": "s5"},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.4, "text": "At kapag gusto mo nang umalis... Huwag kang umalis. Mahal lang kita.", "key": ["umalis", "mahal"], "scene": "leave"},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.4, "text": "Kaya kung may taong sobrang bilis magmahal, inilalayo ka sa lahat, at humihingi ng sikreto...", "key": ["bilis", "sikreto"], "scene": "end"},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.2, "text": "Hindi ka niya mahal. Sinusukat ka niya.", "key": ["hindi", "sinusukat"], "scene": "end"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "I-send mo 'to sa kaibigan mong may bagong ka-chat.", "key": ["i-send", "ka-chat"], "scene": "cta"}
+]
