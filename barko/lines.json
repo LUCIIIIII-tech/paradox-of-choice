@@ -1,0 +1,14 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Bago ka pumirma ng kontrata sa barkong pangisda abroad, panoorin mo kung bakit hindi na nakauwi ang tatlong crew ng Long Xing 629.", "key": ["kontrata", "nakauwi"], "scene": "hook", "seed": 7},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.2, "text": "Mangingisda sila. Hindi na sila pinauwi kahit patay na.", "key": ["patay"], "scene": "sink"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.2, "text": "Sa gitna ng dagat, walang pulis, walang batas. At pati mga Pilipino, nandiyan.", "key": ["batas", "pilipino"], "scene": "alone"},
+ {"id": "a1", "shot": "a1", "voice": "narrator", "gap": 0.4, "text": "2020. Kumalat ang video mula South Korea.", "key": ["2020", "video"], "scene": "news"},
+ {"id": "a2", "shot": "a2", "voice": "narrator", "gap": 0.2, "text": "Ayon sa mga nakaligtas, halos walang tulog, pahinga kada anim na oras, tubig-dagat na sinala ang iniinom.", "key": ["tulog", "tubig-dagat"], "scene": "bunk"},
+ {"id": "a3", "shot": "a3", "voice": "narrator", "gap": 0.4, "text": "Pero may mas madilim pa.", "key": ["madilim"], "scene": "dark"},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.3, "text": "2014. Isang cellphone ang naiwan sa taxi sa Fiji.", "key": ["cellphone", "fiji"], "scene": "taxi"},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.2, "text": "Sa loob, video ng apat na lalaki sa gitna ng dagat... pinagbabaril. Mahigit apatnapung putok.", "key": ["pinagbabaril", "apatnapung"], "scene": "shots"},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.3, "text": "Walong taon bago nahuli ang kapitan. 2021, dalawampu't anim na taon.", "key": ["kapitan", "anim"], "scene": "court"},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.4, "text": "Noong 2019, halos walong libong Pilipino ang nasa barkong pangisda ng Taiwan.", "key": ["walong", "pilipino"], "scene": "map"},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.2, "text": "Ayon sa mga ulat, marami ang niloko sa kontrata, hindi pinasweldo, at sinaktan.", "key": ["niloko", "sinaktan"], "scene": "contract"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "Sa gitna ng dagat, walang matatakbuhan. Kung may kakilala kang aalis para sumampa sa barkong pangisda abroad, i-send mo 'to sa kanya.", "key": ["matatakbuhan", "i-send"], "scene": "cta"}
+]
