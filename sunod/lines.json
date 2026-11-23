@@ -1,0 +1,13 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "May sumusunod sa'yo pauwi. Huwag kang dumiretso sa bahay.", "key": ["sumusunod", "bahay"], "scene": "hook"},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.3, "text": "Kasi kapag nakita niya kung saan ka nakatira... babalik siya.", "key": ["nakatira", "babalik"], "scene": "gate"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.4, "text": "Noong 1981, pinanood sa mga bilanggong nanakit ng tao ang video ng mga taong naglalakad lang sa kalye. Tanong: sino ang aatakihin mo?", "key": ["1981", "aatakihin"], "scene": "tv"},
+ {"id": "h4", "shot": "h4", "voice": "narrator", "gap": 0.3, "text": "Halos pare-pareho ang pinili nila. Hindi dahil sa itsura. Dahil sa lakad. Sasabihin ko sa dulo kung anong lakad.", "key": ["itsura", "lakad"], "scene": "shoes"},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.4, "text": "Una. Tumawid ka. Kapag tumawid din siya, hindi na 'yan nagkataon.", "key": ["tumawid", "nagkataon"], "scene": "cross"},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa. Lumingon ka at tingnan mo siya sa mata. Ayaw nila ng biktimang nakakakita.", "key": ["mata", "nakakakita"], "scene": "look"},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo. Pumunta ka sa maliwanag at maraming tao. Tindahan, gasolinahan, guard house.", "key": ["maliwanag", "tindahan"], "scene": "store"},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat. Tumawag ka at lakasan mo: Nandito na ako sa kanto, sunduin mo ako.", "key": ["lakasan", "sunduin"], "scene": "call"},
+ {"id": "r5", "shot": "r5", "voice": "narrator", "gap": 0.3, "text": "Panglima. Kapag hindi pa rin siya umalis, tumawag ka sa 911.", "key": ["umalis", "911"], "scene": "dial"},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.4, "text": "'Yung lakad na pinili nila? Hindi buo, hindi sigurado, parang walang kumpiyansa. Kaya lumakad ka na parang alam mo kung saan ka pupunta. At bitawan mo muna ang cellphone.", "key": ["sigurado", "cellphone"], "scene": "walk"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "I-send mo 'to sa kapatid mong babae, o sa taong umuuwi nang mag-isa tuwing gabi.", "key": ["i-send", "mag-isa"], "scene": "cta"}
+]
