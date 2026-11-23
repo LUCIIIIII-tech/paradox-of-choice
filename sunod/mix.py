@@ -88,8 +88,35 @@ def dip(t0, t1, depth, ramp=.25):
     if a - r > 0: m[a - r:a] = np.linspace(1, 1 - depth, r)
     if b + r < N: m[b:b + r] = np.linspace(1 - depth, 1, r)
     return m
-bed *= .6 * dip(0, E('h1') + .3, .8, .3) * dip(W('h3', 'aatakihin') - .2, E('h3') + .3, .6, .15)
+bed *= .85 * dip(0, E('h1') + .3, .35, .3) * dip(W('h3', 'aatakihin') - .2, E('h3') + .3, .6, .15)
+bed *= 1 + .3 * np.clip((np.arange(N) / SR - ky) / 1.5, 0, 1)      # music opens up once she walks sure
 sfx *= 1 - .45 * duck
+
+# hook layer: a hit on frame 0, a sub pulse that speeds up until "kaya", risers that slam into the key words
+hk = np.zeros(N)
+def cut_at(y, t):                         # riser cut right at its peak, so it slams into the hit
+    y = y[:int(t * SR)].copy(); f = int(.02 * SR); y[-f:] *= np.linspace(1, 0, f); return y
+def land(name, peak, t, gain, cut=False):  # place a sound so its peak lands at t
+    y = kit(name); y = cut_at(y, peak) if cut else y; put(hk, y, t - peak, gain)
+put(hk, kit('mk-mystery-drum'), 0, .6)
+bt, beats = 0.0, []                       # lub-dub, 72 -> 96 bpm
+while bt < ky - .2:
+    beats.append(bt); bt += 60 / (72 + 24 * bt / ky)
+tt = np.arange(int(.35 * SR)) / SR; thump = np.sin(2 * np.pi * (48 + 30 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 9)
+for b in beats:
+    put(hk, thump, b, .5); put(hk, thump, b + .22, .3)
+land('mk-big-impact', 1.66, W('h2', 'babalik') + .02, .45)
+put(hk, kit('mk-glitch-static'), T0('h3') - .1, .3)
+land('mk-drama-riser', 2.03, W('h3', 'aatakihin') - .02, .5, cut=True); land('mk-mystery-drum', .07, W('h3', 'aatakihin'), .55)
+land('mk-stutter-riser', 2.67, W('h4', 'lakad') - .02, .3, cut=True)
+for lid in ('r1', 'r2', 'r3', 'r4', 'r5'):
+    put(hk, kit('mk-s-tr-swoosh'), T0(lid) - .25, .3); land('mk-zoom-impact', .33, T0(lid), .3)
+land('mk-trailer-riser', 1.66, ky - .02, .45, cut=True); land('mk-power-bass', .55, ky + .05, .4)
+land('mk-trailer-whoosh-impact', 2.57, T0('z1'), .4)
+# stop-down: the pause before "babalik" goes near silent, then the hit
+sil = dip(W('h2', 'nakatira') + .42,W('h2', 'babalik') - .02, .85, .08)
+bed *= sil; sfx *= sil
+sfx += hk * (1 - .3 * duck)
 
 mix = voice + bed + sfx
 pk = np.abs(mix).max(); mix = mix / max(pk, 1e-9) * .89
