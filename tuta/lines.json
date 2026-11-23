@@ -1,0 +1,158 @@
+[
+ {
+  "id": "k1",
+  "shot": "k1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "text": "Isang kagat lang.",
+  "key": [
+   "kagat"
+  ],
+  "scene": "hook",
+  "seed": 7
+ },
+ {
+  "id": "k2",
+  "shot": "k2",
+  "voice": "narrator",
+  "gap": 0.5,
+  "text": "Ganito nagsisimula ang sakit na pumatay sa apat na raan at dalawampu't anim na Pilipino noong 2024.",
+  "key": [
+   "sakit",
+   "2024"
+  ],
+  "scene": "title"
+ },
+ {
+  "id": "k3",
+  "shot": "k3",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Kinagat siya ng tuta. Maliit na sugat. Tuta lang 'yan, sabi nila. Hindi na pinaturukan.",
+  "key": [
+   "tuta",
+   "pinaturukan"
+  ],
+  "scene": "flash"
+ },
+ {
+  "id": "k4",
+  "shot": "k4",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Pagkalipas ng dalawang buwan, takot na siyang uminom ng tubig. At wala nang lunas.",
+  "key": [
+   "tubig",
+   "lunas"
+  ],
+  "scene": "nocure"
+ },
+ {
+  "id": "a1",
+  "shot": "a1",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Record 'yan sa buong bansa.",
+  "key": [
+   "record",
+   "bansa"
+  ],
+  "scene": "map"
+ },
+ {
+  "id": "a2",
+  "shot": "a2",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Halos kalahati, galing sa sariling alagang hayop.",
+  "key": [
+   "kalahati",
+   "alagang"
+  ],
+  "scene": "pets"
+ },
+ {
+  "id": "a3",
+  "shot": "a3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Ang nakakatakot, nagtatago ito. Karaniwan, dalawa hanggang tatlong buwan bago lumabas. Minsan, isang taon.",
+  "key": [
+   "nagtatago",
+   "taon"
+  ],
+  "scene": "timeline"
+ },
+ {
+  "id": "a4",
+  "shot": "a4",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Takot sa tubig. Takot sa hangin. Lagnat. Kapag lumabas na 'yan, halos siguradong kamatayan.",
+  "key": [
+   "tubig",
+   "kamatayan"
+  ],
+  "scene": "symptoms"
+ },
+ {
+  "id": "a5",
+  "shot": "a5",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Hindi bawang. Hindi pagsipsip. At huwag nang hintayin kung mamamatay ang aso.",
+  "key": [
+   "bawang",
+   "hintayin"
+  ],
+  "scene": "myths"
+ },
+ {
+  "id": "b1",
+  "shot": "b1",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Kapag nakagat o nakalmot, hugasan agad ng sabon at umaagos na tubig.",
+  "key": [
+   "hugasan",
+   "sabon"
+  ],
+  "scene": "wash"
+ },
+ {
+  "id": "b2",
+  "shot": "b2",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "Diretso sa Animal Bite Center. Sakop 'yan ng PhilHealth.",
+  "key": [
+   "animal",
+   "philhealth"
+  ],
+  "scene": "center"
+ },
+ {
+  "id": "b3",
+  "shot": "b3",
+  "voice": "narrator",
+  "gap": 0.2,
+  "text": "At ang alaga mo, bakunahan kada taon.",
+  "key": [
+   "bakunahan",
+   "taon"
+  ],
+  "scene": "petvax"
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Hindi tuta lang 'yan. I-send mo 'to sa may alagang aso, o may anak na mahilig sa tuta.",
+  "key": [
+   "i-send",
+   "anak"
+  ],
+  "scene": "cta"
+ }
+]
