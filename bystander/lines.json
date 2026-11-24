@@ -1,0 +1,13 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Hinimatay ka sa MRT. Daan-daan ang nakakita. Walang lumapit.", "key": ["hinimatay", "walang"], "scene": "mrt"},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.3, "text": "Hindi dahil masama sila. Noong 1968, kapag mag-isa ang nakarinig ng humihingi ng tulong, 85% ang tumulong. Kapag akala nila may apat pang nakarinig, 31% na lang.", "key": ["85%", "31%"], "scene": "lab"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.4, "text": "Lahat naghihintay na may ibang kikilos. Pero may isang pangungusap na sumisira dito. Sasabihin ko sa dulo.", "key": ["naghihintay", "pangungusap"], "scene": "ring"},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.3, "text": "I-save mo 'to. Isang araw, ikaw o ang mahal mo ang mangangailangan nito.", "key": ["i-save", "mahal"], "scene": "save"},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.4, "text": "Una. Huwag tulong lang ang isigaw. Masyadong malabo, walang kikilos.", "key": ["tulong", "malabo"], "scene": "shout"},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa. Pumili ng isang tao. Ituro mo siya at sabihin ang suot niya.", "key": ["isang", "suot"], "scene": "point"},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo. Bigyan mo siya ng isang trabaho: tumawag sa 911.", "key": ["trabaho", "911"], "scene": "dial"},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat. Kapag may isang kumilos, susunod na ang iba.", "key": ["kumilos", "susunod"], "scene": "follow"},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.4, "text": "'Yung pangungusap? Ikaw, naka-pulang damit, tumawag ka sa 911. Kapag tinuro mo siya, hindi na siya makakapagtago sa dami.", "key": ["naka-pulang", "makakapagtago"], "scene": "reveal"},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.3, "text": "Comment mo kung saan mo ito nakita sa totoong buhay.", "key": ["comment", "totoong"], "scene": "comment"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.3, "text": "I-send mo 'to sa kasama mo sa biyahe araw-araw.", "key": ["i-send", "biyahe"], "scene": "cta"}
+]
