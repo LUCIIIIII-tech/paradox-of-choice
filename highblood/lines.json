@@ -1,0 +1,13 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Trenta anyos. Walang nararamdaman. Biglang natumba sa CR.", "key": ["trenta", "natumba"], "scene": "cr"},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.3, "text": "Walang sakit ng ulo. Walang hilo. Walang babala.", "key": ["babala"], "scene": "artery"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.4, "text": "Ayon sa WHO, halos kalahati ng may high blood, hindi alam na meron sila. Kaya tinatawag itong silent killer.", "key": ["kalahati", "silent"], "scene": "stat"},
+ {"id": "h4", "shot": "h4", "voice": "narrator", "gap": 0.3, "text": "May isang numerong dapat alam mo. Sasabihin ko sa dulo.", "key": ["numerong", "dulo"], "scene": "cuff"},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.4, "text": "Una. Bawasan ang alat. Hindi hihigit sa isang kutsaritang asin sa isang araw.", "key": ["alat", "kutsaritang"], "scene": "salt"},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa. Nasa tuyo, bagoong, instant noodles at sawsawan ang nakatagong asin.", "key": ["tuyo", "nakatagong"], "scene": "food"},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo. Matulog nang sapat. Ang puyat at stress, nagpapataas ng presyon.", "key": ["puyat", "presyon"], "scene": "bed"},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat. Gumalaw. Kahit trenta minutong lakad sa isang araw.", "key": ["gumalaw", "lakad"], "scene": "walk"},
+ {"id": "r5", "shot": "r5", "voice": "narrator", "gap": 0.3, "text": "Panglima. Magpa-BP check kahit wala kang nararamdaman. Libre sa barangay health center.", "key": ["bp", "libre"], "scene": "check"},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.4, "text": "'Yung numero? One forty over ninety. Kapag ganyan o mas mataas nang paulit-ulit, magpatingin ka na. At kapag ngumiwi ang mukha, nanghina ang braso, o bulol magsalita, ospital agad.", "key": ["ninety", "ospital"], "scene": "reading"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "I-send mo 'to sa tatay mo na mahilig sa tuyo at kape.", "key": ["i-send", "kape"], "scene": "cta"}
+]

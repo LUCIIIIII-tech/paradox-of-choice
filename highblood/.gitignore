@@ -1,0 +1,15 @@
+out/
+main.js
+voices/
+tts.log
+*.mp4
+poster.jpg
+build*.log
+test.js
+__pycache__/
+rerun.log
+*.log
+rerun.log
+*.log
+rerun.log
+*.log
