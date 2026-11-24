@@ -1,0 +1,13 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Alas-dos ng madaling araw. May kumakatok. Huwag mong buksan.", "key": ["kumakatok", "buksan"], "scene": "knock"},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.3, "text": "Kahit sabihin niyang taga-Meralco siya. Kahit maayos ang uniporme at may ID.", "key": ["meralco", "id"], "scene": "gap"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.4, "text": "Sa mga interview sa mga nahuling magnanakaw, karamihan, kumakatok muna. Hindi para pumasok. Para malaman kung may tao.", "key": ["magnanakaw", "tao"], "scene": "case"},
+ {"id": "h4", "shot": "h4", "voice": "narrator", "gap": 0.3, "text": "May isang pagkakamali na ginagawa ng halos lahat sa likod ng pinto. Sasabihin ko sa dulo.", "key": ["pagkakamali", "dulo"], "scene": "behind"},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.4, "text": "Una. Huwag mong buksan, kahit kadena lang.", "key": ["buksan", "kadena"], "scene": "chain"},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa. Tanungin mo ang pangalan at ID number mula sa likod ng pinto.", "key": ["pangalan", "id"], "scene": "peep"},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo. Hindi naniningil sa bahay ang Meralco. Tawagan mo ang 16211, hindi ang numerong ibibigay niya.", "key": ["naniningil", "16211"], "scene": "hotline"},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat. Magsalita ka na parang may kasama ka: Pa, may tao sa labas.", "key": ["kasama", "pa"], "scene": "voice"},
+ {"id": "r5", "shot": "r5", "voice": "narrator", "gap": 0.3, "text": "Panglima. Kapag hindi siya umalis, tumawag ka sa 911.", "key": ["umalis", "911"], "scene": "dial"},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.4, "text": "'Yung pagkakamali? Tumahimik at magkunwaring walang tao. Ayon sa mga magnanakaw mismo, kapag alam nilang may tao, lumilipat sila sa ibang bahay. Kaya iparinig mo na gising ka.", "key": ["tumahimik", "gising"], "scene": "lights"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "I-send mo 'to sa nanay mo, o sa kakilala mong nakatira nang mag-isa.", "key": ["i-send", "mag-isa"], "scene": "cta"}
+]
