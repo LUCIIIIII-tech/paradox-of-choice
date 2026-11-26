@@ -13,7 +13,7 @@ S.quake = (t, u) => { CAPY = 1330; QK = 1 - .5 * sm(t, 3, E('h1') + .3); const p
   chip('LINDOL', CX, CHIPY, t, -.3, '#ff4a5a', 96, { out: wx('h1', 'ang') - .1 }); chip('UNANG 3 SEGUNDO', CX, CHIPY, t, wx('h1', 'ang') - .05, '#ffd040', 76, { out: E('h1') + .3 }); };
 
 // ---- the fault: Metro Manila at night, the line lighting up north to south; 34,000; 1658 ----
-S.map = (t, u) => { CAPY = 1330; QK = 0; const a = wx('h2', '34'), y = wx('h2', '1658'), p = ss(clamp(u / 9)); cam(lerp(560, 640, p), lerp(900, 1000, p), lerp(1.0, 1.18, p), 0, 0, t);
+S.map = (t, u) => { CAPY = 1330; QK = 0; const a = wx('h2', 'thirty'), y = wx('h2', 'sixteen'), p = ss(clamp(u / 9)); cam(lerp(560, 640, p), lerp(900, 1000, p), lerp(1.0, 1.18, p), 0, 0, t);
   faultMap(t, sm(t, T('h2'), wx('h2', 'fault') + .8)); const k_ = keep(); lightPass('#1a1c26'); k_();
   chip('WEST VALLEY FAULT', CX, CHIPY, t, T('h2') + .1, '#ff4a5a', 70, { out: a - .3 }); countCard(t, a - .1, 34000, 'TINATAYANG MAMAMATAY', '#ff4a5a');
   chip('HULING GUMALAW: 1658', CX, CHIPY, t, y - .1, '#ffd040', 66, { out: wx('h2', 'bumabalik') - .1 }); chip('BUMABALIK KADA 200-400 TAON', CX, CHIPY, t, wx('h2', 'bumabalik') - .05, '#ff4a5a', 58, { out: E('h2') + .3 }); };

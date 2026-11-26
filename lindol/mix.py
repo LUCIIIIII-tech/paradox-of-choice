@@ -75,7 +75,7 @@ put(sfx, kit('mk-big-impact'), 0, .7); put(sfx, real('drumimpact'), .02, .7); pu
 for k in range(5): put(sfx, kit('mk-rocks')[:int(1.2 * SR)], .5 + k * .4, .25)
 put(sfx, real('dog')[:int(3 * SR)], 1.4, .15)
 # the map: a deep drone, a hit on the count, the tape on 1658
-put(sfx, kit('mk-intense-hum'), T0('h2'), .4); put(sfx, kit('mk-s-bass-hit'), W('h2', '34') - .05, .55); put(sfx, kit('mk-mystery-drum'), W('h2', '1658') - .05, .4)
+put(sfx, kit('mk-intense-hum'), T0('h2'), .4); put(sfx, kit('mk-s-bass-hit'), W('h2', 'thirty') - .05, .55); put(sfx, kit('mk-mystery-drum'), W('h2', 'sixteen') - .05, .4)
 # the doorway: a creak
 put(sfx, real('doorcreak'), T0('h3') + .2, .4)
 # CTA icons
@@ -105,7 +105,7 @@ def cut_at(y, t):
     y = y[:int(t * SR)].copy(); f = int(.02 * SR); y[-f:] *= np.linspace(1, 0, f); return y
 def land(name, peak, t, gain, cut=False):
     y = kit(name); y = cut_at(y, peak) if cut else y; put(hk, y, t - peak, gain)
-land('mk-drama-riser', 2.03, W('h2', '34') - .02, .4, cut=True)
+land('mk-drama-riser', 2.03, W('h2', 'thirty') - .02, .4, cut=True)
 land('mk-stutter-riser', 2.67, W('h3', 'sasabihin') - .02, .3, cut=True)
 for lid in ('r1', 'r2', 'r3', 'r4'):
     put(hk, kit('mk-s-tr-swoosh'), T0(lid) - .25, .28); land('mk-zoom-impact', .33, T0(lid), .28)

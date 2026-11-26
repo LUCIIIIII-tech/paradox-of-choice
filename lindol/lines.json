@@ -1,13 +1,134 @@
 [
- {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Lumilindol. Ang gagawin mo sa unang tatlong segundo, magpapasya kung mabubuhay ka.", "key": ["lumilindol", "mabubuhay"], "scene": "quake"},
- {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.3, "text": "Kapag gumalaw ang West Valley Fault, tinatayang 34,000 ang mamamatay sa Metro Manila. Huling gumalaw: 1658. Bumabalik siya kada 200 hanggang 400 taon.", "key": ["34,000", "1658"], "scene": "map"},
- {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.4, "text": "May isang lugar sa bahay mo na akala mo ligtas. Hindi. Sasabihin ko sa dulo.", "key": ["ligtas", "dulo"], "scene": "door"},
- {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.3, "text": "I-save mo 'to. Hindi natin alam kung kailan.", "key": ["i-save", "kailan"], "scene": "save"},
- {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.4, "text": "Una. Dumapa agad. Huwag tumayo, huwag tumakbo.", "key": ["dumapa", "tumakbo"], "scene": "drop"},
- {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.3, "text": "Pangalawa. Sumilong sa ilalim ng matibay na mesa. Takpan ang ulo at batok.", "key": ["mesa", "batok"], "scene": "cover"},
- {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.3, "text": "Pangatlo. Kumapit sa paa ng mesa hanggang tumigil ang yanig.", "key": ["kumapit", "yanig"], "scene": "hold"},
- {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.3, "text": "Pang-apat. Huwag lumabas habang yumayanig. Ang bumabagsak sa labas ang pumapatay.", "key": ["lumabas", "pumapatay"], "scene": "outside"},
- {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.4, "text": "'Yung lugar? Ang pintuan. Hindi ito mas matibay, at hindi ka nito poprotektahan sa bumabagsak.", "key": ["pintuan", "bumabagsak"], "scene": "reveal"},
- {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.3, "text": "Comment mo kung nasaan ka nung huling lumindol.", "key": ["comment", "lumindol"], "scene": "comment"},
- {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.3, "text": "I-send mo 'to sa pamilya mo sa Metro Manila.", "key": ["i-send", "pamilya"], "scene": "cta"}
+ {
+  "id": "h1",
+  "shot": "h1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "text": "Lumilindol. Ang gagawin mo sa unang tatlong segundo, magpapasya kung mabubuhay ka.",
+  "key": [
+   "lumilindol",
+   "mabubuhay"
+  ],
+  "scene": "quake"
+ },
+ {
+  "id": "h2",
+  "shot": "h2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Kapag gumalaw ang West Valley Fault, tinatayang thirty-four thousand ang mamamatay sa Metro Manila. Huling gumalaw: sixteen fifty-eight. Bumabalik siya kada two hundred hanggang four hundred na taon.",
+  "key": [
+   "thirty-four",
+   "fifty-eight"
+  ],
+  "scene": "map"
+ },
+ {
+  "id": "h3",
+  "shot": "h3",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "May isang lugar sa bahay mo na akala mo ligtas. Hindi. Sasabihin ko sa dulo.",
+  "key": [
+   "ligtas",
+   "dulo"
+  ],
+  "scene": "door"
+ },
+ {
+  "id": "c1",
+  "shot": "c1",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "I-save mo 'to. Hindi natin alam kung kailan.",
+  "key": [
+   "i-save",
+   "kailan"
+  ],
+  "scene": "save"
+ },
+ {
+  "id": "r1",
+  "shot": "r1",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "Una. Dumapa agad. Huwag tumayo, huwag tumakbo.",
+  "key": [
+   "dumapa",
+   "tumakbo"
+  ],
+  "scene": "drop"
+ },
+ {
+  "id": "r2",
+  "shot": "r2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pangalawa. Sumilong sa ilalim ng matibay na mesa. Takpan ang ulo at batok.",
+  "key": [
+   "mesa",
+   "batok"
+  ],
+  "scene": "cover"
+ },
+ {
+  "id": "r3",
+  "shot": "r3",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pangatlo. Kumapit sa paa ng mesa hanggang tumigil ang yanig.",
+  "key": [
+   "kumapit",
+   "yanig"
+  ],
+  "scene": "hold"
+ },
+ {
+  "id": "r4",
+  "shot": "r4",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Pang-apat. Huwag lumabas habang yumayanig. Ang bumabagsak sa labas ang pumapatay.",
+  "key": [
+   "lumabas",
+   "pumapatay"
+  ],
+  "scene": "outside"
+ },
+ {
+  "id": "x1",
+  "shot": "x1",
+  "voice": "narrator",
+  "gap": 0.4,
+  "text": "'Yung lugar? Ang pintuan. Hindi ito mas matibay, at hindi ka nito poprotektahan sa bumabagsak.",
+  "key": [
+   "pintuan",
+   "bumabagsak"
+  ],
+  "scene": "reveal"
+ },
+ {
+  "id": "c2",
+  "shot": "c2",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "Comment mo kung nasaan ka nung huling lumindol.",
+  "key": [
+   "comment",
+   "lumindol"
+  ],
+  "scene": "comment"
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.3,
+  "text": "I-send mo 'to sa pamilya mo sa Metro Manila.",
+  "key": [
+   "i-send",
+   "pamilya"
+  ],
+  "scene": "cta"
+ }
 ]
