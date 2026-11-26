@@ -10,7 +10,7 @@ const TL = await (await fetch(new URLSearchParams(location.search).get('fake') ?
 const ANCH = SUF ? await (await fetch(`anchors${SUF}.json`)).json() : {};
 const LN = Object.fromEntries(TL.lines.map(l => [l.id, l]));
 const TX = {
-  tl: { t1: 'KAPAG LUMINDOL', t2: 'HUWAG TUMAKBO!', q1: 'NASAAN ANG PINAKAMALAPIT NA MESA?', q2: 'COMMENT MO 👇' },
+  tl: { t1: 'ANG UNGGOY', t2: 'SA HAGDAN', q1: 'ANONG PATAKARAN SA INYO?', q2: 'ISANG SALITA LANG 👇' },
 }[LANG];
 window.DUR = TL.dur;
 // ---------- helpers ----------
@@ -521,36 +521,33 @@ function tag(s, x, y, col, rgbc, k = 1) {
   text(s, 0, 3, 50, col, 'Anton'); g.restore();
 }
 // ---------- captions: word by word, the current word pops, key words amber (red on the scary lines) ----------
-const REDCAP = ['hook', 'mistake', 'beach'];
+const REDCAP = ['hook', 'water', 'still', 'climb'];
+// captions: the line is cut into phrases (a new phrase after . , ? ! : or at 3 words), the whole phrase sits centred on CX,
+// words not yet spoken are dim, the word being spoken pops; one axis for every caption so they never wander
+const CAPCH = {};
+function capChunks(l) { if (CAPCH[l.id]) return CAPCH[l.id]; g.font = '96px Anton'; const out = []; let cur = [];
+  l.words.forEach((w, i) => { const wd = cur.concat([w]).map(x => g.measureText(x[0].toUpperCase()).width).reduce((s, v) => s + v, 0) + 44 * cur.length;
+    if (cur.length && (cur.length >= 3 || wd > 820)) { out.push(cur); cur = []; } cur.push([...w, i]); if (/[.,?!:;]$/.test(w[0]) && i < l.words.length - 1) { out.push(cur); cur = []; } });
+  if (cur.length) out.push(cur); return (CAPCH[l.id] = out); }
 function captions(t) {
-  let last = null; for (const l of TL.lines) { if (l.t0 - .02 > t) break; last = l; }      // only the line being spoken (no overlap at the joins)
-  for (const l of last ? [last] : []) {
-    if (!l.words || t < l.t0 - .02 || t > l.t1 + .25) continue;
-    const k = wordAt(l.id, t); if (k < 0) continue;
-    const a = Math.floor(k / 3) * 3, ws = l.words.slice(a, Math.min(l.words.length, a + 3));
-    const keys = (l.key || []).map(x => x.toLowerCase().replace(/[^a-z0-9':-]/g, ''));
-    const kc = REDCAP.includes(l.shot) ? RED : YEL, kg = REDCAP.includes(l.shot) ? 'rgba(255,49,80,.85)' : 'rgba(255,170,80,.8)';
-    const size = 96, gap = 44; reset();
-    g.font = `${size}px Anton`;
-    const up = w => w.toUpperCase();
-    const widths = ws.map(w => g.measureText(up(w[0])).width);
-    const total = widths.reduce((s, v) => s + v, 0) + gap * (ws.length - 1);
-    const sc = Math.min(1, 980 / total);
-    let x = CX - total * sc / 2; const y = 1480;
-    ws.forEach((w, i) => {
-      const idx = a + i; if (idx > k) { x += (widths[i] + gap) * sc; return; }
-      const isKey = keys.some(kk => w[0].toLowerCase().replace(/[^a-z0-9':-]/g, '').startsWith(kk));
-      const pop = idx === k ? back(seg(t, w[1], w[1] + .12), 2.2) : 1;
-      const s = sc * (idx === k ? lerp(1.12, 1, seg(t, w[1], w[1] + .16)) : 1);
-      g.save(); g.translate(x + widths[i] * sc / 2, y); g.scale(s, s); g.globalAlpha = clamp(pop * 1.2);
-      g.font = `${size}px Anton`; g.textAlign = 'center'; g.textBaseline = 'middle';
-      g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 18; g.lineWidth = 16; g.strokeStyle = OL; g.lineJoin = 'round'; g.strokeText(up(w[0]), 0, 0); g.shadowBlur = 0;
-      if (isKey) { g.shadowColor = kg; g.shadowBlur = 26; }
-      g.fillStyle = isKey ? kc : '#ffffff'; g.fillText(up(w[0]), 0, 0);
-      g.restore();
-      x += (widths[i] + gap) * sc;
-    });
-  }
-}
+  let last = null; for (const l of TL.lines) { if (l.t0 - .02 > t) break; last = l; }
+  const l = last; if (!l || !l.words || t < l.t0 - .02 || t > l.t1 + .25) return;
+  const k = wordAt(l.id, t); if (k < 0) return;
+  const ws = capChunks(l).find(c => c.some(w => w[3] === k)); if (!ws) return;
+  const keys = (l.key || []).map(x => x.toLowerCase().replace(/[^a-z0-9':-]/g, ''));
+  const kc = REDCAP.includes(l.shot) ? RED : YEL, kg = REDCAP.includes(l.shot) ? 'rgba(255,49,80,.85)' : 'rgba(255,170,80,.8)';
+  const size = 96, gap = 40; reset(); g.font = `${size}px Anton`;
+  const up = w => w.toUpperCase().replace(/[,;:]$/, ''), widths = ws.map(w => g.measureText(up(w[0])).width), total = widths.reduce((s, v) => s + v, 0) + gap * (ws.length - 1);
+  const sc = Math.min(1, 780 / total), t0 = ws[0][1], ink = back(seg(t, t0 - .04, t0 + .14), 1.6);
+  let x = CX - total * sc / 2; const y = CAPY;
+  ws.forEach((w, i) => { const idx = w[3], said = idx <= k, now = idx === k;
+    const isKey = keys.some(kk => w[0].toLowerCase().replace(/[^a-z0-9':-]/g, '').startsWith(kk));
+    const s = sc * ink * (now ? lerp(1.1, 1, seg(t, w[1], w[1] + .16)) : 1);
+    g.save(); g.translate(x + widths[i] * sc / 2, y); g.scale(s, s); g.globalAlpha = said ? 1 : .42;
+    g.font = `${size}px Anton`; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 18; g.lineWidth = 16; g.strokeStyle = OL; g.lineJoin = 'round'; g.strokeText(up(w[0]), 0, 0); g.shadowBlur = 0;
+    if (isKey && said) { g.shadowColor = kg; g.shadowBlur = 26; }
+    g.fillStyle = isKey && said ? kc : '#ffffff'; g.fillText(up(w[0]), 0, 0);
+    g.restore(); x += (widths[i] + gap) * sc; }); }
 
 
