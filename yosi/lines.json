@@ -1,0 +1,143 @@
+[
+ {
+  "id": "h1",
+  "shot": "h1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Alam niyang papatayin siya nito. Pero sinindihan pa rin niya.",
+  "key": [
+   "papatayin",
+   "sinindihan"
+  ]
+ },
+ {
+  "id": "h2",
+  "shot": "h2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Sa Pilipinas, mahigit one hundred thousand ang namamatay kada taon dahil sa sigarilyo. Hindi sila mangmang. Alam nila.",
+  "key": [
+   "hundred",
+   "alam"
+  ]
+ },
+ {
+  "id": "h3",
+  "shot": "h3",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Kaya bakit? Hindi dahil mahina ang loob nila. May nangyayari sa utak, sa loob ng ten seconds.",
+  "key": [
+   "bakit",
+   "ten"
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "c1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-save mo 'to. Baka ito ang kailangan ng taong mahal mo.",
+  "key": [
+   "save"
+  ]
+ },
+ {
+  "id": "b1",
+  "shot": "b1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Pagsindi, umaabot ang nicotine sa utak in ten seconds. Naglalabas ito ng dopamine, ang chemical ng gusto ko pa.",
+  "key": [
+   "nicotine",
+   "dopamine"
+  ]
+ },
+ {
+  "id": "b2",
+  "shot": "b2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Pero mabilis din itong mawala. Pagbaba ng nicotine, iritable, balisa, hindi makapag-focus. Kaya sindi ulit.",
+  "key": [
+   "iritable",
+   "sindi"
+  ]
+ },
+ {
+  "id": "b3",
+  "shot": "b3",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Akala ng naninigarilyo, pinapakalma siya ng yosi. Pero ang totoo, pinapakalma lang nito ang withdrawal na yosi rin ang gumawa.",
+  "key": [
+   "akala",
+   "totoo"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "c2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Ikaw, o may kakilala ka bang ganito? Comment mo kung ilang taon na siyang naninigarilyo.",
+  "key": [
+   "comment"
+  ]
+ },
+ {
+  "id": "b4",
+  "shot": "b4",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Kaya ganito kahirap tumigil. Kalahati ng smokers sumusubok huminto kada taon. Six percent lang ang nagtatagumpay.",
+  "key": [
+   "kalahati",
+   "six"
+  ]
+ },
+ {
+  "id": "b5",
+  "shot": "b5",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Pero hindi imposible. Twenty minutes na walang yosi, bumababa ang heart rate. Isang taon, kalahati na lang ang risk sa sakit sa puso.",
+  "key": [
+   "twenty",
+   "isang"
+  ]
+ },
+ {
+  "id": "b6",
+  "shot": "b6",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Mas tumataas ang chance kapag may tulong. Libre ang Philippine Quitline. One, five, five, eight.",
+  "key": [
+   "libre",
+   "one"
+  ]
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-send mo 'to sa taong gusto mong makasamang tumanda.",
+  "key": [
+   "send"
+  ]
+ }
+]
