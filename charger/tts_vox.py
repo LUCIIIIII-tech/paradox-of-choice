@@ -90,7 +90,7 @@ def squeeze(y, MAXP=MAXP):
         if len(segs[k]) > f: segs[k] = segs[k].copy(); segs[k][-f:] *= np.linspace(1, 0, f)
         if len(segs[k + 1]) > f: segs[k + 1] = segs[k + 1].copy(); segs[k + 1][:f] *= np.linspace(0, 1, f)
     return np.concatenate(segs)
-sq = {l['id']: squeeze(load(os.path.join(RAW, l['id'] + '.wav')), voice(l)['maxp']) for l in L if 'text' in l}
+sq = {l['id']: squeeze(load(os.path.join(RAW, l['id'] + '.wav')), l.get('maxp', voice(l)['maxp'])) for l in L if 'text' in l}
 TEMPO_OK = {l['id']: voice(l)['tempo'] for l in L if 'text' in l}
 speech = sum(len(y) / SR for y in sq.values()) + sum(l.get('beat', 0) for l in L) + .18 * len(L)
 nums = [a for a in sys.argv[1:] if a not in ('tl', 'en')]
@@ -125,7 +125,7 @@ for l in L:
     if 'beat' in l: tl.append({'id': l['id'], 'shot': l['shot'], 't0': round(t, 3), 't1': round(t + l['beat'], 3), **{k: v for k, v in l.items() if k not in ('id', 'shot', 'beat', 'gap')}}); t += l['beat']; continue
     x = T[l['id']]; sp = x['end'] - x['start']
     tl.append({'id': l['id'], 'shot': l['shot'], 't0': round(t, 3), 't1': round(t + sp, 3), 'wav0': round(t - x['start'], 3), 'key': l.get('key', []),
-               **{k: v for k, v in l.items() if k not in ('id', 'shot', 'text', 'say', 'gap', 'rate', 'key', 'seed', 'style')},
+               **{k: v for k, v in l.items() if k not in ('id', 'shot', 'text', 'say', 'gap', 'rate', 'key', 'seed', 'style', 'maxp')},
                'words': [[w, round(s - x['start'] + t, 3), round(e - x['start'] + t, 3)] for w, s, e in x['words']]})
     t += sp
 json.dump({'dur': round(t, 3), 'lines': tl}, open(os.path.join(HERE, f'timeline{SUF}.json'), 'w'), ensure_ascii=False, indent=1)

@@ -9,31 +9,34 @@
    "gabi-gabi",
    "nagising"
   ],
-  "scene": "pillow"
+  "scene": "pillow",
+  "maxp": 0.12
  },
  {
   "id": "h2",
   "shot": "h2",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.08,
   "text": "Oktubre, twenty nineteen, sa Kazakhstan. Isang fourteen years old na babae, natulog na nakikinig ng music. Naka-charge ang cellphone niya, nasa unan, katabi ng ulo niya.",
   "key": [
    "fourteen",
    "unan"
   ],
-  "scene": "sleeper"
+  "scene": "sleeper",
+  "maxp": 0.12
  },
  {
   "id": "h3",
   "shot": "h3",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.08,
   "text": "Kinaumagahan... natagpuan siya ng pamilya niya. Ayon sa mga forensic expert, nag-overheat ang phone habang naka-charge... at sumabog sa tabi ng ulo niya.",
   "key": [
    "kinaumagahan",
    "sumabog"
   ],
-  "scene": "morning"
+  "scene": "morning",
+  "maxp": 0.12
  },
  {
   "id": "h4",

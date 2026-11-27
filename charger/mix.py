@@ -69,6 +69,13 @@ tone(880, 1320, .25, .2, .08); tone(660, 990, .3, .5, .06)
 mu = np.zeros(N); n_ = int((hn - .2) * SR); tm = np.arange(n_) / SR; mel = sum(np.sin(2 * np.pi * f * tm) * (np.floor(tm * 2 + i) % 2) for i, f in enumerate([440, 554, 659])) * .02 * np.exp(-((tm * 2) % 1) * 3); mu[:n_] = mel; sfx += mu
 # the pop and the silence
 put(sfx, kit('mk-glass-hit'), hn - .02, .5); put(sfx, real('drumimpact'), hn, .7); put(sfx, kit('mk-big-impact'), hn - 1.6, .45); put(sfx, kit('mk-s-hard-pop'), hn, .5)
+# shock layer: a hit on frame 0, the phone sparks, then the blast on "hindi" with an ear-ring tail instead of a long silence
+put(sfx, kit('mk-intro-impact'), 0, .75); put(sfx, kit('mk-electro-hit'), .02, .55); put(sfx, kit('mk-buzz-glitch'), .05, .35)
+put(sfx, kit('mk-electro-hit'), W('h1', 'siya') - .03, .4); put(sfx, kit('mk-glitch-small'), W('h1', 'pero') - .03, .35)
+put(sfx, kit('mk-metal-explosion'), hn - .02, .7); put(sfx, kit('mk-shockwave'), hn, .6); put(sfx, kit('mk-bass-hit'), hn, .6)
+rt = np.arange(int(1.6 * SR)) / SR; ring = np.sin(2 * np.pi * 3800 * rt) * .05 * np.exp(-rt * 2.2) * np.minimum(1, rt / .03); put(sfx, ring, hn + .1, 1)
+put(sfx, kit('mk-suspense-hit'), W('h2', 'fourteen') - .03, .45); put(sfx, kit('mk-s-zoom-impact'), W('h2', 'unan') - .03, .35)
+put(sfx, kit('mk-metal-explosion'), W('h3', 'sumabog') - .03, .5); put(sfx, kit('mk-shockwave'), W('h3', 'sumabog'), .4)
 # the case: a heartbeat under the date and the age
 put(sfx, real('heartslow'), T0('h2'), .35)
 # the morning: a soft room tone and a rooster far off is cliche; a single low swell instead
@@ -96,7 +103,7 @@ def dip(t0, t1, depth, ramp=.25):
     if a - r > 0: m[a - r:a] = np.linspace(1, 1 - depth, r)
     if b + r < N: m[b:b + r] = np.linspace(1 - depth, 1, r)
     return m
-bed *= .85 * dip(0, hn + 1.6, .85, .3)
+bed *= .85 * dip(0, hn + .5, .85, .3)
 sfx *= (1 - .6 * duck)
 
 hk = np.zeros(N)
@@ -111,7 +118,7 @@ for lid in ('r1', 'r2', 'r3', 'r4'):
     put(hk, kit('mk-s-tr-swoosh'), T0(lid) - .25, .28); land('mk-zoom-impact', .33, T0(lid), .28)
 land('mk-trailer-whoosh-impact', 2.57, T0('z1'), .35)
 sfx += hk * (1 - .5 * duck)
-sil = dip(hn + .15, hn + 1.6, .97, .05)          # the dead silence after the pop
+sil = dip(hn + .9, hn + 1.15, .9, .05)           # a short hush after the blast; the ear-ring carries the gap
 sfx *= sil; bed *= sil
 
 mix = voice * 1.8 + bed + sfx
