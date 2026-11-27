@@ -10,164 +10,175 @@
    "nagising"
   ],
   "scene": "pillow",
-  "maxp": 0.12
+  "maxp": 0.25
  },
  {
   "id": "h2",
   "shot": "h2",
   "voice": "narrator",
-  "gap": 0.08,
+  "gap": 0.1,
   "text": "Oktubre, twenty nineteen, sa Kazakhstan. Isang fourteen years old na babae, natulog na nakikinig ng music. Naka-charge ang cellphone niya, nasa unan, katabi ng ulo niya.",
   "key": [
    "fourteen",
    "unan"
   ],
   "scene": "sleeper",
-  "maxp": 0.12
+  "maxp": 0.25
  },
  {
   "id": "h3",
   "shot": "h3",
   "voice": "narrator",
-  "gap": 0.08,
+  "gap": 0.1,
   "text": "Kinaumagahan... natagpuan siya ng pamilya niya. Ayon sa mga forensic expert, nag-overheat ang phone habang naka-charge... at sumabog sa tabi ng ulo niya.",
   "key": [
    "kinaumagahan",
    "sumabog"
   ],
   "scene": "morning",
-  "maxp": 0.12
+  "maxp": 0.25
  },
  {
   "id": "h4",
   "shot": "h4",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "Pero hindi lang ito nangyayari sa malayo. Sa Pilipinas, may isang bagay sa kwarto mo... na paulit-ulit na sinisisi ng BFP. Sasabihin ko kung ano.",
   "key": [
    "pilipinas",
    "bfp"
   ],
-  "scene": "outlet"
+  "scene": "outlet",
+  "maxp": 0.25
  },
  {
   "id": "h5",
   "shot": "h5",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "Ang baterya ng phone mo ay lithium-ion. Kapag uminit ito nang sobra, ang init gumagawa ng mas maraming init, hanggang magliyab. Thermal runaway ang tawag dito. At kapag nasa ilalim ng unan, wala nang lalabasan ang init.",
   "key": [
    "lithium-ion",
    "unan"
   ],
-  "scene": "battery"
+  "scene": "battery",
+  "maxp": 0.25
  },
  {
   "id": "h6",
   "shot": "h6",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "Davao, twenty twenty-four: charger na nag-overheat, twenty na bahay ang nasunog. Mandaue, twenty twenty-five: charger na naiwang nakasaksak, fifty na bahay.",
   "key": [
    "twenty",
    "fifty"
   ],
-  "scene": "fire"
+  "scene": "fire",
+  "maxp": 0.25
  },
  {
   "id": "c1",
   "shot": "c1",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "I-save mo 'to bago ka matulog mamaya.",
   "key": [
    "i-save",
    "matulog"
   ],
-  "scene": "save"
+  "scene": "save",
+  "maxp": 0.25
  },
  {
   "id": "x1",
   "shot": "x1",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "'Yung bagay na sinisisi ng BFP?... Ang murang charger sa bangketa. Fifty pesos lang... pero walang dumaang quality control.",
   "key": [
    "bangketa",
    "quality"
   ],
-  "scene": "stall"
+  "scene": "stall",
+  "maxp": 0.25
  },
  {
   "id": "r1",
   "shot": "r1",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "Una. Huwag mag-charge sa kama, lalo na sa ilalim ng unan.",
   "key": [
    "kama",
    "unan"
   ],
-  "scene": "move"
+  "scene": "move",
+  "maxp": 0.25
  },
  {
   "id": "r2",
   "shot": "r2",
   "voice": "narrator",
-  "gap": 0.3,
+  "gap": 0.1,
   "text": "Pangalawa. Original o certified na charger lang.",
   "key": [
    "original",
    "certified"
   ],
-  "scene": "compare"
+  "scene": "compare",
+  "maxp": 0.25
  },
  {
   "id": "r3",
   "shot": "r3",
   "voice": "narrator",
-  "gap": 0.3,
+  "gap": 0.1,
   "text": "Pangatlo. Kapag mainit o lumolobo ang phone, tanggalin agad sa saksakan.",
   "key": [
    "lumolobo",
    "tanggalin"
   ],
-  "scene": "swollen"
+  "scene": "swollen",
+  "maxp": 0.25
  },
  {
   "id": "r4",
   "shot": "r4",
   "voice": "narrator",
-  "gap": 0.3,
+  "gap": 0.1,
   "text": "Pang-apat. Huwag iwanang naka-charge buong gabi. Payo mismo 'yan ng BFP.",
   "key": [
    "buong",
    "bfp"
   ],
-  "scene": "night"
+  "scene": "night",
+  "maxp": 0.25
  },
  {
   "id": "c2",
   "shot": "c2",
   "voice": "narrator",
-  "gap": 0.4,
+  "gap": 0.1,
   "text": "Comment mo kung saan mo chinacharge ang phone mo ngayong gabi.",
   "key": [
    "comment",
    "ngayong"
   ],
-  "scene": "comment"
+  "scene": "comment",
+  "maxp": 0.25
  },
  {
   "id": "z1",
   "shot": "z1",
   "voice": "narrator",
-  "gap": 0.3,
+  "gap": 0.1,
   "text": "I-send mo 'to sa kapatid mong natutulog na hawak ang cellphone.",
   "key": [
    "i-send",
    "cellphone"
   ],
-  "scene": "cta"
+  "scene": "cta",
+  "maxp": 0.25
  }
 ]
