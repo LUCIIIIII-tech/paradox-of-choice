@@ -1,0 +1,123 @@
+[
+ {
+  "id": "h1",
+  "shot": "h1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "May mga bagay na ayaw mong malaman. Alas tres ng madaling araw. Nagising ka na naman. At pakiramdam mo... may nakatingin.",
+  "key": [
+   "ayaw",
+   "tres",
+   "nakatingin"
+  ]
+ },
+ {
+  "id": "h2",
+  "shot": "h2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Hindi ka nag-iisa. Maraming tao ang nagigising sa parehong oras, gabi-gabi.",
+  "key": [
+   "hindi",
+   "gabi"
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "c1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-save mo 'to bago ka matulog mamaya.",
+  "key": [
+   "save"
+  ]
+ },
+ {
+  "id": "b1",
+  "shot": "b1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Ang tulog mo, gawa sa mga cycle na tig-ninety minutes. Pagdating ng alas tres, nasa pinakamababaw kang tulog. Konting ingay lang, gising ka na.",
+  "key": [
+   "ninety",
+   "pinakamababaw",
+   "gising"
+  ]
+ },
+ {
+  "id": "b2",
+  "shot": "b2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Bandang alas tres din, nagsisimula nang tumaas ang cortisol, ang stress hormone mo. Kapag may iniisip ka, iyon ang gigising sa'yo.",
+  "key": [
+   "cortisol",
+   "iniisip"
+  ]
+ },
+ {
+  "id": "b3",
+  "shot": "b3",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Kung nakainom ka bago matulog, mas malala. Mabilis kang aantukin, pero gigisingin ka nito sa ikalawang bahagi ng gabi.",
+  "key": [
+   "nakainom",
+   "ikalawang"
+  ]
+ },
+ {
+  "id": "x1",
+  "shot": "x1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "At kung pagkagising mo, hindi ka makagalaw, at may anino sa kwarto... sleep paralysis 'yan. Gising na ang utak mo, pero tulog pa ang katawan.",
+  "key": [
+   "makagalaw",
+   "anino",
+   "sleep"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "c2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Naranasan mo na ba 'to? Comment mo kung anong oras ka laging nagigising.",
+  "key": [
+   "comment"
+  ]
+ },
+ {
+  "id": "r1",
+  "shot": "r1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Ang gagawin: huwag tumingin sa phone. Huminga nang mabagal, at huwag kang bumangon hangga't hindi ka antok ulit.",
+  "key": [
+   "phone",
+   "huminga"
+  ]
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-send mo 'to sa kaibigan mong gising pa ngayon. DARK PSYCHE. Nandito ako para sabihin.",
+  "key": [
+   "send",
+   "dark"
+  ]
+ }
+]
