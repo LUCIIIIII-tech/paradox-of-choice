@@ -91,6 +91,11 @@ const BD_RAMPS = { [MAT.skin]: bdRamp([[0, [34, 18, 12]], [.28, [92, 52, 34]], [
   [MAT.lapel]: bdRamp([[0, [6, 6, 9]], [.5, [32, 32, 42]], [.8, [60, 60, 74]], [1, [100, 100, 118]]]), [MAT.shirt]: bdRamp([[0, [70, 64, 56]], [.5, [190, 182, 164]], [1, [248, 242, 228]]]),
   [MAT.tie]: bdRamp([[0, [30, 4, 6]], [.55, [120, 22, 28]], [1, [200, 70, 76]]]), [MAT.leather]: bdRamp([[0, [5, 3, 2]], [.7, [40, 24, 16]], [1, [150, 120, 96]]]),
   [MAT.felt]: bdRamp([[0, [8, 8, 10]], [.55, [44, 42, 50]], [1, [120, 116, 128]]]), [MAT.band]: bdRamp([[0, [4, 4, 6]], [1, [50, 48, 56]]]) };
+const BD_PAL = { [MAT.skin]: [[118, 80, 60], [158, 112, 86], [206, 162, 126], [228, 190, 154]], [MAT.lip]: [[106, 48, 40], [138, 74, 60], [180, 106, 92], [200, 128, 110]],
+  [MAT.hair]: [[18, 10, 6], [36, 22, 12], [58, 38, 24], [90, 62, 42]], [MAT.briefs]: [[18, 18, 24], [30, 30, 38], [48, 48, 60], [74, 74, 90]],
+  [MAT.wool]: [[16, 16, 22], [28, 28, 38], [44, 44, 58], [69, 69, 88]], [MAT.lapel]: [[18, 18, 24], [32, 32, 42], [50, 50, 66], [76, 76, 96]],
+  [MAT.shirt]: [[138, 128, 112], [184, 174, 152], [226, 216, 190], [246, 239, 224]], [MAT.tie]: [[62, 8, 12], [106, 18, 24], [154, 34, 40], [184, 52, 58]],
+  [MAT.leather]: [[10, 6, 4], [42, 26, 18], [74, 48, 32], [122, 90, 64]], [MAT.felt]: [[18, 16, 22], [36, 33, 42], [56, 52, 62], [85, 80, 92]], [MAT.band]: [[6, 5, 8], [14, 12, 16], [26, 24, 30], [42, 40, 48]] };
 const BD_INK = { [MAT.skin]: '60,30,18', [MAT.lip]: '70,20,16', [MAT.hair]: '0,0,0', [MAT.briefs]: '0,0,0', [MAT.wool]: '0,0,0', [MAT.lapel]: '0,0,0', [MAT.shirt]: '90,80,64', [MAT.tie]: '30,0,0', [MAT.leather]: '0,0,0', [MAT.felt]: '0,0,0', [MAT.band]: '0,0,0' };
 function bdBoxBlur(src, r) { const tmp = new Float32Array(BDN), out = new Float32Array(BDN), w = BDW, h = BDH, d = 2 * r + 1;
   for (let y = 0; y < h; y++) { let acc = 0; const o = y * w; for (let x = -r; x <= r; x++) acc += src[o + Math.min(w - 1, Math.max(0, x))]; for (let x = 0; x < w; x++) { tmp[o + x] = acc / d; acc += src[o + Math.min(w - 1, x + r + 1)] - src[o + Math.max(0, x - r)]; } }
@@ -109,39 +114,49 @@ function bodyFigure(o = {}) { const suit = o.dress === 'suit';
   if (suit) { for (const [pts, w, a, m] of BD_FOLDS) { bdAddGroove(Hf, mat, BD_CLOTH, pts, w, a); if (m) bdAddGroove(Hf, mat, BD_CLOTH, pts.map(p => [1000 - p[0], p[1]]), w, a); }
     for (const [x0, y0, rx, ry, a, m] of BD_FOLDBUMPS) { bdAddBump(Hf, mat, [...BD_CLOTH, MAT.felt], x0, y0, rx, ry, a); if (m) bdAddBump(Hf, mat, BD_CLOTH, 1000 - x0, y0, rx, ry, a); } }
   const Hb = bdBoxBlur(Hf, 9);
-  // 3. light, colour, edges
-  const out = mk(BDW, BDH), ox = out.getContext('2d'), img = ox.createImageData(BDW, BDH), px = img.data, S = new Float32Array(BDN), NX = new Float32Array(BDN), NY = new Float32Array(BDN);
-  let lx = -.45, ly = -.55, lz = .7; const ll = Math.hypot(lx, ly, lz); lx /= ll; ly /= ll; lz /= ll; let hx = lx, hy = ly, hz = lz + 1; const hl = Math.hypot(hx, hy, hz); hx /= hl; hy /= hl; hz /= hl; const K = 120;
-  for (let y = 1; y < BDH - 1; y++) for (let x = 1; x < BDW - 1; x++) { const i = y * BDW + x, m = mat[i]; if (!m) continue;
-    let nx = -(Hf[i + 1] - Hf[i - 1]) * .5 * K, ny = -(Hf[i + BDW] - Hf[i - BDW]) * .5 * K, nz = 1; const nl = Math.hypot(nx, ny, nz); nx /= nl; ny /= nl; nz /= nl; NX[i] = nx; NY[i] = ny;
-    const nd = nx * lx + ny * ly + nz * lz, cloth = m !== MAT.skin && m !== MAT.lip; let s = clamp((nd + (cloth ? .15 : .5)) / (cloth ? 1.15 : 1.5)); if (!cloth && y < 370) s = Math.min(1, s * 1.08 + .03);
-    const cav = clamp((Hb[i] - Hf[i]) * 16); s *= 1 - .6 * cav; s *= lerp(1, .5, sm(y, 1250, 2380));
-    if (suit && (m === MAT.skin || m === MAT.lip) && Math.abs(x - 500) < 140 && y < 290) s *= lerp(.1, 1, sm(y, 232, 284));   // the brim's shadow over the eyes
-    if (m === MAT.skin) { const gx = Math.exp(-(((x - 500) / 70) ** 2)); const jy = 364 - Math.pow(Math.min(1, Math.abs(x - 500) / 112), 2) * 62; if (y > jy - 2 && y < jy + 90) s *= 1 - .42 * Math.exp(-(((x - 500) / 90) ** 2)) * sm(y, jy - 2, jy + 6) * (1 - sm(y, jy + 10, jy + 88)); const eg = Math.exp(-(((Math.abs(x - 500) - 47) / 36) ** 2) - (((y - 214) / 22) ** 2)); s *= 1 - .55 * eg; }   // jaw shadow on the neck, the eye sockets                  // the jaw's shadow on the neck
-    if (!cloth) s *= .94 + .1 * (Math.sin(x * .021 + Math.sin(y * .013) * 2) * Math.sin(y * .017 + x * .006) * .5 + .5); s = clamp(s); S[i] = s; const L_ = BD_RAMPS[m] || BD_RAMPS[MAT.skin], k = Math.round(s * 255) * 3; let r = L_[k], gg = L_[k + 1], b = L_[k + 2];
-    const rim = Math.pow(1 - nz, 2.2) * Math.max(0, nx) * (cloth ? .5 : .8); r += 40 * rim; gg += 70 * rim; b += 120 * rim;
-    const spec = Math.pow(Math.max(0, nx * hx + ny * hy + nz * hz), m === MAT.leather ? 60 : 14) * (m === MAT.leather ? .9 : m === MAT.skin ? .07 : m === MAT.lip ? .2 : .04); r += 255 * spec; gg += 230 * spec; b += 205 * spec;
-    if (m === MAT.wool && ((x + nx * 14) % 30 + 30) % 30 < 1.6) { r += 22 * s + 4; gg += 22 * s + 4; b += 26 * s + 5; }   // pinstripes bend with the form
-    if (m === MAT.tie && ((x - y * .8) % 36 + 36) % 36 < 12) { r *= .72; gg *= .72; b *= .72; }
-    // broken ink edge on the silhouette; finer lines where materials meet
-    let edge = false; for (const d of [-2, 2, -2 * BDW, 2 * BDW]) if (!mat[i + d]) { edge = true; break; }
-    if (edge && hash(Math.floor(x / 5) * 7.3 + Math.floor(y / 5) * 13.1) > .18) { r = r * .15 + 20; gg = gg * .15 + 12; b = b * .15 + 8; }
-    else if (mat[i + 1] && mat[i + 1] !== m || mat[i + BDW] && mat[i + BDW] !== m) { const f = (m === MAT.lip || mat[i + 1] === MAT.lip || mat[i + BDW] === MAT.lip) ? .8 : .42; r *= f; gg *= f; b *= f; }
-    const j = i * 4; px[j] = r; px[j + 1] = gg; px[j + 2] = b; px[j + 3] = 255; }
+  // 3. daga shading: soft bands (deep / lo / mid / hi) like the daga hands, matte, fine diagonal hatch on the shadow side, a smooth continuous ink outline
+  const out = mk(BDW, BDH), ox = out.getContext('2d'), img = ox.createImageData(BDW, BDH), px = img.data, S = new Float32Array(BDN);
+  let lx = -.45, ly = -.55, lz = .7; const ll = Math.hypot(lx, ly, lz); lx /= ll; ly /= ll; lz /= ll; const K = 120;
+  const bo = bdBoxBlur(bdBoxBlur(sil, 2), 2), me = new Float32Array(BDN);
+  for (let y = 1; y < BDH - 1; y++) for (let x = 1; x < BDW - 1; x++) { const i = y * BDW + x, m = mat[i]; if (!m) continue; const p = mat[i + 1], q = mat[i + BDW]; if ((p && p !== m) || (q && q !== m)) me[i] = (m === MAT.lip || p === MAT.lip || q === MAT.lip) ? .45 : 1; }
+  const meb = bdBoxBlur(me, 1), INK = [42, 22, 14], ca = Math.cos(.9), sa = Math.sin(.9);
+  const mix = (c0, c1, u) => [c0[0] + (c1[0] - c0[0]) * u, c0[1] + (c1[1] - c0[1]) * u, c0[2] + (c1[2] - c0[2]) * u];
+  for (let y = 1; y < BDH - 1; y++) for (let x = 1; x < BDW - 1; x++) { const i = y * BDW + x, m = mat[i], j = i * 4;
+    const oa = 1 - sm(Math.abs(bo[i] - .5), .25, .36);                                             // outline band, straddling the edge
+    if (!m) { if (oa > .01) { px[j] = INK[0]; px[j + 1] = INK[1]; px[j + 2] = INK[2]; px[j + 3] = oa * 255; } continue; }
+    let nx = -(Hf[i + 1] - Hf[i - 1]) * .5 * K, ny = -(Hf[i + BDW] - Hf[i - BDW]) * .5 * K, nz = 1; const nl = Math.hypot(nx, ny, nz); nx /= nl; ny /= nl; nz /= nl;
+    const nd = nx * lx + ny * ly + nz * lz, cloth = m !== MAT.skin && m !== MAT.lip; let s = clamp((nd + (cloth ? .15 : .45)) / (cloth ? 1.15 : 1.45));
+    const cav = clamp((Hb[i] - Hf[i]) * 16); s *= 1 - .6 * cav; s *= lerp(1, .6, sm(y, 1250, 2380));
+    if (suit && (m === MAT.skin || m === MAT.lip) && Math.abs(x - 500) < 140 && y < 290) s *= lerp(.08, 1, sm(y, 236, 280));   // the brim's shadow over the eyes
+    if (m === MAT.skin) { const jy = 364 - Math.pow(Math.min(1, Math.abs(x - 500) / 112), 2) * 62; if (y > jy - 2 && y < jy + 90) s *= 1 - .45 * Math.exp(-(((x - 500) / 90) ** 2)) * sm(y, jy - 2, jy + 6) * (1 - sm(y, jy + 10, jy + 88));
+      s *= 1 - .5 * Math.exp(-(((Math.abs(x - 500) - 47) / 36) ** 2) - (((y - 214) / 22) ** 2)); }   // jaw shadow on the neck, the eye sockets
+    s = clamp(s); S[i] = s; const P_ = BD_PAL[m] || BD_PAL[MAT.skin];
+    let c = mix(P_[0], P_[1], sm(s, .14, .22)); c = mix(c, P_[2], sm(s, .40, .48)); c = mix(c, P_[3], sm(s, .80, .88));
+    const soft = .92 + .1 * s; let r = c[0] * soft, gg = c[1] * soft, b = c[2] * soft;
+    if (!cloth && nd > .9) { const k = sm(nd, .92, .98) * .05; r += (255 - r) * k; gg += (245 - gg) * k; b += (230 - b) * k; }   // the pale stripe along the lit side
+    if (m === MAT.wool && ((x + nx * 14) % 30 + 30) % 30 < 1.4) { r += 16; gg += 16; b += 20; }   // pinstripes bend with the form
+    if (m === MAT.tie && ((x - y * .8) % 36 + 36) % 36 < 12) { r *= .74; gg *= .74; b *= .74; }
+    const hp = ((x * ca + y * sa) % 7 + 7) % 7, hl = 1 - sm(Math.abs(hp - 1.2), .35, 1.05), ha = (cloth ? .3 : .26) * (1 - sm(s, .3, .56)) * hl;   // fine diagonal hatch, shadow side only
+    r += (INK[0] - r) * ha; gg += (INK[1] - gg) * ha; b += (INK[2] - b) * ha;
+    const la = Math.min(1, meb[i] * 1.8) * .8 + oa * (1 - Math.min(1, meb[i] * 1.8) * .8);   // lines where materials meet, then the outline
+    r += (INK[0] - r) * la; gg += (INK[1] - gg) * la; b += (INK[2] - b) * la;
+    px[j] = r; px[j + 1] = gg; px[j + 2] = b; px[j + 3] = 255; }
   ox.putImageData(img, 0, 0);
-  // 4. contour hatching in the shadows (daga texture), along the form
-  ox.lineCap = 'round';
-  for (let n = 0; n < 150000; n++) { const x = 2 + Math.floor(hash(n * 1.37) * (BDW - 4)), y = 2 + Math.floor(hash(n * 2.71) * (BDH - 4)), i = y * BDW + x, m = mat[i]; if (!m) continue; const s = S[i], face = (m === MAT.skin || m === MAT.lip) && y < 372; if (s > (face ? .42 : .64)) continue;
-    const tx = -NY[i], ty = NX[i], tl = Math.hypot(tx, ty) || 1, l = 5 + 6 * hash(n * 3.3), a = Math.min(face ? .3 : .6, ((face ? .42 : .64) - s) * 1.05); ox.strokeStyle = `rgba(${BD_INK[m]},${a.toFixed(3)})`; ox.lineWidth = .9 + .7 * hash(n * 5.1);
-    ox.beginPath(); ox.moveTo(x - tx / tl * l, y - ty / tl * l); ox.lineTo(x + tx / tl * l, y + ty / tl * l); ox.stroke(); }
-  for (let n = 0; n < 9000; n++) { const x = Math.floor(hash(n * 4.1) * BDW), y = Math.floor(hash(n * 6.7) * BDH), m = mat[y * BDW + x]; if (m === MAT.skin) { ox.fillStyle = `rgba(255,240,224,${.05 + .06 * hash(n)})`; ox.fillRect(x, y, 1.2, 1.2); } }   // pores catching the lamp
-  if (!suit) for (let n = 0; n < 16000; n++) { const x = 380 + Math.floor(hash(n * 1.9) * 250), y = 40 + Math.floor(hash(n * 3.7) * 140), m = mat[y * BDW + x]; if (m !== MAT.hair) continue;   // hair: short strokes swept back from the hairline
-    const a = -Math.PI / 2 + (x - 500) * .006 + (hash(n * 7) - .5) * .3, l = 5 + 6 * hash(n * 2); ox.strokeStyle = hash(n * 5) > .8 ? 'rgba(120,90,66,.5)' : 'rgba(0,0,0,.45)'; ox.lineWidth = 1.2; ox.beginPath(); ox.moveTo(x, y); ox.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); ox.stroke(); }
+  // 4. ink creases along the anatomy, like the daga finger joints: furrows only, tapered
+  ox.lineCap = 'round'; ox.lineJoin = 'round';
+  const crease = (pts, w, a) => { for (let k = 0; k < 3; k++) { ox.strokeStyle = `rgba(70,36,22,${(a * [.35, .6, .35][k]).toFixed(3)})`; ox.lineWidth = w * [1.8, 1, .5][k]; ox.beginPath(); ox.moveTo(pts[0][0], pts[0][1]);
+    for (let q = 1; q < pts.length - 1; q++) ox.quadraticCurveTo(pts[q][0], pts[q][1], (pts[q][0] + pts[q + 1][0]) / 2, (pts[q][1] + pts[q + 1][1]) / 2); ox.lineTo(pts[pts.length - 1][0], pts[pts.length - 1][1]); ox.stroke(); } };
+  if (!suit) { for (const [pts, w, a, mr] of BD_GROOVES) { if (a >= 0 || pts[0][1] < 380 || (pts[0][0] === 650 && pts[0][1] === 470)) continue; crease(pts, 2, .75); if (mr) crease(pts.map(p => [1000 - p[0], p[1]]), 2, .75); }
+    for (const sd of [-1, 1]) { const X = v => 500 + sd * (v - 500); crease([[X(786), 924], [X(800), 932], [X(812), 930]], 2, .7); crease([[X(574), 1748], [X(598), 1756], [X(622), 1748]], 2, .6); crease([[X(560), 1600], [X(548), 1640], [X(560), 1680]], 1.8, .4); crease([[X(530), 442], [X(590), 448], [X(640), 456]], 1.6, .35); } }
+  if (!suit) { const T = mk(BDW, 260), tx = T.getContext('2d'), hm = tx.createImageData(BDW, 260);   // hair strands, kept inside the hair
+    for (let y = 0; y < 260; y++) for (let x = 0; x < BDW; x++) if (mat[y * BDW + x] === MAT.hair) hm.data[(y * BDW + x) * 4 + 3] = 255;
+    tx.lineCap = 'round'; for (let n = 0; n < 260; n++) { const x0 = 396 + hash(n * 1.7) * 208, y0 = 112 - hash(n * 3.1) * 8, l = 30 + 40 * hash(n * 5.3), bend = (x0 - 500) * .005;
+      tx.strokeStyle = hash(n * 7) > .7 ? 'rgba(130,96,70,.6)' : 'rgba(10,6,4,.55)'; tx.lineWidth = 1.5; tx.beginPath(); tx.moveTo(x0, y0); tx.quadraticCurveTo(x0 + bend * l * 2, y0 - l * .6, x0 + bend * l * 5, y0 - l); tx.stroke(); }
+    const HM = mk(BDW, 260); HM.getContext('2d').putImageData(hm, 0, 0); tx.globalCompositeOperation = 'destination-in'; tx.drawImage(HM, 0, 0); ox.drawImage(T, 0, 0); }
   // 5. details
   const D = (fn) => { ox.save(); fn(); ox.restore(); }, ink = (c, w) => { ox.strokeStyle = c; ox.lineWidth = w; ox.lineCap = 'round'; };
   D(() => { ox.fillStyle = 'rgba(20,8,6,.85)'; for (const sd of [-1, 1]) { ox.beginPath(); ox.ellipse(500 + sd * 11, 291, 7, 3.6, sd * .25, 0, TAU); ox.fill(); }
     ink('rgba(40,12,10,.85)', 2.4); ox.beginPath(); ox.moveTo(470, 319); ox.quadraticCurveTo(500, 323, 530, 319); ox.stroke();
-    for (let n = 0; n < 700; n++) { const a = hash(n * 1.3) * Math.PI, r = 60 + 50 * hash(n * 2.2), x = 500 + Math.cos(a) * r * 1.1, y = 270 + Math.sin(a) * r * .75; if (y < 300 && Math.abs(x - 500) < 40) continue; ox.fillStyle = `rgba(30,18,12,${.12 + .12 * hash(n * 3)})`; ox.fillRect(x, y, 1.1, 1.1); }   // stubble
     for (const sd of [-1, 1]) { ink('rgba(60,30,18,.6)', 2); ox.beginPath(); ox.moveTo(500 + sd * 104, 205); ox.quadraticCurveTo(500 + sd * 122, 228, 500 + sd * 106, 252); ox.stroke(); } });
   if (!suit) D(() => { for (const sd of [-1, 1]) { ox.fillStyle = 'rgba(110,52,40,.55)'; ox.beginPath(); ox.ellipse(500 + sd * 88, 612, 10, 8, 0, 0, TAU); ox.fill();
       for (let n = 0; n < 80; n++) { const u = n / 80, bx = 500 + sd * (20 + u * 64), by = 196 - 8 * Math.sin(u * Math.PI) + (hash(n * 2.1) - .5) * 6; ink(`rgba(20,10,6,${.5 + .4 * hash(n)})`, 1.6); ox.beginPath(); ox.moveTo(bx, by); ox.lineTo(bx + sd * 10, by - 3); ox.stroke(); }   // brows
@@ -153,7 +168,7 @@ function bodyFigure(o = {}) { const suit = o.dress === 'suit';
       ox.fillStyle = 'rgba(255,248,236,.85)'; ox.beginPath(); ox.arc(ex + sd * 4 - 3, ey - 4, 2, 0, TAU); ox.fill(); }
     ox.fillStyle = 'rgba(40,16,10,.8)'; ox.beginPath(); ox.ellipse(500, 958, 6, 11, 0, 0, TAU); ox.fill(); });
   D(() => { bdBoth(ox, x => { x.save(); x.translate(824, 1190); x.scale(1.12, 1.12); x.translate(-810, -1190); x.strokeStyle = 'rgba(60,28,18,.7)'; x.lineWidth = 1.8; for (const fx of [797, 822, 844]) { x.beginPath(); x.moveTo(fx, 1300); x.lineTo(fx - 4, 1380); x.stroke(); }   // between the fingers
-      x.fillStyle = 'rgba(236,214,200,.5)'; for (const [fx, fy] of [[779, 1380], [804, 1398], [829, 1392], [848, 1362], [775, 1318]]) { x.beginPath(); x.ellipse(fx, fy, 6, 8, 0, 0, TAU); x.fill(); }   // nails
+      for (const [fx, fy] of [[779, 1380], [804, 1398], [829, 1392], [848, 1362], [775, 1318]]) { x.beginPath(); x.ellipse(fx, fy, 6, 8, 0, 0, TAU); x.fillStyle = '#eccfc2'; x.fill(); x.strokeStyle = 'rgba(70,36,22,.65)'; x.lineWidth = 1.4; x.stroke(); }   // nails
       x.restore(); if (!suit) { x.strokeStyle = 'rgba(60,28,18,.6)'; for (const tx of [596, 616, 634, 652]) { x.beginPath(); x.moveTo(tx, 2334); x.lineTo(tx + 3, 2358); x.stroke(); } } }); });
   if (suit) D(() => { for (const yy of [905, 1012]) { ox.fillStyle = '#0c0c10'; ox.beginPath(); ox.arc(506, yy, 10, 0, TAU); ox.fill(); ox.strokeStyle = 'rgba(200,200,214,.35)'; ox.lineWidth = 1.6; ox.stroke(); }
     ink('rgba(0,0,0,.7)', 2.4); ox.beginPath(); ox.moveTo(612, 640); ox.lineTo(690, 632); ox.stroke(); ox.fillStyle = '#e8e0cc'; ox.beginPath(); ox.moveTo(622, 640); ox.lineTo(636, 616); ox.lineTo(650, 638); ox.lineTo(664, 618); ox.lineTo(676, 638); ox.closePath(); ox.fill();
