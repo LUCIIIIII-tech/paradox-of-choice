@@ -77,12 +77,12 @@ function ysJar(x, y, s, t, o = {}) { g.save(); g.translate(x, y); g.scale(s, s);
   g.fillStyle = 'rgba(180,220,230,.14)'; g.fill(); g.strokeStyle = 'rgba(220,240,250,.6)'; g.lineWidth = 5; g.stroke(); g.fillStyle = 'rgba(255,255,255,.35)'; g.fillRect(-110, -100, 12, 220); g.fillRect(90, -60, 6, 160);
   g.beginPath(); g.ellipse(0, -120, 130, 20, 0, 0, TAU); g.strokeStyle = 'rgba(220,240,250,.7)'; g.lineWidth = 4; g.stroke(); g.restore(); }
 function ysCoin(x, y, r, t) { g.beginPath(); g.ellipse(x, y, r, r * .45, 0, 0, TAU); g.fillStyle = lg(x - r, y, x + r, y, ['#8a7a5a', '#e8dcb0', '#9a8a64']); g.fill(); g.strokeStyle = '#3a3020'; g.lineWidth = 2; g.stroke(); g.beginPath(); g.ellipse(x, y, r * .7, r * .3, 0, 0, TAU); g.strokeStyle = 'rgba(60,50,30,.5)'; g.stroke(); }
-function ysStore(t, o = {}) { g.fillStyle = '#0a0806'; g.fillRect(-400, -400, 1900, 2800); g.drawImage(YSTOREC, -210, -200);
+function ysStore(t, o = {}) { g.fillStyle = '#0a0806'; g.fillRect(-400, -400, 1900, 2800); g.drawImage(YSTOREC, -210, -200); dof(4);
   ysJar(540, 880, 1.2, t, { taken: o.take > 0 });
   // a bare bulb hanging inside
   line([[540, -200], [540, 150]], 3, '#0a0a0a'); circ(540, 180, 34, 'rgba(255,230,170,.95)'); L(540, 180, 1200, '255,200,120', 1.1, .3);
   ysGrill(t);
   // the buyer's hand on the counter (from the right), coins under the fingers; the stick slides out to it
-  const tk = o.take || 0; limpHand(lerp(1250, 860, ss(clamp(o.reach || 0))), 1110, 1.05, t, { rot: Math.PI + .05, skin: 1 });
+  const tk = o.take || 0; ysHand(lerp(1300, 940, ss(clamp(o.reach || 0))), 1110, 300, t, { rot: Math.PI / 2 + .08, curl: [.1, .12, .18, .25], thumbA: .3 });
   L(720, 1120, 700, '255,210,150', 1.0, .2); ysCoin(780, 1150, 26, t); ysCoin(820, 1170, 26, t); ysCoin(760, 1185, 22, t);
   if (tk > 0) { g.save(); g.translate(lerp(540, 680, ss(tk)), lerp(820, 1080, ss(tk))); g.rotate(lerp(-Math.PI / 2, -.1, ss(tk))); ysCig(-150, 0, 1.08, 0, t, { len: 300, smoke: false }); g.restore(); } }
