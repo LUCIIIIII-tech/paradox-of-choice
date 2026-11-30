@@ -1,0 +1,12 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi niya naiuwi ang korona. Pero ang sagot niya... pinag-uusapan pa rin ng buong mundo. May mga bagay na ayaw mong malaman.", "key": ["korona", "sagot", "ayaw"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Miss Universe twenty twenty-six. Top five ang Pilipinas, si Bea Millan-Windorski. Ang tanong: ano ang pinaka-kailangan ng mundo sa mga lider nito?", "key": ["universe", "pilipinas", "tanong"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang sagot niya: turtle mentality. Ang kabaligtaran ng crab mentality.", "key": ["turtle", "crab"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Kilala natin ang talangka. Kapag may umaakyat palabas ng timba... hinihila pababa ng iba.", "key": ["talangka", "umaakyat", "hinihila"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pero ang pawikan, iba. Sabi niya, ang pinakamalalakas na bagong pisang pawikan, nananatili sa pugad... para tulungan ang mahihinang kapatid na makalabas at makarating sa dagat.", "key": ["pawikan", "nananatili", "tulungan", "dagat"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Balikan mo kapag may gustong humila sa'yo pababa.", "key": ["save"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "At may agham dito. Ang mga pawikan, sabay-sabay humuhukay palabas ng buhangin. Kapag mas marami sila, mas kaunting lakas ang nauubos ng bawat isa.", "key": ["agham", "sabay", "marami"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa buhay mo, talangka ka ba, o pawikan? Comment mo.", "key": ["talangka", "comment"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Third runner-up lang siya. Pero ang iniwan niya, mas mabigat sa korona: kapag may isang umangat, umaangat tayong lahat.", "key": ["third", "korona", "umangat"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa taong tumulong sa'yong umangat. DARK PSYCHE. Nandito ako para sabihin.", "key": ["send", "dark"]}
+]

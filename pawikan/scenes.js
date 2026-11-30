@@ -1,0 +1,117 @@
+// ================= scenes: PAWIKAN. Miss Universe 2026: she did not bring home the crown, but her answer, "turtle mentality", is what the world kept. The hook on the crown, the tagline, then the answer explained:
+// the crab bucket, the nest, the science, the reveal. The candidate is seen only from behind or as a lit shape (no likeness). 2-5 shots per line. Text on the CX axis, one chip at a time. =================
+const S = {};
+let CAPY = 1330;
+const SCN = { h1: 'hook', h2: 'stage', b1: 'answer', b2: 'bucket', b3: 'turtle', c1: 'save', x1: 'science', c2: 'comment', r1: 'reveal', z1: 'cta' };
+const CHIPY = 300, PWG = '#2ee07a', PWR = '#ff4a5a', PWY = '#ffd040';
+const subAt = (t, cuts) => { let k = 0; for (let i = 0; i < cuts.length; i++) if (t >= cuts[i]) k = i + 1; return [k, k ? cuts[k - 1] : -1]; };
+const wNth = (id, w, n) => { const l = LN[id]; let c = 0; for (const v of (l && l.words) || []) if (v[0].toLowerCase().replace(/[^a-z0-9']/g, '').startsWith(w)) { if (c++ === n) return v[1]; } return l ? l.t0 : 0; };
+const lit = (amb) => { const k_ = keep(); lightPass(amb || '#20202c'); k_(); };
+const flash = (t, t0, d = .35, col = '255,255,255') => { const q = t - t0; if (q < 0 || q > d) return; reset(); g.fillStyle = `rgba(${col},${1 - q / d})`; g.fillRect(0, 0, W, H); };
+const dimAll = a => { reset(); g.fillStyle = `rgba(0,0,0,${a})`; g.fillRect(0, 0, W, H); };
+
+// the arena seen from the stage: tiers of people, their phones, four spotlights pointing at us, the glossy stage floor
+function pwArena(t, o = {}) { g.fillStyle = lg(0, -400, 0, 2400, ['#05040c', '#141030', '#0a0818', '#040308']); g.fillRect(-500, -500, 2080, 3000);
+  for (let r = 0; r < 11; r++) { const y = 420 + r * 96, sz = 3 + r * .9; g.fillStyle = `rgba(30,24,60,${.5 - r * .03})`; g.fillRect(-500, y, 2080, 96); g.fillStyle = 'rgba(0,0,0,.4)'; g.fillRect(-500, y + 80, 2080, 16);
+    for (let i = 0; i < 70; i++) { const x = -450 + hash(i * 1.7 + r * 9.1) * 1980, yy = y + 14 + hash(i * 2.9 + r) * 56, tw = .5 + .5 * Math.sin(t * (1.5 + 3 * hash(i + r * 3)) + i * 2 + r); if (hash(i * 5.3 + r) < .55) { g.fillStyle = `rgba(${hash(i + r) > .3 ? '214,226,255' : '255,200,240'},${.25 + .7 * tw})`; g.fillRect(x, yy, sz, sz * 1.6); } else circ(x, yy + 10, sz * 1.5, 'rgba(0,0,0,.5)'); } }
+  g.save(); g.globalCompositeOperation = 'screen'; for (let i = 0; i < 4; i++) { const x = 130 + i * 273, a = .55 + .25 * Math.sin(t * 1.1 + i * 2); g.beginPath(); g.moveTo(x, 250); g.lineTo(x + 420 + Math.sin(t * .5 + i) * 120, 2000); g.lineTo(x - 420 + Math.sin(t * .5 + i) * 120, 2000); g.closePath(); g.fillStyle = lg(0, 250, 0, 1900, [`rgba(${i % 2 ? '255,214,240' : '214,226,255'},${.16 * a})`, 'rgba(255,255,255,0)']); g.fill(); g.fillStyle = rg(x, 250, 4, 190, [`rgba(255,255,255,${a})`, `rgba(190,200,255,${.35 * a})`, 'rgba(0,0,0,0)']); g.fillRect(x - 200, 50, 400, 400); } g.restore();
+  g.fillStyle = lg(0, 1480, 0, 2400, ['#1c1638', '#0c0a18', '#040308']); g.fillRect(-500, 1480, 2080, 1100); g.fillStyle = 'rgba(255,200,240,.3)'; g.fillRect(-500, 1480, 2080, 5);
+  g.save(); g.globalCompositeOperation = 'screen'; for (let i = 0; i < 30; i++) { g.fillStyle = `rgba(${i % 2 ? '255,170,230' : '160,180,255'},${.04 + .07 * hash(i * 5)})`; g.fillRect(-400 + hash(i * 3.3) * 1900, 1490, 10 + 30 * hash(i), 200 + 500 * hash(i * 7)); } g.restore();
+  for (let i = 0; i < 4; i++) L(130 + i * 273, 250, 380, '230,236,255', .9, .5); }
+// under the sea at night: the moon through the surface, light shafts, bubbles, drifting specks
+function pwSea(t) { g.fillStyle = lg(0, -400, 0, 2300, ['#1a5a8a', '#0e3a66', '#06203e', '#020a18']); g.fillRect(-500, -500, 2080, 3000);
+  g.save(); g.globalCompositeOperation = 'screen'; g.fillStyle = rg(540 + Math.sin(t * .7) * 20, 60, 30, 620, ['rgba(236,244,255,.95)', 'rgba(150,200,255,.3)', 'rgba(0,0,0,0)']); g.fillRect(-500, -500, 2080, 1400);
+  for (let i = 0; i < 9; i++) { const x = 100 + i * 110 + Math.sin(t * .4 + i * 1.7) * 60, w = 40 + 50 * hash(i * 3); g.beginPath(); g.moveTo(x, -100); g.lineTo(x + w, -100); g.lineTo(x + w + (x - 540) * .9 + 120, 1900); g.lineTo(x + (x - 540) * .9 - 60, 1900); g.closePath(); g.fillStyle = lg(0, 0, 0, 1700, [`rgba(190,226,255,${.12 + .06 * Math.sin(t + i)})`, 'rgba(190,226,255,0)']); g.fill(); }
+  for (let i = 0; i < 40; i++) { const x = -200 + hash(i * 1.9) * 1480 + Math.sin(t * 1.4 + i) * 30, w = 40 + 160 * hash(i * 3.1); g.fillStyle = `rgba(236,246,255,${.12 + .3 * hash(i + Math.floor(t * 4))})`; g.fillRect(x, 10 + hash(i * 5) * 90, w, 5); } g.restore();
+  for (let i = 0; i < 90; i++) { const p = (t * (.03 + .05 * hash(i)) + hash(i * 3.3)) % 1; g.fillStyle = `rgba(200,230,255,${.1 + .25 * hash(i * 7)})`; g.fillRect(hash(i * 1.3) * 1080 + Math.sin(t + i) * 14, 1920 - p * 2000, 3 + 3 * hash(i), 3 + 3 * hash(i)); }
+  L(540, 80, 900, '200,226,255', 1, .5); }
+function pwBubbles(t, x, y, n = 6, seed = 0) { for (let i = 0; i < n; i++) { const p = (t * (.5 + .4 * hash(i + seed)) + hash(i * 3 + seed)) % 1, r = 5 + 9 * hash(i * 5 + seed); g.strokeStyle = `rgba(220,240,255,${.7 * (1 - p)})`; g.lineWidth = 2.5; g.beginPath(); g.arc(x + (hash(i * 7 + seed) - .5) * 120 + Math.sin(p * 9 + i) * 12, y + 60 + p * 420, r, 0, TAU); g.stroke(); } }
+// hatchlings crossing the sand to the sea: each one with its track, far ones first
+function pwCross(t, t0, dur, n, seed = 0) { const A = []; for (let i = 0; i < n; i++) { const y0 = 1420 + hash(i * 3.7 + seed) * 460, x0 = 140 + hash(i * 1.9 + seed) * 800, p = clamp((t - t0) / dur * (.75 + .5 * hash(i * 5 + seed)) + .12 * hash(i * 7 + seed)), y = lerp(y0, 1105, p); A.push([x0 + Math.sin(i * 2 + p * 5) * 26 + (540 - x0) * p * .25, y, y0, i]); } A.sort((a, b) => a[1] - b[1]);
+  for (const [x, y, y0, i] of A) { const s = pwPersp(y) * .62; pwTrack(x, y0, y + 40 * s, pwPersp((y + y0) / 2) * .62); if (y > 1112) pwHatch(x, y, s, t, { ph: t * 9 + i * 1.3 }); else circ(x, y, 10, 'rgba(232,240,255,.6)'); } }
+// the row of finalists from behind, facing the arena; one of them is ours (lit, with the sash)
+function pwRow(t, o = {}) { const X = [150, 345, 540, 735, 930]; for (let i = 0; i < 5; i++) if (i !== (o.ours === undefined ? 3 : o.ours)) pwQueen(X[i], 1620, .52, t, { sash: false, flip: i % 2 }); const ox = X[o.ours === undefined ? 3 : o.ours]; pwQueen(ox, 1620, .54, t, {}); L(ox, 1250, 420, '255,232,214', 1, .35); if (o.crown !== undefined) { pwCrown(X[o.crown], 833, .26, t); L(X[o.crown], 1100, 380, '255,236,200', .8, .25); } return ox; }
+
+// ---- hook: the crown goes to someone else, she watches from the foreground; her at the microphone; the phones; the narrator ----
+S.hook = (t, u) => { const pr = wx('h1', 'pero'), pg = wx('h1', 'pinag'), tg = wx('h1', 'may'), [k, k0] = subAt(t, [pr - .05, pg - .05, tg - .08]);
+  if (k === 0) { CAPY = 1700; const p = ss(clamp((t + .15) / 1.2)), q = ss(clamp(u / 4)); cam(lerp(660, 540, p), lerp(700, 1040 - 30 * q, p), lerp(2.3, 1 + .06 * q, p), 0, t < .25 ? 5 * (1 - t / .25) : 0, t);
+    pwStage(t); pwQueen(390, 1290, .36, t, { sil: 1 }); pwQueen(930, 1290, .36, t, { sil: 1, flip: 1 }); pwQueen(660, 1300, .42, t, { sil: 1 }); pwCrown(660, lerp(500, 647, ss(clamp((t + .3) / 1.7))), .3, t); pwConfetti(t, 60);
+    pwQueen(250, 2520, 1.2, t, {}); L(660, 900, 700, '255,230,200', 1, .3); L(250, 1250, 700, '255,214,236', .75, .15); lit('#3a3452');
+    chip('HINDI NIYA NAIUWI ANG KORONA', CX, CHIPY, t, -.3, PWR, 60, { out: pr - .1 }); return; }
+  if (k === 1) { CAPY = 1700; const p = ss(clamp((t - k0) / 2.4)); cam(540, lerp(1180, 1080, p), lerp(1.0, 1.16, p), 0, 0, t); pwArena(t); pwMic(350, 1960, 1.35); pwQueen(560, 2640, 1.25, t, {}); L(560, 1100, 800, '255,232,220', 1, .25); lit('#2c2848'); amCut(t, k0);
+    chip('PERO ANG SAGOT NIYA...', CX, CHIPY, t, pr - .05, PWY, 72, { out: pg - .1 }); return; }
+  if (k === 2) { CAPY = 1740; const d = t - k0, p = ss(clamp(d / 2.4)); cam(540, lerp(980, 940, p), lerp(1.0, 1.1, p), 0, 0, t); pwStage(t, { beams: .6 }); dof(6); dimAll(.2); cam(540, lerp(980, 940, p), lerp(1.0, 1.1, p), 0, 0, t);
+    const P = [[290, 930, 1.0, -.12], [790, 800, .86, .1], [540, 1430, 1.08, .03]]; for (let i = 0; i < 3; i++) { const e = back(clamp((d - i * .14) / .35), 1.5); if (e > 0) pwPhone(P[i][0], P[i][1] + (1 - e) * 500, P[i][2], P[i][3], t); } pwCrowd(t, 1700, 1); lit('#4a4666'); amCut(t, k0);
+    chip('PINAG-UUSAPAN NG BUONG MUNDO', CX, CHIPY, t, pg - .05, PWY, 58, { out: tg - .12 }); return; }
+  CAPY = 1500; cam(540, 960, lerp(1.0, 1.06, ss(clamp((t - k0) / 3))), 0, 0, t); pwStage(t, { beams: .5 }); dof(8); dimAll(.2); cam(540, 960, 1, 0, 0, t); lit('#3a3654'); amHost(t, 540, 3900, 1.5, { enter: k0, lean: wx('h1', 'ayaw') }); amCut(t, k0);
+  chip('MAY MGA BAGAY NA AYAW MONG MALAMAN', CX, CHIPY, t, tg - .05, PWY, 52, { out: E('h1') + .3 }); };
+
+// ---- the stage and the five; ours, lit; the question ----
+S.stage = (t, u) => { const tp = wx('h2', 'top'), si = wx('h2', 'si'), tn = wx('h2', 'tanong'), [k, k0] = subAt(t, [tp - .05, tn - .08]);
+  if (k === 0) { CAPY = 1560; const p = ss(clamp(u / 3)); cam(540, lerp(1000, 960, p), lerp(1.12, 1.0, p), 0, 0, t); pwStage(t); const X = [200, 370, 540, 710, 880]; for (let i = 0; i < 5; i++) pwQueen(X[i], 1300 + Math.abs(i - 2) * 8, .4, t, { sil: 1, flip: i % 2 }); pwCrowd(t, 1720, 1); L(540, 1000, 800, '255,226,236', .9, .25); lit('#3a3452'); }
+  if (k === 1) { CAPY = 1740; const p = ss(clamp((t - k0) / 3.4)); cam(lerp(540, 700, p), lerp(1260, 1200, p), lerp(1.05, 1.5, p), 0, 0, t); pwArena(t); pwRow(t); lit('#444062'); amCut(t, k0); }
+  if (k === 2) { CAPY = 1720; const p = ss(clamp((t - k0) / 4)); cam(540, lerp(1000, 960, p), lerp(1.0, 1.06, p), 0, 0, t); pwArena(t); pwMic(350, 2140, 1.35); pwQueen(560, 2860, 1.28, t, {}); L(560, 1300, 800, '255,232,220', .9, .25); lit('#262240'); amCut(t, k0); pwQCard(t, tn + .25, 700); }
+  chip('MISS UNIVERSE 2026', CX, CHIPY, t, T('h2') + .05, PWY, 80, { out: tp - .1 }); chip('TOP 5: PILIPINAS', CX, CHIPY, t, tp - .05, PWY, 78, { out: si - .1 }); chip('BEA MILLAN-WINDORSKI', CX, CHIPY, t, si - .05, '#fff', 64, { out: tn - .12, tc: '#fff' }); chip('ANG TANONG', CX, CHIPY, t, tn - .05, PWR, 80, { out: E('h2') + .3 }); };
+
+// ---- her answer: the hatchling; then its opposite, the crab ----
+S.answer = (t, u) => { const tu = wx('b1', 'turtle'), kb = wx('b1', 'kabaligtaran'), [k, k0] = subAt(t, [tu - .06, kb - .05]);
+  if (k === 0) { CAPY = 1720; const p = ss(clamp(u / 1.4)); cam(540, lerp(1100, 1040, p), lerp(1.1, 1.3, p), 0, 0, t); pwArena(t); pwMic(350, 2140, 1.35); pwQueen(560, 2860, 1.28, t, {}); L(560, 1300, 800, '255,232,220', .9, .25); lit('#262240'); }
+  if (k === 1) { CAPY = 1760; const d = t - k0, p = ss(clamp(d / 2.6)); cam(540, lerp(1420, 1340, p), lerp(1.25, 1.05, ss(clamp(d / .5))) + .06 * p, 0, d < .3 ? 6 * (1 - d / .3) : 0, t); pwBeach(t); pwTrack(540, 2100, 1560 - 130 * p, 1.7); pwHatch(540, 1500 - 130 * p, 1.75, t, { big: 1, ph: t * 6 }); L(540, 1400, 760, '200,220,255', 1, .25); lit('#3c4460'); flash(t, k0, .3, '190,255,220'); }
+  if (k === 2) { CAPY = 1740; const d = t - k0, p = ss(clamp(d / 2.6)); cam(540, lerp(760, 700, p), lerp(1.2, 1.0, ss(clamp(d / .4))) + .05 * p, 0, d < .3 ? 6 * (1 - d / .3) : 0, t); pwWall(t); talangka(540, 760, 440, { t, walk: t * 5, claw: .5 + .5 * Math.sin(t * 9), reachL: .5 + .5 * Math.sin(t * 3), reachR: .5 + .5 * Math.cos(t * 3), eyesUp: 1 }); L(540, 700, 800, '255,214,160', 1, .25); lit('#3a3640'); flash(t, k0, .3, '255,120,120'); }
+  chip('ANG SAGOT NIYA', CX, CHIPY, t, T('b1') + .05, PWY, 80, { out: tu - .1 }); chip('TURTLE MENTALITY', CX, CHIPY, t, tu - .05, PWG, 92, { out: kb - .1 }); chip('KABALIGTARAN NG CRAB MENTALITY', CX, CHIPY, t, kb - .05, PWR, 56, { out: E('b1') + .3 }); };
+
+// ---- the bucket: the pile at the bottom; one climbs for the rim; a claw from below takes its leg and it goes down ----
+S.bucket = (t, u) => { const kp = wx('b2', 'kapag'), hn = wx('b2', 'hinihila'), [k, k0] = subAt(t, [kp - .05, hn - .08]);
+  if (k === 0) { CAPY = 880; const p = ss(clamp(u / 2.6)); cam(540, lerp(2900, 2820, p), lerp(1.0, 1.12, p), 0, 0, t); pwWall(t, .5); pwPile(t, 2640, 24); L(540, 2700, 900, '255,214,160', .9, .2); lit('#34343e'); }
+  if (k === 1) { CAPY = 1740; const p = clamp((t - k0) / Math.max(1, hn - kp)), hy = lerp(1700, 420, ss(p)); cam(540, hy - 60, lerp(1.0, 1.12, p), 0, 0, t); pwWall(t); pwPile(t, hy + 900, 12); talangka(560, hy, 340, { t, walk: t * 7, claw: .3 + .25 * Math.sin(t * 3), reachL: .5 + .5 * Math.sin(t * 5), reachR: .5 + .5 * Math.cos(t * 5), eyesUp: 1 }); L(560, hy - 100, 700, '255,220,170', 1, .2); lit('#3a3840'); amCut(t, k0); }
+  if (k === 2) { CAPY = 1760; const d = t - k0, cl = clamp(d / .3), fall = d < .35 ? 0 : Math.min(1, ((d - .35) / 1.5) ** 2), hy = 420 + fall * 1500; cam(540, hy - 20 + fall * 120, 1.12, 0, d > .28 && d < 1 ? 12 * (1 - (d - .28) / .72) : 0, t); pwWall(t); pwPile(t, 2400, 18);
+    talangka(560 + 150, hy + 250, 390, { t, walk: t * 8, claw: .9 - cl * .9, reachL: 1, reachR: .3, rot: .25, eyesUp: 1 }); talangka(560, hy, 340, { t, walk: t * 14, claw: .9, reachL: 1, reachR: 1, rot: -.25 * fall, eyesUp: 1 }); L(560, hy, 700, '255,200,170', 1, .2); lit('#34323c'); amCut(t, k0); flash(t, k0 + .3, .25, '255,80,90'); }
+  chip('KILALA NATIN ANG TALANGKA', CX, CHIPY, t, T('b2') + .05, PWY, 62, { out: kp - .1 }); chip('MAY UMAAKYAT PALABAS', CX, CHIPY, t, kp - .05, PWY, 68, { out: hn - .12 }); chip('HINIHILA PABABA NG IBA', CX, CHIPY, t, hn - .05, PWR, 68, { out: E('b2') + .3 }); };
+
+// ---- the turtle: the beach at night; they come out of the sand; in the nest the strongest stay; they push the weak up; all the way to the sea ----
+S.turtle = (t, u) => { const sb = wx('b3', 'sabi'), nn = wx('b3', 'nananatili'), pa = wx('b3', 'para'), mk_ = wx('b3', 'makarating'), [k, k0] = subAt(t, [sb - .05, nn - .06, pa - .05, mk_ - .05]);
+  if (k === 0) { CAPY = 1560; const p = ss(clamp(u / 2.6)); cam(540, lerp(820, 1000, p), lerp(1.16, 1.0, p), 0, 0, t); pwBeach(t); g.fillStyle = 'rgba(0,0,0,.4)'; ell(540, 1560, 150, 40); g.fill(); L(540, 1500, 1000, '190,206,240', .7, .1); lit('#566082'); }
+  if (k === 1) { CAPY = 1780; const d = t - k0, p = ss(clamp(d / 3)); cam(540, lerp(1500, 1440, p), lerp(1.5, 1.3, p), 0, 0, t); pwBeach(t);
+    for (let i = 0; i < 9; i++) { const a = -Math.PI / 2 + (i - 4) * .3, e = clamp((d - i * .22) / 1.6), r = e * (260 + 60 * hash(i)); if (e > 0) pwHatch(540 + Math.cos(a) * r, 1620 + Math.sin(a) * r * .8, .34 + .1 * e, t, { rot: a + Math.PI / 2, ph: t * 9 + i, a: clamp(e * 4) }); }
+    g.fillStyle = 'rgba(14,10,8,.75)'; ell(540, 1630, 150, 44); g.fill(); g.strokeStyle = 'rgba(255,236,200,.25)'; g.lineWidth = 8; ell(540, 1624, 166, 52); g.stroke(); for (let i = 0; i < 26; i++) { const pp = (t * 1.3 + hash(i)) % 1, a = hash(i * 3) * Math.PI + Math.PI; g.fillStyle = `rgba(214,196,150,${.8 * (1 - pp)})`; g.fillRect(540 + Math.cos(a) * (60 + pp * 150), 1630 + Math.sin(a) * (20 + pp * 150) + pp * pp * 120, 6, 6); }
+    L(540, 1560, 900, '200,220,255', 1, .2); lit('#566082'); amCut(t, k0); }
+  if (k === 2) { CAPY = 320; const d = t - k0, p = ss(clamp(d / 2.6)); cam(540, lerp(1100, 1380, p), lerp(1.0, 1.2, p), 0, 0, t); pwNest(t); for (let i = 0; i < 4; i++) pwHatch(450 + (i % 2) * 180 + (i > 1 ? -40 : 0), 1010 - i * 90 - d * 30, .3, t, { ph: t * 8 + i * 2, rot: (i % 2 - .5) * .3 }); pwSandFall(t, 440, 640, 620, 1500, 50);
+    for (let i = 0; i < 3; i++) pwHatch(410 + i * 130, 1560 + (i % 2) * 60, .5, t, { ph: t * 1.5 + i, rot: (i - 1) * .12 }); L(540, 1540, 620, '255,226,170', 1, .3); L(540, 900, 600, '200,220,255', .8, .15); lit('#5a554c'); amCut(t, k0); }
+  if (k === 3) { CAPY = 320; const d = t - k0, p = clamp(d / Math.max(1.5, mk_ - pa)), y = lerp(1420, 880, ss(p)); cam(540, y - 40, 1.75, 0, 0, t); pwNest(t); pwSandFall(t, 420, 660, y - 500, y + 300, 70);
+    pwHatch(450, y - 170, .34, t, { big: 1, ph: t * 3, rot: -.1 }); pwHatch(470, y + 6 + Math.sin(t * 7) * 6, .56, t, { big: 1, ph: t * 7, rot: -.06 }); pwHatch(650, y - 60, .3, t, { big: 1, ph: t * 3 + 2, rot: .14 }); pwHatch(640, y + 110 + Math.cos(t * 7) * 6, .52, t, { big: 1, ph: t * 7 + 3, rot: .08 });
+    L(540, y - 60, 560, '255,230,180', 1, .3); lit('#5a554c'); amCut(t, k0); }
+  if (k === 4) { CAPY = 1780; const d = t - k0, p = ss(clamp(d / 3)); cam(540, lerp(1240, 1100, p), lerp(1.0, 1.14, p), 0, 0, t); pwBeach(t); pwCross(t, k0 - .8, 3.6, 11); L(540, 1450, 1000, '200,216,250', .9, .12); lit('#566082'); amCut(t, k0); }
+  chip('PERO ANG PAWIKAN, IBA', CX, CHIPY, t, T('b3') + .05, PWG, 68, { out: sb - .1 }); chip('ANG PINAKAMALALAKAS NA HATCHLING', CX, CHIPY, t, sb - .05, PWY, 52, { out: nn - .12 }); chip('NANANATILI SA PUGAD', CX, k === 2 || k === 3 ? 1700 : CHIPY, t, nn - .05, PWY, 72, { out: pa - .1 }); chip('TINUTULUNGAN ANG MAHIHINA', CX, k === 3 ? 1700 : CHIPY, t, pa - .05, PWG, 62, { out: mk_ - .1 }); chip('HANGGANG SA DAGAT', CX, CHIPY, t, mk_ - .05, PWG, 76, { out: E('b3') + .3 }); };
+
+S.save = (t, u) => { const bl = wx('c1', 'balikan'); CAPY = 1740; const p = ss(clamp(u / 3)); cam(540, lerp(1100, 1060, p), lerp(1.14, 1.2, p), 0, 0, t); pwBeach(t); pwCross(t, T('c1') - 1.4, 7, 11, 40); L(540, 1450, 1000, '200,216,250', .9, .12); lit('#566082'); dimAll(.2);
+  railIcon('save', t, T('c1') + .05, 1290); chip("I-SAVE MO 'TO", CX, CHIPY, t, T('c1') + .05, PWY, 80, { out: bl - .1 }); chip('KAPAG MAY HUMIHILA SA\'YO PABABA', CX, CHIPY, t, bl - .05, PWY, 54, { out: E('c1') + .3 }); };
+
+// ---- the science: the nest; they dig out together; the more of them, the less each one spends ----
+S.science = (t, u) => { const an = wNth('x1', 'ang', 0), kp = wx('x1', 'kapag'), kt = wx('x1', 'kaunting'), [k, k0] = subAt(t, [an - .05, kp - .05]);
+  if (k === 0) { CAPY = 320; const p = ss(clamp(u / 2)); cam(540, lerp(1000, 1200, p), lerp(1.0, 1.1, p), 0, 0, t); pwNest(t); for (let i = 0; i < 6; i++) pwHatch(400 + (i % 3) * 140, 1520 + Math.floor(i / 3) * 130, .44, t, { ph: t * 2 + i, rot: (i % 3 - 1) * .1 }); L(540, 1540, 620, '255,226,170', 1, .3); lit('#5a554c'); }
+  if (k === 1) { CAPY = 320; const d = t - k0, p = clamp(d / Math.max(2, kp - an)), y = lerp(1560, 760, ss(p)), sq = lerp(1, .6, ss(p)); cam(540, y - 60, 1.25, 0, 0, t); pwNest(t); pwSandFall(t, 400, 680, y - 600, y + 500, 110);
+    for (let i = 0; i < 9; i++) pwHatch(540 + ((i % 3) - 1) * 130 * sq + (hash(i) - .5) * 20, y + Math.floor(i / 3) * 140 + Math.sin(t * 7 + i * 2) * 8, .42, t, { ph: t * 9 + i * 1.7, rot: (hash(i * 3) - .5) * .3 }); L(540, y, 660, '255,230,180', 1, .3); lit('#5a554c'); amCut(t, k0); }
+  if (k === 2) { CAPY = 1740; const d = t - k0; cam(540, lerp(1150, 1100, ss(clamp(d / 3))), 1.1, 0, 0, t); pwNest(t); for (let i = 0; i < 6; i++) pwHatch(400 + (i % 3) * 140, 1320 + Math.floor(i / 3) * 130, .44, t, { ph: t * 6 + i, rot: (i % 3 - 1) * .1 }); L(540, 1380, 700, '255,226,170', .9, .2); dof(5); lit('#544f48'); dimAll(.25); amCut(t, k0); pwBars(t, kp + .15, 1480); }
+  chip('MAY AGHAM DITO · J. EXP. BIOLOGY 2016', CX, k < 2 ? 1700 : CHIPY, t, T('x1') + .05, PWY, 50, { out: wx('x1', 'sabay') - .1 }); chip('SABAY-SABAY HUMUHUKAY', CX, k < 2 ? 1700 : CHIPY, t, wx('x1', 'sabay') - .05, PWG, 68, { out: kp - .1 }); chip('MAS MARAMI, MAS KAUNTING LAKAS', CX, CHIPY, t, kt - .3, PWG, 56, { out: E('x1') + .3 }); };
+
+// ---- which one are you: the crab above, the hatchling below ----
+S.comment = (t, u) => { const tl = wx('c2', 'talangka'), pw = wx('c2', 'pawikan'); CAPY = 960; cam(540, 960, 1, 0, 0, t); const a1 = t < pw - .05 ? 1 : .45, a2 = t >= pw - .05 ? 1 : .45;
+  g.save(); g.beginPath(); g.rect(-10, -10, 1100, 966); g.clip(); g.translate(0, 60); pwWall(t); talangka(540, 600, 270, { t, walk: t * 5, claw: .5 + .5 * Math.sin(t * 8), reachL: .6, reachR: .6, eyesUp: 1 }); g.restore(); if (a1 >= 1) L(540, 660, 620, '255,214,160', 1, .25);
+  g.save(); g.beginPath(); g.rect(-10, 964, 1100, 966); g.clip(); g.translate(0, 60); pwBeach(t); pwHatch(540, 1460, 1.15, t, { big: 1, ph: t * 5 }); g.restore(); if (a2 >= 1) L(540, 1500, 620, '200,224,255', 1, .25);
+  lit('#5c5c70'); reset(); g.fillStyle = `rgba(0,0,0,${.6 * (1 - a1)})`; g.fillRect(0, 0, W, 960); g.fillStyle = `rgba(0,0,0,${.6 * (1 - a2)})`; g.fillRect(0, 960, W, 960); g.fillStyle = '#0c0907'; g.fillRect(0, 952, W, 16);
+  railIcon('comment', t, wx('c2', 'comment') - .05, 1290); chip('SA BUHAY MO...', CX, CHIPY, t, T('c2') + .05, PWY, 76, { out: tl - .1 }); chip('TALANGKA KA BA?', CX, CHIPY, t, tl - .05, PWR, 80, { out: pw - .15 }); chip('O PAWIKAN?', CX, CHIPY, t, pw - .08, PWG, 88, { out: E('c2') + .3 }); };
+
+// ---- the reveal: she stands fourth; the scale; they rise together through the water ----
+S.reveal = (t, u) => { const pr = wx('r1', 'pero'), mb = wx('r1', 'mabigat'), kp = wx('r1', 'kapag'), um = wx('r1', 'umaangat'), [k, k0] = subAt(t, [pr - .05, kp - .06]);
+  if (k === 0) { CAPY = 1760; const p = ss(clamp(u / 2.2)); cam(lerp(540, 800, p), lerp(1180, 1240, p), lerp(1.1, 1.6, p), 0, 0, t); pwArena(t); pwRow(t, { ours: 4, crown: 2 }); pwConfetti(t, 40); lit('#444062'); }
+  if (k === 1) { CAPY = 1700; const d = t - k0, p = ss(clamp(d / 3)), tilt = lerp(-.6, 1, back(clamp((t - mb + .15) / .5), 1.4)); cam(540, lerp(980, 940, p), lerp(1.0, 1.08, p), 0, 0, t); pwStage(t, { beams: .4 }); dof(8); dimAll(.55); cam(540, lerp(980, 940, p), lerp(1.0, 1.08, p), 0, 0, t);
+    pwScale(540, 760, 1.0, tilt, () => pkPut(pwCrownC(), 0, -110, .36), () => pwHatch(0, -30, .5, t, { ph: t * 3 })); L(540, 1000, 900, '255,226,180', 1, .25); lit('#3e3c4a'); amCut(t, k0); }
+  if (k === 2) { CAPY = 1760; const d = t - k0, p = ss(clamp(d / 4)), all = sm(t, um - .1, um + 1.6); cam(540, lerp(1040, 900, p), lerp(1.0, 1.08, p), 0, 0, t); pwSea(t);
+    const F = [[540, 0], [330, 250], [750, 230], [200, 520], [540, 470], [880, 500], [380, 760], [700, 780]]; for (let i = F.length - 1; i >= 0; i--) { const lead = i === 0, rise = lead ? ss(clamp(d / 2.2)) * 500 + all * 180 : all * (560 + 40 * hash(i)), y = 1250 + F[i][1] * .9 - rise + Math.sin(t * 1.6 + i) * 10; pwHatch(F[i][0] + Math.sin(t * .9 + i * 2) * 14, y, lead ? .62 : .44, t, { big: lead, ph: t * (lead || all > .05 ? 8 : 2.5) + i * 1.3, a: lead ? 1 : lerp(.55, 1, all) }); pwBubbles(t, F[i][0], y, 4, i * 10); }
+    L(540, 760, 620, '214,236,255', 1, .3); lit('#2a3c58'); amCut(t, k0); flash(t, um - .05, .3, '200,236,255'); bigCard(t, kp + .1, 'KAPAG MAY ISANG UMANGAT', 'UMAANGAT TAYONG LAHAT', PWY); }
+  chip('THIRD RUNNER-UP', CX, CHIPY, t, T('r1') + .05, PWY, 84, { out: pr - .1 }); chip('MAS MABIGAT SA KORONA', CX, CHIPY, t, pr + .05, PWY, 68, { out: kp - .12 }); };
+
+// ---- share, then the narrator's closing line ----
+S.cta = (t, u) => { const dk = wx('z1', 'dark'), [k, k0] = subAt(t, [dk - .1]);
+  if (k === 0) { CAPY = 1560; const p = ss(clamp(u / 3)); cam(540, lerp(1000, 940, p), lerp(1.0, 1.06, p), 0, 0, t); pwSea(t); for (let i = 0; i < 8; i++) { const y = 760 + (i % 4) * 190 + (i > 3 ? 90 : 0) - u * 26 + Math.sin(t * 1.6 + i) * 10, x = 190 + ((i * 3) % 8) * 100; pwHatch(x, y, .42, t, { ph: t * 8 + i }); } lit('#2a3c58'); railIcon('share', t, T('z1') + .05, 1430); bigCard(t, T('z1') + .2, 'I-SEND SA TAONG', "TUMULONG SA'YONG UMANGAT", PWY); return; }
+  CAPY = 1500; cam(540, 960, lerp(1.0, 1.08, ss(clamp((t - k0) / 3))), 0, 0, t); pwBeach(t); dof(7); dimAll(.3); cam(540, 960, 1, 0, 0, t); lit('#22263a'); amHost(t, 540, 3900, 1.5, { enter: k0, lean: k0 + 1.2 }); amCut(t, k0); bigCard(t, k0, 'DARK PSYCHE', 'NANDITO AKO PARA SABIHIN', PWY); };
