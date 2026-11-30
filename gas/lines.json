@@ -1,0 +1,11 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Alas onse ng gabi. Umuwi si Mario. Pagbukas niya ng pinto... naamoy niya ang gas. May mga bagay na ayaw mong malaman.", "key": ["mario", "pagbukas", "naamoy", "ayaw"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Madilim ang kusina. Kaya ginawa ni Mario ang gagawin ng kahit sino. Inabot niya ang switch ng ilaw.", "key": ["madilim", "inabot"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Isang maliit na spark sa loob ng switch. Sumabog ang buong bahay.", "key": ["spark", "sumabog"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Baka ito ang magligtas sa pamilya mo.", "key": ["save"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi kathang-isip 'yan. Hulyo twenty twenty-five, Tanza, Cavite. Tumagas ang regulator ng LPG. Naipon ang gas sa saradong bahay. Sumabog. Dalawang magkapatid ang nasugatan.", "key": ["tanza", "tumagas", "naipon", "dalawang"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang LPG, mas mabigat sa hangin. Gumagapang siya sa sahig at naiipon. Kaya kahit switch, ref, o cellphone... sapat na ang isang spark.", "key": ["mabigat", "gumagapang", "switch", "sapat"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Nasaan ang tangke ninyo sa bahay? Comment mo.", "key": ["comment"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Balikan natin si Mario. Ito sana ang ginawa niya. Hindi hinawakan ang switch. Isinara ang regulator. Binuksan ang pinto at bintana. Lumabas, at doon tumawag.", "key": ["balikan", "hinawakan", "isinara", "binuksan", "lumabas"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa nagluluto sa bahay ninyo. DARK PSYCHE. Nandito ako para sabihin.", "key": ["send", "dark"]}
+]
