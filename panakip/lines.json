@@ -1,0 +1,124 @@
+[
+ {
+  "id": "h1",
+  "shot": "h1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Kapag may malaking nakawan sa gobyerno... biglang may bagong iskandalo. Napansin mo na ba? May mga bagay na ayaw mong malaman.",
+  "key": [
+   "nakawan",
+   "iskandalo",
+   "ayaw"
+  ]
+ },
+ {
+  "id": "h2",
+  "shot": "h2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Hindi 'yan laging nagkataon. May pangalan ang taktika na 'yan.",
+  "key": [
+   "nagkataon",
+   "pangalan"
+  ]
+ },
+ {
+  "id": "c1",
+  "shot": "c1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-save mo 'to. Kakailanganin mo 'to sa susunod na balita.",
+  "key": [
+   "save"
+  ]
+ },
+ {
+  "id": "b1",
+  "shot": "b1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Tinatawag itong dead cat strategy. Kapag talo ka sa usapan, maghagis ka ng patay na pusa sa mesa. Lahat, pusa na ang pag-uusapan.",
+  "key": [
+   "dead",
+   "maghagis",
+   "lahat"
+  ]
+ },
+ {
+  "id": "b2",
+  "shot": "b2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Halos two thousand years na itong ginagawa. Sa sinaunang Roma, tinapay at palabas ang ibinibigay sa tao, para hindi sila magtanong.",
+  "key": [
+   "two",
+   "roma",
+   "para"
+  ]
+ },
+ {
+  "id": "b3",
+  "shot": "b3",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Gumagana ito dahil limitado ang atensyon mo. Iilang isyu lang ang kaya mong habulin nang sabay-sabay.",
+  "key": [
+   "limitado",
+   "iilang"
+  ]
+ },
+ {
+  "id": "x1",
+  "shot": "x1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "At ang pinakamalalang epekto: pagod. Kapag sunod-sunod ang iskandalo, susuko ka na. Sasabihin mo, ganyan na talaga sila. Doon sila nananalo.",
+  "key": [
+   "pagod",
+   "susuko",
+   "doon"
+  ]
+ },
+ {
+  "id": "c2",
+  "shot": "c2",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Anong isyu ang bigla na lang nawala sa balita? Comment mo.",
+  "key": [
+   "comment"
+  ]
+ },
+ {
+  "id": "r1",
+  "shot": "r1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "Ang gagawin: sa bawat bagong ingay, itanong mo... anong balita ang natabunan nito? Sundan mo ang pera, hindi ang drama.",
+  "key": [
+   "itanong",
+   "sundan"
+  ]
+ },
+ {
+  "id": "z1",
+  "shot": "z1",
+  "voice": "narrator",
+  "gap": 0.1,
+  "maxp": 0.25,
+  "text": "I-send mo 'to sa taong laging nadadala ng trending. DARK PSYCHE. Nandito ako para sabihin.",
+  "key": [
+   "send",
+   "dark"
+  ]
+ }
+]
