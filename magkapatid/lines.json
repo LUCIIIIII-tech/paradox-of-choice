@@ -1,0 +1,9 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Parehong one thousand. Twenty years later, isa lang ang may bahay.", "key": ["thousand", "bahay"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Binigyan ni Tatay Ramon ng tig-one thousand ang magkapatid, si Jun at si Carlo.", "key": ["tatay", "jun", "carlo"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Si Jun, bumili agad ng bagong sapatos. Isang linggo lang, luma na.", "key": ["sapatos", "luma"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Si Carlo, hinulog sa alkansya. Tuwing may pera, nagdadagdag ng kaunti. Fifty. One hundred. Kahit maliit.", "key": ["alkansya", "kaunti", "maliit"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Twenty years later. Si Jun, malaki ang kita, pero laging ubos, may utang pa. Si Carlo, maliit ang sweldo, pero may sariling bahay.", "key": ["ubos", "utang", "bahay"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi ang one thousand ang bumili ng bahay. Ang ugali.", "key": ["ugali"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ikaw, Jun ka ba o Carlo? Comment mo. I-send mo 'to sa kapatid mo. DARK PSYCHE. Nandito ako para sabihin.", "key": ["comment", "send", "dark"]}
+]
