@@ -80,42 +80,47 @@ def Wn(lid, w, n):
             c += 1
     return LN[lid]['t0']
 
-ml = W('b3', 'maling'); lb = W('r1', 'lumabas'); ib = W('s3', 'ibagsak'); lm = W('s2', 'limang')
-def tick(t, g_=.25):   # the countdown: a sharp clock tick
-    n = int(.03 * SR); tt = np.arange(n) / SR; y = np.sin(2 * np.pi * 2400 * tt) * np.exp(-tt * 180); put(sfx, y, t, g_)
-def gasp(t, d=.9, g_=.5):   # a strangled breath: filtered noise squeezed through a narrow band, rising
-    n = int(d * SR); tt = np.arange(n) / SR; y = (noise(d, 2) - noise(d, 9))[:n] * np.sin(np.pi * tt / d) ** .6 * (0.5 + 0.5 * np.sin(2 * np.pi * 9 * tt)); put(sfx, y * .5, t, g_)
-def thud(t, g_=.6):
-    n = int(.5 * SR); tt = np.arange(n) / SR; y = np.sin(2 * np.pi * (70 - 30 * tt) * tt) * np.exp(-tt * 9); put(sfx, y, t, g_)
-# ---- frame 0: a hard hit, a red flash sting, the strangled gasp, a fast heartbeat, the clock ----
-put(sfx, kit('mk-s-bass-hit'), 0, .85); put(sfx, kit('mk-big-impact'), 0, .5); put(sfx, kit('mk-glitch-static'), .02, .3); gasp(.08, 1.1, .7); gasp(1.4, .9, .55)
-put(sfx, real('heartfast')[:int(T0('b1') * SR)], 0, .5)
-for i in range(int(T0('b1') * 2)): tick(i * .5, .3)
-put(sfx, kit('mk-suspense-hit'), W('h1', 'magisa') - .02, .45); put(sfx, kit('mk-s-bass-hit'), W('h2', 'utak') - .02, .5)
-# ---- 3 AM: the fan, crickets, the phone ----
-put(sfx, real('crickets')[:int((ml - T0('b1')) * SR)], T0('b1'), .12); put(sfx, kit('mk-s-msg-pop'), T0('b1') + .2, .3); put(sfx, kit('mk-machine-on'), T0('b2'), .15)
-put(sfx, kit('mk-s-hard-pop'), W('b3', 'natawa'), .3)
-# ---- the wrong road: a sting, the gasp, then the clock ticks to the first breath ----
-put(sfx, kit('mk-s-bass-hit'), ml - .02, .7); put(sfx, kit('mk-glitch-small'), ml + .05, .3); gasp(ml + .1, 1.2, .6)
-for i in range(int((lb - ml) * 2)): tick(ml + i * .5, .18)
-put(sfx, real('heartfast')[:int((lb - ml) * SR)], ml, .3)
-put(sfx, kit('mk-suspense-hit'), W('b4', 'huminga') - .02, .4); gasp(W('b4', 'umubo'), .7, .45)
-put(sfx, kit('mk-s-pop-whoosh'), T0('c1') + .1, .4); put(sfx, kit('mk-msg-pop'), T0('c1') + 1.2, .3)
-put(sfx, kit('mk-scifi-click'), W('x1', 'baga') - .05, .3); put(sfx, kit('mk-scifi-click'), W('x1', 'tiyan') - .05, .3)
-put(sfx, kit('mk-glass-hit'), W('x2', 'mali') - .05, .6); put(sfx, kit('mk-click-error'), W('x2', 'mali'), .4)
-put(sfx, real('steps')[:int(1.6 * SR)], T0('x3') + .2, .35); put(sfx, kit('mk-click-error'), W('x3', 'sayang'), .35)
-put(sfx, kit('mk-success'), T0('s1') + .05, .3)
-for i in range(5): thud(lm + i * .38, .45)
-for i in range(6): thud(ib + i * .7, .55)
-# ---- out: the piece flies, the clock stops, the first breath ----
-put(sfx, kit('mk-s-zoom-impact'), lb - .02, .6); put(sfx, kit('mk-sparkle-whoosh'), lb + .05, .35); put(sfx, real('breath')[:int(2.2 * SR)], W('r1', 'hininga') - .3, .6)
-for i in range(5): put(sfx, kit('mk-s-hard-pop'), W('s4', 'likod') + i * .45, .25)
+ml = W('b3', 'maling'); lb = W('r1', 'lumabas'); ib = W('s3', 'ibagsak'); lm = W('s2', 'limang'); ED = TL['dur']
+def cut(name, d, fade=.15):   # a real recording, trimmed with a short fade-out
+    y = real(name)[:int(d * SR)].copy(); f = min(len(y), int(fade * SR)); y[-f:] *= np.linspace(1, 0, f); return y
+# ---- the background bed so the room is never silent: room tone + fridge hum all through, the fan and the night city in the room scenes ----
+sfx += bed_layer('roomtone', [(0, .32), (ED, .32)]) + bed_layer('fridge', [(0, .0), (T0('b1'), .22), (ED, .22)])
+sfx += bed_layer('citynight', [(0, .0), (T0('b1') - .2, .0), (T0('b1'), .2), (ml, .2), (ml + .5, .08), (lb, .08), (lb + 1, .24), (ED, .24)])
+sfx += bed_layer('fan', [(T0('b1'), .0), (T0('b2'), .18), (T0('b2') + 1, .34), (W('b2', 'pagod'), .16), (ED, .16)])
+# ---- frame 0: a hard real hit, a glass smashing on the floor, the strangled breathing, the clock, a fast heart ----
+put(sfx, kit('mk-s-bass-hit'), 0, .9); put(sfx, kit('mk-big-impact'), 0, .55); put(sfx, real('glasscrash'), .05, .6)
+put(sfx, cut('strain', 3.6), .0, .55); put(sfx, cut('heartmx', 3.7), 0, .38); put(sfx, cut('clock', T0('h2') + 4), 0, .3)
+put(sfx, kit('mk-suspense-hit'), W('h1', 'magisa') - .02, .5); put(sfx, cut('gasping', 2.5), W('h1', 'magisa'), .4)
+put(sfx, kit('mk-s-bass-hit'), W('h2', 'utak') - .02, .55); put(sfx, cut('heartmx', 3), W('h2', 'utak'), .4)
+# ---- 3 AM: the clock, the chair, cutlery, the phone clip ----
+put(sfx, cut('clock', 4), W('b1', 'alas') - .1, .5); put(sfx, real('chair'), T0('b1') + .3, .5); put(sfx, cut('steps', 1.5), T0('b1'), .3)
+put(sfx, cut('cutlery', 3.5), W('b2', 'pagod'), .55); put(sfx, kit('mk-s-msg-pop'), W('b2', 'cellphone'), .3)
+put(sfx, real('platehit'), T0('b3') + .1, .35); put(sfx, cut('cutlery', 1.5), T0('b3') + .3, .45)
+put(sfx, kit('mk-s-hard-pop'), W('b3', 'natawa') - .05, .3)
+# ---- the wrong road: a hit, the throat closing (real breathing strain), then the clock to the first breath ----
+put(sfx, kit('mk-s-bass-hit'), ml - .02, .75); put(sfx, kit('mk-glitch-small'), ml + .05, .3); put(sfx, cut('strain', 5), ml + .1, .85)
+put(sfx, cut('clock', lb - ml), ml, .35); put(sfx, cut('heartmx', min(9.8, lb - ml)), ml + 4, .4)
+put(sfx, cut('gasping', 4), T0('b4'), .8); put(sfx, real('throat'), W('b4', 'umubo') - .05, .6); put(sfx, kit('mk-suspense-hit'), W('b4', 'huminga') - .02, .45)
+put(sfx, kit('mk-s-pop-whoosh'), T0('c1') + .1, .4); put(sfx, kit('mk-msg-pop'), T0('c1') + 1.2, .3); put(sfx, cut('strain', 3.5), T0('c1'), .45)
+put(sfx, kit('mk-scifi-click'), W('x1', 'baga') - .05, .3); put(sfx, kit('mk-scifi-click'), W('x1', 'tiyan') - .05, .3); put(sfx, cut('gasping', 4), W('x1', 'kapag'), .5)
+# ---- the mistakes: the glass in slow motion, the X; the door ----
+put(sfx, kit('mk-s-tr-swoosh'), T0('x2') + .2, .3); put(sfx, real('glasscrash'), W('x2', 'mali') - .08, .9); put(sfx, kit('mk-click-error'), W('x2', 'mali'), .45); put(sfx, real('splash'), W('x2', 'mali'), .3)
+put(sfx, cut('steps', 2), T0('x3') + .1, .5); put(sfx, real('doorcreak'), W('x3', 'sayang') - .3, .3); put(sfx, cut('strain', 3), T0('x3') + 1, .55); put(sfx, kit('mk-click-error'), W('x3', 'sayang'), .35)
+# ---- what to do: a real cough, the thrusts, the chair drops ----
+put(sfx, kit('mk-success'), T0('s1') + .05, .3); put(sfx, real('cough'), W('s1', 'umubo') - .1, .85); put(sfx, real('cough'), W('s1', 'umubo') + 1.4, .6)
+for i in range(5): put(sfx, real('chest'), lm + i * .38, .7)
+for i in range(6): put(sfx, real('chair'), ib + i * .7, .6); put(sfx, real('stomp'), ib + i * .7 + .05, .55)
+# ---- out: the piece flies, the clock stops, the first real breath; the city at dawn ----
+for i in range(3): put(sfx, real('stomp'), T0('r1') + .3 + i * .7, .55)
+put(sfx, kit('mk-s-zoom-impact'), lb - .02, .7); put(sfx, real('gaspm'), lb + .05, 1.0); put(sfx, kit('mk-sparkle-whoosh'), lb + .1, .3); put(sfx, real('breathe'), W('r1', 'hininga') - .3, .85)
+for i in range(5): put(sfx, real('punch'), W('s4', 'likod') + i * .45, .45)
+for i in range(5): put(sfx, real('chest'), W('s4', 'tiyan') + i * .45, .5)
 put(sfx, kit('mk-s-pop-whoosh'), T0('c2') + .1, .4); put(sfx, kit('mk-msg-pop'), W('c2', 'comment'), .35); put(sfx, kit('mk-msg-pop'), W('z1', 'send'), .35)
 for lid in ('h2', 'b1', 'b3', 'x1', 'x2', 'x3', 's1', 's2', 's3', 'r1', 's4', 'z1'): put(sfx, real('sweep')[:int(1.2 * SR)], T0(lid) - .3, .12)
 put(sfx, kit('mk-s-bass-hit'), W('z1', 'dark') - .02, .6); put(sfx, kit('mk-suspense-hit'), W('z1', 'dark'), .35)
 sb = ml; sn = sb; al = sb; bg = sb
-bed *= .8
-sfx *= (1 - .6 * duck)
+bed *= .75
+sfx *= (1 - .5 * duck)
 hk = np.zeros(N)
 def cut_at(y, t):
     y = y[:int(t * SR)].copy(); f = int(.02 * SR); y[-f:] *= np.linspace(1, 0, f); return y
