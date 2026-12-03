@@ -88,7 +88,7 @@ sfx += bed_layer('roomtone', [(0, .32), (ED, .32)]) + bed_layer('fridge', [(0, .
 sfx += bed_layer('citynight', [(0, .0), (T0('b1') - .2, .0), (T0('b1'), .2), (ml, .2), (ml + .5, .08), (lb, .08), (lb + 1, .24), (ED, .24)])
 sfx += bed_layer('fan', [(T0('b1'), .0), (T0('b2'), .18), (T0('b2') + 1, .34), (W('b2', 'pagod'), .16), (ED, .16)])
 # ---- frame 0: a hard real hit, a glass smashing on the floor, the strangled breathing, the clock, a fast heart ----
-put(sfx, kit('mk-s-bass-hit'), 0, .9); put(sfx, kit('mk-big-impact'), 0, .55); put(sfx, real('glasscrash'), .05, .6)
+put(sfx, kit('mk-s-bass-hit'), 0, .9); put(sfx, kit('mk-big-impact'), 0, .55); put(sfx, kit('mk-tech-alert'), 0, .55); put(sfx, kit('mk-tech-alert'), 1.85, .45); put(sfx, real('glasscrash'), .05, .6)
 put(sfx, cut('strain', 3.6), .0, .55); put(sfx, cut('heartmx', 3.7), 0, .38); put(sfx, cut('clock', T0('h2') + 4), 0, .3)
 put(sfx, kit('mk-suspense-hit'), W('h1', 'magisa') - .02, .5); put(sfx, cut('gasping', 2.5), W('h1', 'magisa'), .4)
 put(sfx, kit('mk-s-bass-hit'), W('h2', 'utak') - .02, .55); put(sfx, cut('heartmx', 3), W('h2', 'utak'), .4)
@@ -98,7 +98,7 @@ put(sfx, cut('cutlery', 3.5), W('b2', 'pagod'), .55); put(sfx, kit('mk-s-msg-pop
 put(sfx, real('platehit'), T0('b3') + .1, .35); put(sfx, cut('cutlery', 1.5), T0('b3') + .3, .45)
 put(sfx, kit('mk-s-hard-pop'), W('b3', 'natawa') - .05, .3)
 # ---- the wrong road: a hit, the throat closing (real breathing strain), then the clock to the first breath ----
-put(sfx, kit('mk-s-bass-hit'), ml - .02, .75); put(sfx, kit('mk-glitch-small'), ml + .05, .3); put(sfx, cut('strain', 5), ml + .1, .85)
+put(sfx, kit('mk-s-bass-hit'), ml - .02, .75); put(sfx, kit('mk-tech-alert'), ml, .4); put(sfx, kit('mk-glitch-small'), ml + .05, .3); put(sfx, cut('strain', 5), ml + .1, .85)
 put(sfx, cut('clock', lb - ml), ml, .35); put(sfx, cut('heartmx', min(9.8, lb - ml)), ml + 4, .4)
 put(sfx, cut('gasping', 4), T0('b4'), .8); put(sfx, real('throat'), W('b4', 'umubo') - .05, .6); put(sfx, kit('mk-suspense-hit'), W('b4', 'huminga') - .02, .45)
 put(sfx, kit('mk-s-pop-whoosh'), T0('c1') + .1, .4); put(sfx, kit('mk-msg-pop'), T0('c1') + 1.2, .3); put(sfx, cut('strain', 3.5), T0('c1'), .45)
