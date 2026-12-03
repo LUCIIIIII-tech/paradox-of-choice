@@ -1,0 +1,19 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi ka makahinga. Hindi ka makasigaw. At mag-isa ka.", "key": ["makahinga", "mag-isa"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "May apat na minuto ka. Pagkatapos niyan, puwede nang masira ang utak mo.", "key": ["apat", "utak"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Si Jerome, twenty-four, call center agent. Alas-tres ng madaling-araw, kakauwi lang galing shift.", "key": ["jerome", "alas-tres"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Mag-isa siya sa inuupahang kwarto. Pagod, gutom, nagmamadaling kumain habang nanonood sa cellphone.", "key": ["mag-isa", "cellphone"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Isang malaking subo ng karne. Natawa siya sa pinapanood niya... at doon, may pumasok sa maling daan.", "key": ["subo", "natawa", "maling"]},
+ {"id": "b4", "shot": "b4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sinubukan niyang umubo. Walang tunog. Sinubukan niyang huminga. Walang hangin.", "key": ["umubo", "huminga"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to ngayon. Baka ito ang magligtas sa buhay mo balang araw.", "key": ["save"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa lalamunan mo, may dalawang daan: isa papunta sa baga, isa papunta sa tiyan. Kapag tumawa o nagsalita ka habang may laman ang bibig, puwedeng mapunta ang pagkain sa daan ng hangin.", "key": ["baga", "tiyan", "hangin"]},
+ {"id": "x2", "shot": "x2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang unang ginawa ni Jerome: uminom ng tubig. Mali. Hindi makakalusot ang tubig kung barado ang daanan.", "key": ["tubig", "mali"]},
+ {"id": "x3", "shot": "x3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang pangalawa: tumakbo sa pinto para humingi ng tulong. Sayang ang bawat segundo.", "key": ["pinto", "segundo"]},
+ {"id": "s1", "shot": "s1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ito ang dapat mong gawin. Kung kaya mo pang umubo nang malakas, umubo ka. Ibig sabihin, may hangin pa.", "key": ["umubo", "hangin"]},
+ {"id": "s2", "shot": "s2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Kung hindi na: kamao sa itaas lang ng pusod. Takpan ng kabilang kamay. Itulak papasok at pataas. Limang beses, mabilis.", "key": ["kamao", "pusod", "pataas", "limang"]},
+ {"id": "s3", "shot": "s3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi pa rin lumabas? Hanapin ang sandalan ng upuan o ang gilid ng mesa. Isandal ang tiyan, at ibagsak ang bigat mo. Ulit-ulitin.", "key": ["upuan", "ibagsak"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa ikatlong bagsak ni Jerome sa upuan, lumabas ang karne. At ang unang hininga niya... parang unang hininga ng bagong silang.", "key": ["ikatlong", "lumabas", "hininga"]},
+ {"id": "s4", "shot": "s4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "At kung iba ang nabulunan sa harap mo: limang hampas sa likod, tapos limang tulak sa tiyan. Paulit-ulit, hanggang lumabas.", "key": ["likod", "tiyan"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Nabulunan ka na ba? Oo o hindi, comment mo.", "key": ["oo", "comment"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Kapag mag-isa ka, walang sasagip sa'yo kundi ang alam mo. I-send mo 'to sa kakilala mong laging kumakain mag-isa. DARK PSYCHE. Nandito ako para sabihin.", "key": ["alam", "send", "dark"]}
+]
