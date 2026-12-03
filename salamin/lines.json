@@ -1,0 +1,17 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Buong araw siyang nakipaglaban. Ang kalaban niya, siya rin pala.", "key": ["nakipaglaban", "siya"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ito ang kwento ng isang maya, at ng salamin ng kotse ni Mang Ben.", "key": ["maya", "salamin"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Tuwing umaga, ipinaparada ni Mang Ben ang kotse niya sa ilalim ng puno ng mangga.", "key": ["mangga"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Isang araw, may dumapong maya sa side mirror. Tumingin ito sa salamin... at may nakita siyang ibang ibon.", "key": ["salamin", "ibang"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Tinuka niya. Tumuka rin ang kalaban. Sinugod niya. Sinugod din siya.", "key": ["tinuka", "sinugod"]},
+ {"id": "b4", "shot": "b4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Bawat galaw niya, ginagaya ng kalaban. Bawat atake, sinasalubong.", "key": ["ginagaya", "sinasalubong"]},
+ {"id": "b5", "shot": "b5", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Tanghali na. Hapon. Hindi siya kumain. Hindi siya nagpahinga. Hindi siya umalis.", "key": ["tanghali", "hapon", "umalis"]},
+ {"id": "b6", "shot": "b6", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pagbalik ni Mang Ben, may mga balahibo sa salamin. May dugo sa tuka. At ang maya, nakahiga sa semento, hindi na makalipad.", "key": ["balahibo", "dugo", "makalipad"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Walang ibang ibon. Walang kalaban. Ang nilabanan niya buong araw... ang sarili niyang repleksyon.", "key": ["walang", "repleksyon"]},
+ {"id": "s1", "shot": "s1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Totoo ito. Maraming ibon ang umaatake sa sarili nilang repleksyon. Akala nila, may ibang ibon na aagaw ng teritoryo nila.", "key": ["totoo", "teritoryo"]},
+ {"id": "p1", "shot": "p1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pero hindi lang ibon ang ganito. Sa psychology, may tawag dito: projection. Ang kinaiinisan natin sa iba, madalas, nasa atin din.", "key": ["projection", "atin"]},
+ {"id": "p2", "shot": "p2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang taong lagi mong kinaiinggitan. Ang katrabahong lagi mong kinakalaban. Ang taong hindi mo matiis sa social media. Minsan, salamin lang sila.", "key": ["kinaiinggitan", "katrabahong", "social", "salamin"]},
+ {"id": "p3", "shot": "p3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "At gaya ng maya, ubos ang buong araw mo. Pagod ka, sugatan ka. Pero ang kalaban mo, hindi kailanman napagod. Kasi wala naman talaga siya.", "key": ["pagod", "wala"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Bago ka sumugod ulit, tanungin mo muna ang sarili mo: kalaban ko ba talaga siya, o ako lang 'to?", "key": ["kalaban", "ako"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ikaw, may salamin ka bang kinakalaban ngayon? Oo o hindi, comment mo. I-send mo 'to sa taong laging may kaaway. DARK PSYCHE. Nandito ako para sabihin.", "key": ["comment", "send", "dark"]}
+]
