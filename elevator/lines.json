@@ -1,0 +1,20 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Huminto ang elevator. Namatay ang ilaw. Labindalawang palapag ang nasa ilalim mo.", "key": ["huminto", "namatay", "labindalawang"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang kinatatakutan mo: babagsak ka. Pero hindi 'yan ang papatay sa'yo.", "key": ["babagsak", "papatay"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Si Ella, twenty-six, nurse. Alas-onse ng gabi, pauwi galing duty sa condo niya sa ika-labing-walong palapag.", "key": ["ella", "alas-onse"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Mag-isa siya sa elevator. Pagod, nakasandal, nakatingin sa cellphone. Eight percent na lang ang baterya.", "key": ["mag-isa", "eight"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pagdating sa ika-labindalawa, isang malakas na kalabog. Huminto ang elevator. Brownout.", "key": ["kalabog", "brownout"]},
+ {"id": "b4", "shot": "b4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Madilim. Mainit. Walang sumasagot sa labas. At unti-unti, parang kumikitid ang hangin.", "key": ["madilim", "hangin"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to ngayon. Baka ikaw na ang susunod na ma-stuck.", "key": ["save"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Una: hindi ka babagsak. Nakasabit ang elevator sa apat hanggang walong bakal na kable, at kaya ng isa lang na buhatin ang buong elevator.", "key": ["hindi", "kable", "isa"]},
+ {"id": "x2", "shot": "x2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "At kapag bumilis ang baba nito, may preno na kusang kumakapit sa riles.", "key": ["preno", "riles"]},
+ {"id": "x3", "shot": "x3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa: hindi ka mauubusan ng hangin. Hindi selyado ang elevator. May pumapasok na hangin sa mga siwang at butas.", "key": ["hangin", "selyado", "siwang"]},
+ {"id": "x4", "shot": "x4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ang totoong pumapatay: ang pagpilit buksan ang pinto. Kapag nasa pagitan ka ng palapag, ang nasa ilalim ng siwang... ang butas ng shaft.", "key": ["pumapatay", "pinto", "shaft"]},
+ {"id": "x5", "shot": "x5", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ito ang muntik gawin ni Ella. Pinilit niyang buksan ang pinto. Bumukas nang kalahati... at sa ibaba, dilim. Labindalawang palapag.", "key": ["pinilit", "kalahati", "dilim"]},
+ {"id": "s1", "shot": "s1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ito ang dapat mong gawin. Una, pindutin ang alarm, ang button na may kampana. Pindutin nang matagal.", "key": ["alarm", "kampana"]},
+ {"id": "s2", "shot": "s2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa, tumawag sa nine-one-one o sa guard ng building. Sabihin kung anong building at anong palapag.", "key": ["nine-one-one", "guard"]},
+ {"id": "s3", "shot": "s3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangatlo, umupo sa sahig, malayo sa pinto. Huminga nang mabagal. Huwag lumabas sa butas sa kisame. Hintayin ang tulong.", "key": ["umupo", "kisame", "hintayin"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Isinara ni Ella ang pinto at naghintay. Pagkalipas ng apatnapung minuto, may flashlight sa labas... at bumukas ang pinto sa tamang palapag.", "key": ["isinara", "flashlight", "bumukas"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Na-stuck ka na ba sa elevator? Oo o hindi, comment mo.", "key": ["oo", "comment"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa dilim, ang pinakamatapang na gawin... ay maghintay. I-send mo 'to sa kakilala mong nakatira sa condo. DARK PSYCHE. Nandito ako para sabihin.", "key": ["maghintay", "send", "dark"]}
+]
