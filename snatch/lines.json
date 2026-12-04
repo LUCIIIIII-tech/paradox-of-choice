@@ -1,0 +1,15 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa loob ng sampung minuto, ubos ang GCash mo.", "key": ["sampung", "ubos"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi ang phone ang habol nila. Ang laman nito.", "key": ["habol", "laman"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa Maynila, nadukutan ang isang lalaki. Forty thousand, tapos forty-nine thousand, nailabas sa e-wallet niya.", "say": "Sa Maynila, nadukutan ang isang lalaki. Forty thousand, tapos forty-nine thousand, nailabas sa e-wallet niya.", "key": ["nadukutan", "forty", "tapos", "nailabas"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Nag-loan pa sila sa pangalan niya. Twenty-five thousand.", "key": ["loan", "twenty"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Paano? Ang SIM mo ang susi. Doon dumarating ang OTP.", "say": "Paano? Ang sim mo ang susi. Doon dumarating ang o-ti-pi.", "key": ["sim", "susi", "dumarating"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Kaya kapag na-snatch ka, huwag mo nang habulin. Bawat minuto, may lumalabas na pera.", "key": ["huwag", "bawat", "lumalabas"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Kailangan mo 'to bago pa mangyari.", "key": ["isave", "kailangan"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Una, humiram ng phone. Tawagan ang GCash sa two-eight-eight-two, at ang bangko mo. Ipa-lock ang account.", "key": ["una", "tawagan", "two", "bangko", "ipalock"]},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa, ipa-block ang SIM, para wala nang OTP.", "say": "Pangalawa, ipa-block ang sim, para wala nang o-ti-pi.", "key": ["pangalawa", "ipablock", "wala"]},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangatlo, i-lock at burahin ang phone gamit ang Find My Device.", "key": ["pangatlo", "burahin", "find"]},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pang-apat, i-report sa one-three-two-six at sa pulis.", "key": ["pangapat", "ireport", "pulis"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Naka-lock ba ang GCash mo ngayon? Oo o hindi?", "key": ["nakalock", "oo"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa kakilala mong laging naka-cellphone sa jeep. DARK PSYCHE. Nandito ako para sabihin.", "key": ["isend", "jeep", "dark"]}
+]

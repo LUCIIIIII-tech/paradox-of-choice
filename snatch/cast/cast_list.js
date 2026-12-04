@@ -1,0 +1,12 @@
+// "Paano pag na-snatch ang phone mo?" (DARK PSYCHE): the cast, drawn in the locked Ricks human style (toon.js rick()). All characters are fictional.
+const PAOLO = { real: true, outfit: 'polo', top: '#8fb8de', lace: '#c9302c', belt: '#2a1d18', pants: '#2c2f3a', legs: 'long', sleeve: 'short', hairStyle: 'short', hair: '#1e1714', feet: 'leather', shoes: '#2a1d18', skinTone: 'kayumanggi' };
+export const CAST = {
+  paolo:    { o: PAOLO, opts: { expr: 'smile', R: 'holdUp', propR: 'cpw' }, label: 'Paolo (24, office)' },
+  paolo2:   { o: PAOLO, opts: { expr: 'shock', L: 'up', R: 'up' }, label: 'Paolo (na-snatch-an)' },
+  paolo3:   { o: { ...PAOLO, eyebags: true }, opts: { expr: 'nervous', R: 'holdUp', propR: 'cp' }, label: 'Paolo (hiram na phone)' },
+  snatcher: { o: { real: true, outfit: 'hood', top: '#2b2d36', hat: 'cap', hatCol: '#14151a', hairStyle: 'short', hair: '#1e1714', stubble: true, pants: '#1f2028', legs: 'long', sleeve: 'long', sleeveCol: '#2b2d36', feet: 'sneaker', shoes: '#e9e4da', skinTone: 'kayumanggi' }, opts: { expr: 'sly', R: 'holdUp', propR: 'cpw' }, label: 'Ang snatcher' },
+  nena:     { o: { real: true, fem: true, outfit: 'apron', top: '#d9577a', hairStyle: 'bun', hair: '#3a2a22', wrinkles: true, pants: '#3a3842', legs: 'long', sleeve: 'short', feet: 'tsinelas', shoes: '#4f9a5a', skinTone: 'kayumanggi' }, opts: { expr: 'smile', R: 'holdUp', propR: 'cp' }, label: 'Aling Nena (tindera)' },
+  ben:      { o: { real: true, outfit: 'sando', top: '#ecebe4', bimpo: '#e0b84a', hat: 'cap', hatCol: '#c9342f', hairStyle: 'short', hair: '#1e1714', stubble: true, moustache: '#1e1714', pants: '#3a3a30', legs: 'shorts', feet: 'tsinelas', shoes: '#2b2b30', skinTone: 'kayumanggi' }, opts: { expr: 'bored', R: 'hip' }, label: 'Mang Ben (jeepney driver)' },
+  joy:      { o: { real: true, fem: true, outfit: 'school', top: '#f1ede4', backpack: '#2f6fb0', hairStyle: 'long', hair: '#2b211c', pants: '#3a4a6a', legs: 'long', sleeve: 'short', feet: 'sneaker', shoes: '#e9e4da', skinTone: 'light' }, opts: { expr: 'shock', L: 'point' }, label: 'Joy (pasahero)' },
+  reyes:    { o: { real: true, outfit: 'uniform', sleeveCol: '#26304d', hat: 'cap', hatCol: '#1f2a44', hairStyle: 'short', hair: '#1e1714', moustache: '#1e1714', pants: '#1f2a44', legs: 'long', sleeve: 'short', feet: 'leather', shoes: '#141418', skinTone: 'kayumanggi' }, opts: { expr: 'stern', R: 'holdUp', propR: 'blotter' }, label: 'PO2 Reyes (pulis)' },
+};
