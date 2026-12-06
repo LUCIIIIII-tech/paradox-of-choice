@@ -1,0 +1,15 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ninanakawan na pala kayo habang tulog kayo.", "key": ["ninanakawan", "tulog"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hindi niyo alam. Hanggang kinabukasan.", "key": ["hindi", "kinabukasan"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa Antipolo, nakunan ng CCTV ang isang lalaki, sa loob mismo ng kwarto ng isang pamilya.", "key": ["antipolo", "nakunan", "loob"], "say": "Sa Antipolo, nakunan ng si-si-ti-vi ang isang lalaki, sa loob mismo ng kwarto ng isang pamilya."},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Kinuha niya ang phone na twenty thousand, tatlong bag, at dalawang wallet.", "key": ["kinuha", "twenty", "tatlong", "dalawang"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Walang nagising. Nakita lang nila ang lahat sa CCTV kinabukasan.", "key": ["walang", "nakita"], "say": "Walang nagising. Nakita lang nila ang lahat sa si-si-ti-vi kinabukasan."},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sa isa pang bahay sa Antipolo, nagising ang may-ari at hinabol ang magnanakaw. May dala pala itong baril. Pinaputok niya.", "key": ["nagising", "hinabol", "baril", "pinaputok"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Kailangan mo 'to bago pa mangyari.", "key": ["isave", "kailangan"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Una, kapag nagising ka, huwag mo siyang harapin. Gamit lang ang kukunin niya. Ikaw, hindi mapapalitan.", "key": ["una", "huwag", "gamit", "ikaw"]},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa, i-lock ang pinto ng kwarto, at huwag lumabas.", "key": ["pangalawa", "ilock", "huwag"]},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangatlo, tahimik na tumawag sa nine-one-one, o i-text ang kapitbahay.", "key": ["pangatlo", "tahimik", "nine", "itext"]},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pang-apat, bago matulog, i-lock ang lahat ng pinto, at ilayo ang phone at wallet sa bintana.", "key": ["pangapat", "bago", "ilock", "ilayo"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Naka-lock ba ang pinto niyo ngayong gabi? Oo o hindi?", "key": ["nakalock", "oo"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa kasama mo sa bahay. DARK PSYCHE. Nandito ako para sabihin.", "key": ["isend", "bahay", "dark"]}
+]
