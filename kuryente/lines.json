@@ -1,0 +1,15 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Hinawakan niya ang kapatid niyang nakukuryente. Dalawa na sila.", "key": ["hinawakan", "nakukuryente", "dalawa"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Isang segundo lang 'yon.", "key": ["segundo"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Umuulan. Nagsaksak si Liza ng electric fan sa extension, basa pa ang kamay.", "key": ["umuulan", "nagsaksak", "basa"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Sira pala ang wire. Dumaloy ang kuryente sa katawan niya. Hindi siya makabitaw.", "key": ["sira", "dumaloy", "hindi"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Tumakbo si Paolo, at hinawakan siya para hilahin.", "key": ["tumakbo", "hinawakan"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pero ang katawan mo, dinadaanan din ng kuryente. Ikaw na ang susunod.", "key": ["katawan", "dinadaanan", "susunod"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Kailangan mo 'to bago pa mangyari.", "key": ["save"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Una, huwag mo siyang hawakan. Patayin muna ang main breaker.", "key": ["huwag", "patayin"]},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa, kung hindi abot, ilayo siya gamit ang tuyong kahoy, walis, o upuang plastik.", "key": ["ilayo", "tuyong"]},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangatlo, tumayo sa tuyong lugar, at huwag nakayapak.", "key": ["tumayo", "nakayapak"]},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pang-apat, tumawag sa nine-one-one. Kung hindi siya humihinga, mag-CPR.", "key": ["nine", "humihinga", "magcpr"], "say": "Pang-apat, tumawag sa nine-one-one. Kung hindi siya humihinga, mag-si-pi-ar."},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "May extension cord ba kayong may tape na? Oo o hindi?", "key": ["tape", "oo"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa kasama mo sa bahay. DARK PSYCHE. Nandito ako para sabihin.", "key": ["isend", "dark"]}
+]
