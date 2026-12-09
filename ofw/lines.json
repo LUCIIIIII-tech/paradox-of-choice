@@ -1,0 +1,172 @@
+[
+{
+"id": "h1",
+"shot": "h1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Twelve years siyang nag-abroad. Pag-uwi niya, hindi na siya kilala ng anak niya.",
+"key": [
+"twelve",
+"paguwi",
+"hindi"
+]
+},
+{
+"id": "h2",
+"shot": "h2",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Nagtago si Bea sa likod ni Nanay.",
+"key": [
+"nagtago",
+"likod"
+]
+},
+{
+"id": "b1",
+"shot": "b1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Umalis si Tatay Ramon noong two years old pa lang si Bea.",
+"key": [
+"umalis",
+"two"
+]
+},
+{
+"id": "b2",
+"shot": "b2",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Driver sa Saudi. Lahat ng sweldo, padala.",
+"key": [
+"driver",
+"lahat",
+"padala"
+]
+},
+{
+"id": "b3",
+"shot": "b3",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Ang bahay nila, ang tuition ni Bea, ang cellphone niya. Lahat galing doon.",
+"key": [
+"bahay",
+"tuition",
+"cellphone",
+"lahat"
+]
+},
+{
+"id": "x1",
+"shot": "x1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Siya, isang kwarto kasama ang anim na lalaki. Pancit canton tuwing gabi, para makaipon.",
+"key": [
+"kwarto",
+"pancit",
+"makaipon"
+]
+},
+{
+"id": "c1",
+"shot": "c1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Sa video call, laging, okay lang ako, anak.",
+"key": [
+"video",
+"okay",
+"anak"
+]
+},
+{
+"id": "r1",
+"shot": "r1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Hindi niya nakita ang unang hakbang. Ang unang araw sa school. Ang graduation.",
+"key": [
+"hakbang",
+"araw",
+"graduation"
+]
+},
+{
+"id": "r2",
+"shot": "r2",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Nung gabing 'yon, natulog siya mag-isa, sa sala ng bahay na siya ang nagpatayo.",
+"key": [
+"natulog",
+"sala",
+"nagpatayo"
+]
+},
+{
+"id": "r3",
+"shot": "r3",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Kinabukasan, may nakita si Bea sa maleta niya. Lahat ng drawing niya noong bata pa siya. Nakatupi. Twelve years.",
+"key": [
+"maleta",
+"drawing",
+"nakatupi",
+"twelve"
+]
+},
+{
+"id": "r4",
+"shot": "r4",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Doon niya naintindihan. Hindi siya nawala. Nandoon siya, sa lahat ng meron sila.",
+"key": [
+"naintindihan",
+"nawala",
+"lahat"
+]
+},
+{
+"id": "c2",
+"shot": "c2",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Lumapit si Bea. Tay... salamat po.",
+"key": [
+"lumapit",
+"tay",
+"salamat"
+]
+},
+{
+"id": "z1",
+"shot": "z1",
+"voice": "narrator",
+"gap": 0.35,
+"maxp": 0.6,
+"text": "Tawagan mo si Tatay ngayon. I-send mo 'to sa anak ng OFW. DARK PSYCHE. Nandito ako para sabihin.",
+"key": [
+"tawagan",
+"isend",
+"dark"
+],
+"say": "Tawagan mo si Tatay ngayon. I-send mo 'to sa anak ng O-F-W. DARK PSYCHE. Nandito ako para sabihin."
+}
+]

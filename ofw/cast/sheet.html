@@ -1,0 +1,10 @@
+<!doctype html><html><body style="margin:0;background:#9fb3c8"><canvas id="c" width="3500" height="1250"></canvas>
+<script>window.addEventListener('error', e => { window.err = String(e.message); });</script>
+<script type="module">
+import * as T from './toon.js';
+import { CAST } from './cast_list.js';
+const c = document.getElementById('c'), g = c.getContext('2d'); g.fillStyle = '#9fb3c8'; g.fillRect(0, 0, 3500, 1250);
+Object.entries(CAST).forEach(([k, v], i) => { g.save(); g.translate(170 + i * 375, v.opts.pose === 'sit' ? 1120 - 396 : 1120); g.scale(1.1, 1.1); T.rick(g, v.o, v.opts); g.restore();
+  g.fillStyle = '#2e211d'; g.font = '700 28px sans-serif'; g.textAlign = 'center'; g.fillText(v.label, 170 + i * 375, 1200); });
+window.ready = true;
+</script></body></html>
