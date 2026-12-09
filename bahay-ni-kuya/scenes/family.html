@@ -11,9 +11,7 @@
         <radialGradient id="fa-lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".7"/><stop offset="1" stop-color="#ff9a40" stop-opacity="0"/></radialGradient>
       </defs>
       <g id="fa-world">
-        <rect width="1080" height="1920" fill="url(#fa-wall)"/>
-        <rect x="0" y="1260" width="1080" height="660" fill="#24170f"/>
-        <path d="M 0 1260 L 1080 1260" stroke="#7a5238" stroke-width="4"/>
+{{ROOM:{"id":"fa","wall":"#6e4a34","side":"#3d2719","floor":"#4a2f1e","ceil":"#24160f","light":"#ffbf73","warm":0.75,"window":"right","moon":"#8fa6ff","lampx":300}}}
         <!-- a wall with family photos and a lamp -->
         <rect x="90" y="520" width="150" height="190" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="108" y="538" width="114" height="154" fill="#7d6a58"/>
         <rect x="840" y="560" width="140" height="170" fill="#3a2518" stroke="#1a0f09" stroke-width="6"/><rect x="856" y="576" width="108" height="138" fill="#8a7460"/>
@@ -48,6 +46,7 @@
     {{FACEJS}}
     const D = {{DUR}}, PERO = {{CUE:s3:0}};
     ["fa-tatay", "fa-nanay", "fa-bunso"].forEach(id => { breathe(tl, id, D); face(tl, id, "happy", 0); });
+    dust(tl, "#fa-dust", D);
     face(tl, "fa-nanay", "cry", 0.1);
     tears(tl, "fa-nanay", 0.3, PERO - 0.3);
     // jumping for joy (bunso jumps the most), arms up

@@ -15,13 +15,7 @@
         <radialGradient id="hk-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#8fa8ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fa8ff" stop-opacity="0"/></radialGradient>
         <clipPath id="hk-eyeclip"><path id="hk-eyeshape" d="M 140 860 Q 540 860 940 860 Q 540 860 140 860 Z"/></clipPath>
       </defs>
-      <rect width="1080" height="1920" fill="url(#hk-wall)"/>
-      <!-- the house at night: a ceiling line, two doors, a couch silhouette -->
-      <path d="M 0 1360 L 1080 1360 L 1080 1920 L 0 1920 Z" fill="#06070e"/>
-      <path d="M 0 1360 L 1080 1360" stroke="#2a3360" stroke-width="3" opacity=".6"/>
-      <rect x="70" y="980" width="170" height="380" rx="6" fill="#080a16" stroke="#1d2445" stroke-width="4"/>
-      <rect x="840" y="980" width="170" height="380" rx="6" fill="#080a16" stroke="#1d2445" stroke-width="4"/>
-      <path d="M 300 1360 L 300 1270 Q 300 1235 340 1235 L 740 1235 Q 780 1235 780 1270 L 780 1360 Z" fill="#090b18" stroke="#1b2242" stroke-width="4"/>
+<g id="hk-bg" filter="url(#f-dof)">{{ROOM:{"id":"hk","wall":"#161c38","side":"#0b0e1e","floor":"#17131c","ceil":"#07080f","light":"#ff5a5a","warm":0.18,"lamp":false,"window":"left","moon":"#7f95e0","dust":30}}}</g>
       <circle cx="540" cy="860" r="520" fill="url(#hk-glow)"/>
       <g id="hk-cam">
         <!-- housing -->
@@ -43,8 +37,8 @@
         </g>
         <path id="hk-lidline" d="M 140 860 Q 540 860 940 860" stroke="#3a4680" stroke-width="6" fill="none"/>
         <!-- REC light -->
-        <circle id="hk-recglow" cx="790" cy="610" r="120" fill="url(#hk-red)" opacity="0"/>
-        <circle id="hk-rec" cx="790" cy="610" r="20" fill="#3a0d10" stroke="#05060b" stroke-width="5"/>
+        <circle id="hk-recglow" cx="790" cy="610" r="160" fill="url(#hk-red)" opacity="0" filter="url(#f-soft2)"/>
+        <circle id="hk-rec" cx="790" cy="610" r="20" fill="#3a0d10" stroke="#05060b" stroke-width="5" filter="url(#f-bloom)"/>
       </g>
       <rect id="hk-redwash" width="1080" height="1920" fill="#ff1a1a" opacity="0" style="mix-blend-mode:overlay"/>
     </svg>
@@ -54,6 +48,8 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     const D = {{DUR}};
+    dust(tl, "#hk-dust", D);
+    tl.fromTo("#hk-bg", { scale: 1.04, svgOrigin: "540 860" }, { scale: 1.08, svgOrigin: "540 860", duration: D, ease: "none" }, 0);
     tl.fromTo("#hk-cam", { scale: 1, svgOrigin: "540 860" }, { scale: 1.16, svgOrigin: "540 860", duration: D, ease: "none" }, 0);
     // the lids open like an eye
     tl.fromTo("#hk-eyeshape", { attr: { d: "M 140 860 Q 540 830 940 860 Q 540 890 140 860 Z" } },

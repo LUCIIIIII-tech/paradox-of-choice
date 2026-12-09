@@ -5,7 +5,7 @@ Ids made: {id} (whole), {id}-body, {id}-arm-l, {id}-arm-r, {id}-head, {id}-eyes,
 FACE_JS defines face(tl, id, mood, t) for moods: happy, neutral, sad, cry, shock, forced, and blink(tl, id, t)."""
 
 INK = '#0a0b12'
-SKINS = {'tan': ('#c08a63', '#8d5d40'), 'light': ('#e0b48e', '#a97e5e'), 'dark': ('#94603f', '#6a412a')}
+SKINS = {'tan': ('#c08a63', '#8d5d40', '#e2b08a'), 'light': ('#e0b48e', '#a97e5e', '#f6d4b4'), 'dark': ('#94603f', '#6a412a', '#b98260')}
 
 
 def _pattern(pid, kind, base):
@@ -43,17 +43,22 @@ def _hair(kind, col):
 
 def person(id, x, y, s=1.0, skin='tan', shirt='#3f6aa8', pattern='plain', hair='short', hair_col='#15141b',
            pants='#1d2234', flip=False, extra=''):
-    sk, skd = SKINS.get(skin, SKINS['tan'])
+    sk, skd, skl = SKINS.get(skin, SKINS['tan'])
     pid = f'{id}-pat'
     fx = -1 if flip else 1
     arm = lambda side, sx: (
         f'<g id="{id}-arm-{side}">'
         f'<path d="M {sx*36} -284 Q {sx*58} -232 {sx*56} -176" stroke="{INK}" stroke-width="20" fill="none" stroke-linecap="round"/>'
-        f'<path d="M {sx*36} -284 Q {sx*58} -232 {sx*56} -176" stroke="{sk}" stroke-width="12" fill="none" stroke-linecap="round"/></g>')
+        f'<path d="M {sx*36} -284 Q {sx*58} -232 {sx*56} -176" stroke="{sk}" stroke-width="12" fill="none" stroke-linecap="round"/>'
+        f'<path d="M {sx*36+sx*-2} -284 Q {sx*55} -232 {sx*53} -178" stroke="{skd}" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/></g>')
     return f'''<g id="{id}"><g transform="translate({x} {y}) scale({s*fx} {s})">
   <defs>{_pattern(pid, pattern, shirt)}
-    <clipPath id="{id}-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
-  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+    <clipPath id="{id}-headclip"><circle cx="0" cy="-372" r="78"/></clipPath>
+    <radialGradient id="{id}-hg" cx=".62" cy=".32" r=".78"><stop offset="0" stop-color="{skl}"/><stop offset=".45" stop-color="{sk}"/><stop offset="1" stop-color="{skd}"/></radialGradient>
+    <linearGradient id="{id}-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".42"/><stop offset=".55" stop-color="#000" stop-opacity=".05"/><stop offset=".85" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="{id}-ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient></defs>
+  <ellipse cx="0" cy="6" rx="96" ry="20" fill="#000" opacity=".55" filter="url(#f-soft)"/>
+  <ellipse cx="0" cy="2" rx="52" ry="8" fill="#000" opacity=".55"/>
   <g id="{id}-legs">
     <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="{INK}" stroke-width="13" stroke-linecap="round"/>
     <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="{pants}" stroke-width="6" stroke-linecap="round"/>
@@ -62,21 +67,27 @@ def person(id, x, y, s=1.0, skin='tan', shirt='#3f6aa8', pattern='plain', hair='
   {arm('l', -1)}
   <g id="{id}-body">
     <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#{pid})" stroke="{INK}" stroke-width="5"/>
-    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
-    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#{id}-bg)"/>
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#{id}-ag)"/>
+    <path d="M -30 -290 Q 0 -278 30 -290" stroke="#000" stroke-width="10" fill="none" opacity=".18" stroke-linecap="round"/>
+    <path d="M 42 -276 Q 49 -222 43 -168" stroke="#d4e2ff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/>
   </g>
   {arm('r', 1)}
   <rect x="-10" y="-308" width="20" height="16" fill="{skd}"/>
   <g id="{id}-head">
-    <circle cx="0" cy="-372" r="78" fill="{sk}"/>
-    <g clip-path="url(#{id}-headclip)"><circle cx="-34" cy="-372" r="86" fill="{skd}" opacity=".55" transform="translate(-58 0)"/></g>
-    <circle cx="0" cy="-372" r="78" fill="none" stroke="{INK}" stroke-width="5"/>
-    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse cx="0" cy="-300" rx="40" ry="10" fill="#000" opacity=".35" filter="url(#f-soft2)"/>
+    <circle cx="0" cy="-372" r="78" fill="url(#{id}-hg)"/>
+    <g clip-path="url(#{id}-headclip)"><circle cx="0" cy="-372" r="78" fill="none" stroke="#000" stroke-width="22" opacity=".16" filter="url(#f-soft2)"/>
+      <ellipse cx="0" cy="-306" rx="70" ry="22" fill="{skd}" opacity=".45" filter="url(#f-soft2)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="{INK}" stroke-width="4.5"/>
+    <path d="M 46 -428 Q 78 -396 72 -346" stroke="#dbe7ff" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>
+    <ellipse cx="30" cy="-414" rx="14" ry="8" fill="#fff" opacity=".22" transform="rotate(-30 30 -414)"/>
     <ellipse id="{id}-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
     {_hair(hair, hair_col)}
     <g id="{id}-eyes">
-      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="{INK}"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="{INK}"/>
-      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+      <ellipse cx="-27" cy="-372" rx="10" ry="13" fill="{INK}"/><ellipse cx="27" cy="-372" rx="10" ry="13" fill="{INK}"/>
+      <circle cx="-23" cy="-377" r="3.6" fill="#fff"/><circle cx="31" cy="-377" r="3.6" fill="#fff"/>
+      <circle cx="-30" cy="-366" r="1.6" fill="#fff" opacity=".8"/><circle cx="24" cy="-366" r="1.6" fill="#fff" opacity=".8"/>
     </g>
     <path id="{id}-brow-l" d="M -42 -398 L -14 -400" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>
     <path id="{id}-brow-r" d="M 14 -400 L 42 -398" stroke="{INK}" stroke-width="6" stroke-linecap="round"/>

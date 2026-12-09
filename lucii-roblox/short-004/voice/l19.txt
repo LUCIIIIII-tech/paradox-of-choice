@@ -1,0 +1,6 @@
+file 'p19_0.mp3'
+inpoint 0.074
+outpoint 0.942
+file 'p19_1.mp3'
+inpoint 0.074
+outpoint 2.149

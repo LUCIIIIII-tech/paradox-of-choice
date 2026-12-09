@@ -1,0 +1,9 @@
+file 'p15_0.mp3'
+inpoint 0.078
+outpoint 0.841
+file 'p15_1.mp3'
+inpoint 0.078
+outpoint 1.334
+file 'p15_2.mp3'
+inpoint 0.078
+outpoint 0.829

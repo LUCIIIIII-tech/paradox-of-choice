@@ -1,0 +1,4 @@
+[
+ {"id": "a", "shot": "a", "voice": "narrator", "gap": 0.1, "text": "Gabi-gabi mo 'tong ginagawa... Siya rin. Pero isang gabi... hindi na siya nagising."},
+ {"id": "b", "shot": "b", "voice": "narrator", "gap": 0.3, "text": "Gabi-gabi mo 'tong ginagawa... Siya rin. Pero isang gabi... hindi na siya nagising.", "style": "tense, low, ominous, slow storyteller"}
+]

@@ -10,8 +10,7 @@
         <linearGradient id="fd-poster" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd54a"/><stop offset="1" stop-color="#e0662b"/></linearGradient>
       </defs>
       <g id="fd-world">
-        <rect width="1080" height="1920" fill="url(#fd-wall)"/>
-        <rect x="0" y="1180" width="1080" height="740" fill="#14161f"/>
+{{ROOM:{"id":"fd","wall":"#363c58","side":"#1e2238","floor":"#2a2430","ceil":"#12141f","light":"#a9bcff","warm":0.35,"window":"right","moon":"#8fa6ff","lampx":540}}}
         <!-- the calendar -->
         <rect x="390" y="300" width="300" height="300" rx="14" fill="#f2efe6" stroke="#0a0b12" stroke-width="6"/>
         <rect x="390" y="300" width="300" height="80" rx="14" fill="#d62b2b"/>
@@ -43,6 +42,7 @@
     {{FACEJS}}
     const D = {{DUR}}, WALA = {{CUE:s11:4}};
     face(tl, "fd-me", "sad", 0);
+    dust(tl, "#fd-dust", D);
     tl.fromTo(["#fd-me-arm-l"], { rotation: 0, svgOrigin: "-36 -284" }, { rotation: -40, svgOrigin: "-36 -284", duration: .01 }, 0);
     tl.fromTo(["#fd-me-arm-r"], { rotation: 0, svgOrigin: "36 -284" }, { rotation: 40, svgOrigin: "36 -284", duration: .01 }, 0);
     const months = ["ENERO", "PEBRERO", "MARSO", "ABRIL", "MAYO", "HUNYO"];

@@ -14,7 +14,8 @@
         <linearGradient id="ed-yard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc2e8"/><stop offset="1" stop-color="#5e9a5a"/></linearGradient>
         <linearGradient id="ed-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2244"/><stop offset="1" stop-color="#0a0d1c"/></linearGradient>
       </defs>
-      <rect width="1080" height="1920" fill="#0c0e16"/>
+<g filter="url(#f-dof)">{{ROOM:{"id":"ed","wall":"#141a2c","side":"#0a0d18","floor":"#14121a","ceil":"#07080f","light":"#8fb0ff","warm":0.25,"lamp":false,"dust":18}}}</g>
+      <ellipse cx="540" cy="660" rx="620" ry="460" fill="#6f9cff" opacity=".22" filter="url(#f-glow)" style="mix-blend-mode:screen"/>
       <g transform="translate(54 -20) scale(.9)">
       <!-- the editing desk: a monitor, a timeline, a cursor -->
       <rect x="70" y="410" width="940" height="600" rx="18" fill="#05060a" stroke="#2a2f45" stroke-width="6"/>
@@ -62,6 +63,7 @@
       r.setAttribute("fill", "#2f9a5a"); r.setAttribute("stroke", "#9be3b6"); r.setAttribute("stroke-width", "3"); r.setAttribute("id", "ed-g" + i);
       g.appendChild(r); greens.push(r);
     }
+    dust(tl, "#ed-dust", D);
     tl.fromTo("#ed-head", { x: 0 }, { x: 860, duration: PALABAS, ease: "none" }, 0);
     face(tl, "ed-a", "happy", 0); face(tl, "ed-b", "happy", 0); face(tl, "ed-b2", "happy", 0); face(tl, "ed-c", "cry", 0);
     breathe(tl, "ed-a", D); breathe(tl, "ed-c", D);

@@ -1,0 +1,3689 @@
+{
+"dur": 216.43,
+"lines": [
+{
+"id": "h1",
+"ch": "intro",
+"text": "If your dog ever wakes you up at three in the morning and drops your car keys on your bed, do not drive.",
+"t": 2.3,
+"dur": 5.54,
+"w0": 0
+},
+{
+"id": "h2",
+"ch": "intro",
+"text": "Don't turn on the hallway light.",
+"t": 8.34,
+"dur": 1.43,
+"w0": 23
+},
+{
+"id": "h3",
+"ch": "intro",
+"text": "Don't hang the keys back on the hook.",
+"t": 10.09,
+"dur": 1.69,
+"w0": 29
+},
+{
+"id": "h4",
+"ch": "intro",
+"text": "And whatever you do, do not get in the car.",
+"t": 12.1,
+"dur": 2.375,
+"w0": 37
+},
+{
+"id": "h5",
+"ch": "intro",
+"text": "I'm not talking about a dog that wants a walk.",
+"t": 15.275,
+"dur": 2.15,
+"w0": 47
+},
+{
+"id": "h6",
+"ch": "intro",
+"text": "I'm talking about a dog that is completely silent.",
+"t": 17.745,
+"dur": 2.52,
+"w0": 57
+},
+{
+"id": "h7",
+"ch": "intro",
+"text": "Its tail isn't moving.",
+"t": 20.585,
+"dur": 1.12,
+"w0": 66
+},
+{
+"id": "h8",
+"ch": "intro",
+"text": "It's sitting by your bed, keys at your feet, staring at the front door.",
+"t": 22.025,
+"dur": 3.94,
+"w0": 70
+},
+{
+"id": "h9",
+"ch": "intro",
+"text": "Not at you.",
+"t": 26.465,
+"dur": 0.505,
+"w0": 84
+},
+{
+"id": "h10",
+"ch": "intro",
+"text": "At the door.",
+"t": 27.42,
+"dur": 0.6,
+"w0": 87
+},
+{
+"id": "h11",
+"ch": "intro",
+"text": "If it's still staring by the time you count to ten, you need to follow these seven rules.",
+"t": 28.82,
+"dur": 4.65,
+"w0": 90
+},
+{
+"id": "r1a",
+"ch": "rule1",
+"text": "Rule number one.",
+"t": 34.47,
+"dur": 0.715,
+"w0": 108
+},
+{
+"id": "r1b",
+"ch": "rule1",
+"text": "Do not turn on any lights.",
+"t": 36.085,
+"dur": 1.41,
+"w0": 111
+},
+{
+"id": "r1c",
+"ch": "rule1",
+"text": "I know you'll want to see.",
+"t": 37.815,
+"dur": 0.955,
+"w0": 117
+},
+{
+"id": "r1d",
+"ch": "rule1",
+"text": "Don't.",
+"t": 39.17,
+"dur": 0.345,
+"w0": 123
+},
+{
+"id": "r1e",
+"ch": "rule1",
+"text": "Your dog brought you the keys in the dark for a reason.",
+"t": 40.115,
+"dur": 2.64,
+"w0": 124
+},
+{
+"id": "r1f",
+"ch": "rule1",
+"text": "Something outside is watching for a lit window.",
+"t": 43.075,
+"dur": 2.57,
+"w0": 136
+},
+{
+"id": "r1g",
+"ch": "rule1",
+"text": "Right now, your house looks asleep.",
+"t": 46.145,
+"dur": 1.925,
+"w0": 144
+},
+{
+"id": "r1h",
+"ch": "rule1",
+"text": "Keep it that way.",
+"t": 48.47,
+"dur": 0.715,
+"w0": 150
+},
+{
+"id": "r2a",
+"ch": "rule2",
+"text": "Rule number two.",
+"t": 50.185,
+"dur": 0.82,
+"w0": 154
+},
+{
+"id": "r2b",
+"ch": "rule2",
+"text": "Pick up the keys, but don't let them make a sound.",
+"t": 51.905,
+"dur": 2.585,
+"w0": 157
+},
+{
+"id": "r2c",
+"ch": "rule2",
+"text": "Close your whole hand around them.",
+"t": 54.81,
+"dur": 1.445,
+"w0": 168
+},
+{
+"id": "r2d",
+"ch": "rule2",
+"text": "Dogs hear things we can't, and whatever is outside hears what dogs hear.",
+"t": 56.755,
+"dur": 3.985,
+"w0": 174
+},
+{
+"id": "r2e",
+"ch": "rule2",
+"text": "If the keys jingle, your dog will flatten its ears.",
+"t": 61.24,
+"dur": 3.055,
+"w0": 187
+},
+{
+"id": "r2f",
+"ch": "rule2",
+"text": "That means something heard it, and answered.",
+"t": 64.795,
+"dur": 1.975,
+"w0": 197
+},
+{
+"id": "r3a",
+"ch": "rule3",
+"text": "Rule number three.",
+"t": 67.87,
+"dur": 0.89,
+"w0": 204
+},
+{
+"id": "r3b",
+"ch": "rule3",
+"text": "Follow your dog, not the hallway.",
+"t": 69.66,
+"dur": 1.81,
+"w0": 207
+},
+{
+"id": "r3c",
+"ch": "rule3",
+"text": "Your dog will stand up and walk.",
+"t": 71.79,
+"dur": 1.68,
+"w0": 213
+},
+{
+"id": "r3d",
+"ch": "rule3",
+"text": "It won't go to the front door.",
+"t": 73.79,
+"dur": 1.25,
+"w0": 220
+},
+{
+"id": "r3e",
+"ch": "rule3",
+"text": "It will go somewhere strange.",
+"t": 75.36,
+"dur": 1.39,
+"w0": 227
+},
+{
+"id": "r3f",
+"ch": "rule3",
+"text": "The laundry room.",
+"t": 77.15,
+"dur": 0.83,
+"w0": 232
+},
+{
+"id": "r3g",
+"ch": "rule3",
+"text": "The back bedroom.",
+"t": 78.28,
+"dur": 0.825,
+"w0": 235
+},
+{
+"id": "r3h",
+"ch": "rule3",
+"text": "The bathroom.",
+"t": 79.405,
+"dur": 0.655,
+"w0": 238
+},
+{
+"id": "r3i",
+"ch": "rule3",
+"text": "Follow it.",
+"t": 80.46,
+"dur": 0.46,
+"w0": 240
+},
+{
+"id": "r3j",
+"ch": "rule3",
+"text": "Every step it takes is a floorboard that doesn't creak.",
+"t": 81.32,
+"dur": 2.855,
+"w0": 242
+},
+{
+"id": "r3k",
+"ch": "rule3",
+"text": "If your dog stops, you stop.",
+"t": 84.575,
+"dur": 1.675,
+"w0": 252
+},
+{
+"id": "s1",
+"ch": "lights",
+"text": "The headlights in the driveway.",
+"t": 87.45,
+"dur": 1.445,
+"w0": 258
+},
+{
+"id": "s2",
+"ch": "lights",
+"text": "Somewhere around now, you'll see light through the blinds.",
+"t": 89.895,
+"dur": 3.135,
+"w0": 263
+},
+{
+"id": "s3",
+"ch": "lights",
+"text": "Headlights.",
+"t": 93.43,
+"dur": 0.585,
+"w0": 272
+},
+{
+"id": "s4",
+"ch": "lights",
+"text": "They're coming from your own driveway.",
+"t": 94.515,
+"dur": 1.615,
+"w0": 273
+},
+{
+"id": "s5",
+"ch": "lights",
+"text": "Your car is parked exactly where you left it.",
+"t": 96.53,
+"dur": 2.13,
+"w0": 279
+},
+{
+"id": "s6",
+"ch": "lights",
+"text": "The engine is off.",
+"t": 99.01,
+"dur": 0.86,
+"w0": 288
+},
+{
+"id": "s7",
+"ch": "lights",
+"text": "The keys are in your hand.",
+"t": 100.22,
+"dur": 1.19,
+"w0": 292
+},
+{
+"id": "s8",
+"ch": "lights",
+"text": "But the headlights are on.",
+"t": 102.01,
+"dur": 1.03,
+"w0": 298
+},
+{
+"id": "r4a",
+"ch": "rule4",
+"text": "Rule number four.",
+"t": 104.24,
+"dur": 0.865,
+"w0": 303
+},
+{
+"id": "r4b",
+"ch": "rule4",
+"text": "Do not look at your car.",
+"t": 106.005,
+"dur": 1.085,
+"w0": 306
+},
+{
+"id": "r4c",
+"ch": "rule4",
+"text": "It will flash its lights twice, like it's unlocking.",
+"t": 107.41,
+"dur": 2.85,
+"w0": 312
+},
+{
+"id": "r4d",
+"ch": "rule4",
+"text": "Like it's ready for you.",
+"t": 110.61,
+"dur": 0.94,
+"w0": 321
+},
+{
+"id": "r4e",
+"ch": "rule4",
+"text": "The people who looked say the driver's seat wasn't empty.",
+"t": 112.15,
+"dur": 2.575,
+"w0": 326
+},
+{
+"id": "r4f",
+"ch": "rule4",
+"text": "Keep your eyes on your dog.",
+"t": 115.425,
+"dur": 1.22,
+"w0": 336
+},
+{
+"id": "r5a",
+"ch": "rule5",
+"text": "Rule number five.",
+"t": 117.745,
+"dur": 0.87,
+"w0": 342
+},
+{
+"id": "r5b",
+"ch": "rule5",
+"text": "If your phone shows a doorbell notification, do not open it.",
+"t": 119.515,
+"dur": 3.17,
+"w0": 345
+},
+{
+"id": "r5c",
+"ch": "rule5",
+"text": "Motion detected at Front Door.",
+"t": 123.185,
+"dur": 1.58,
+"w0": 356
+},
+{
+"id": "r5d",
+"ch": "rule5",
+"text": "Then a second one.",
+"t": 125.215,
+"dur": 0.795,
+"w0": 361
+},
+{
+"id": "r5e",
+"ch": "rule5",
+"text": "Someone is at your door.",
+"t": 126.46,
+"dur": 1.035,
+"w0": 365
+},
+{
+"id": "r5f",
+"ch": "rule5",
+"text": "The thumbnail will be dark.",
+"t": 127.995,
+"dur": 1.495,
+"w0": 370
+},
+{
+"id": "r5g",
+"ch": "rule5",
+"text": "If you open it, the camera will show you, standing on your porch, holding your keys.",
+"t": 129.99,
+"dur": 5.075,
+"w0": 375
+},
+{
+"id": "r5h",
+"ch": "rule5",
+"text": "You are not on your porch.",
+"t": 135.765,
+"dur": 1.18,
+"w0": 391
+},
+{
+"id": "r5i",
+"ch": "rule5",
+"text": "Not yet.",
+"t": 137.445,
+"dur": 0.525,
+"w0": 397
+},
+{
+"id": "r6a",
+"ch": "rule6",
+"text": "Rule number six.",
+"t": 139.17,
+"dur": 0.975,
+"w0": 399
+},
+{
+"id": "r6b",
+"ch": "rule6",
+"text": "Hide the keys where your dog shows you.",
+"t": 141.045,
+"dur": 1.9,
+"w0": 402
+},
+{
+"id": "r6c",
+"ch": "rule6",
+"text": "Eventually, your dog will sit and stare at one spot.",
+"t": 143.265,
+"dur": 3.42,
+"w0": 410
+},
+{
+"id": "r6d",
+"ch": "rule6",
+"text": "A drawer.",
+"t": 147.085,
+"dur": 0.56,
+"w0": 420
+},
+{
+"id": "r6e",
+"ch": "rule6",
+"text": "A shoe.",
+"t": 147.945,
+"dur": 0.485,
+"w0": 422
+},
+{
+"id": "r6f",
+"ch": "rule6",
+"text": "The gap under the dryer.",
+"t": 148.73,
+"dur": 1.18,
+"w0": 424
+},
+{
+"id": "r6g",
+"ch": "rule6",
+"text": "Put the keys there.",
+"t": 150.36,
+"dur": 0.85,
+"w0": 429
+},
+{
+"id": "r6h",
+"ch": "rule6",
+"text": "Then lie down on the floor next to your dog and stay there.",
+"t": 151.61,
+"dur": 2.985,
+"w0": 433
+},
+{
+"id": "r6i",
+"ch": "rule6",
+"text": "Your dog will not fall asleep until it's safe.",
+"t": 155.095,
+"dur": 2.365,
+"w0": 446
+},
+{
+"id": "r7a",
+"ch": "rule7",
+"text": "Rule number seven.",
+"t": 158.76,
+"dur": 0.975,
+"w0": 455
+},
+{
+"id": "r7b",
+"ch": "rule7",
+"text": "In the morning, do not drive to work.",
+"t": 160.635,
+"dur": 1.955,
+"w0": 458
+},
+{
+"id": "r7c",
+"ch": "rule7",
+"text": "When the sun comes up, everything will look normal.",
+"t": 162.91,
+"dur": 2.585,
+"w0": 466
+},
+{
+"id": "r7d",
+"ch": "rule7",
+"text": "Your car will be locked.",
+"t": 165.895,
+"dur": 1.025,
+"w0": 475
+},
+{
+"id": "r7e",
+"ch": "rule7",
+"text": "The headlights will be off.",
+"t": 167.22,
+"dur": 1.13,
+"w0": 480
+},
+{
+"id": "r7f",
+"ch": "rule7",
+"text": "Take the bus.",
+"t": 168.75,
+"dur": 0.72,
+"w0": 485
+},
+{
+"id": "r7g",
+"ch": "rule7",
+"text": "Call a ride.",
+"t": 169.72,
+"dur": 0.625,
+"w0": 488
+},
+{
+"id": "r7h",
+"ch": "rule7",
+"text": "Walk.",
+"t": 170.595,
+"dur": 0.43,
+"w0": 491
+},
+{
+"id": "r7i",
+"ch": "rule7",
+"text": "Because when you finally check the dashboard, it will show forty-three more miles than last night.",
+"t": 171.525,
+"dur": 5.07,
+"w0": 492
+},
+{
+"id": "v1",
+"ch": "reveal",
+"text": "What the doorbell camera showed.",
+"t": 178.795,
+"dur": 1.44,
+"w0": 508
+},
+{
+"id": "v2",
+"ch": "reveal",
+"text": "Cam one, front door.",
+"t": 181.235,
+"dur": 1.355,
+"w0": 513
+},
+{
+"id": "v3",
+"ch": "reveal",
+"text": "Three-oh-seven AM.",
+"t": 183.09,
+"dur": 1.64,
+"w0": 517
+},
+{
+"id": "v4",
+"ch": "reveal",
+"text": "Your car pulls out of the driveway with its headlights off.",
+"t": 185.18,
+"dur": 2.66,
+"w0": 519
+},
+{
+"id": "v5",
+"ch": "reveal",
+"text": "Four-fifty-two AM.",
+"t": 188.54,
+"dur": 1.6,
+"w0": 530
+},
+{
+"id": "v6",
+"ch": "reveal",
+"text": "It pulls back in.",
+"t": 190.59,
+"dur": 0.865,
+"w0": 532
+},
+{
+"id": "v7",
+"ch": "reveal",
+"text": "The driver's door opens.",
+"t": 191.955,
+"dur": 1.36,
+"w0": 536
+},
+{
+"id": "v8",
+"ch": "reveal",
+"text": "Someone walks up to your front door, holding a set of keys that look exactly like yours.",
+"t": 193.915,
+"dur": 4.785,
+"w0": 540
+},
+{
+"id": "v9",
+"ch": "reveal",
+"text": "And tries them in the lock.",
+"t": 199.3,
+"dur": 1.19,
+"w0": 557
+},
+{
+"id": "v10",
+"ch": "reveal",
+"text": "They don't fit.",
+"t": 201.59,
+"dur": 0.675,
+"w0": 563
+},
+{
+"id": "v11",
+"ch": "reveal",
+"text": "Because your dog hid the real ones.",
+"t": 203.865,
+"dur": 1.79,
+"w0": 566
+},
+{
+"id": "o1",
+"ch": "reveal",
+"text": "So if your dog ever brings you your car keys at 3AM\u2026 thank it.",
+"t": 206.855,
+"dur": 4.195,
+"w0": 573
+},
+{
+"id": "o2",
+"ch": "reveal",
+"text": "Then don't drive.",
+"t": 211.6,
+"dur": 0.83,
+"w0": 587
+}
+],
+"words": [
+{
+"text": "If",
+"t": 2.305,
+"id": "h1"
+},
+{
+"text": "your",
+"t": 2.404,
+"id": "h1"
+},
+{
+"text": "dog",
+"t": 2.535,
+"id": "h1"
+},
+{
+"text": "ever",
+"t": 3.1,
+"id": "h1"
+},
+{
+"text": "wakes",
+"t": 3.329,
+"id": "h1"
+},
+{
+"text": "you",
+"t": 3.589,
+"id": "h1"
+},
+{
+"text": "up",
+"t": 3.732,
+"id": "h1"
+},
+{
+"text": "at",
+"t": 3.876,
+"id": "h1"
+},
+{
+"text": "three",
+"t": 3.98,
+"id": "h1"
+},
+{
+"text": "in",
+"t": 4.227,
+"id": "h1"
+},
+{
+"text": "the",
+"t": 4.305,
+"id": "h1"
+},
+{
+"text": "morning",
+"t": 4.384,
+"id": "h1"
+},
+{
+"text": "and",
+"t": 5.115,
+"id": "h1"
+},
+{
+"text": "drops",
+"t": 5.178,
+"id": "h1"
+},
+{
+"text": "your",
+"t": 5.516,
+"id": "h1"
+},
+{
+"text": "car",
+"t": 5.621,
+"id": "h1"
+},
+{
+"text": "keys",
+"t": 5.881,
+"id": "h1"
+},
+{
+"text": "on",
+"t": 6.154,
+"id": "h1"
+},
+{
+"text": "your",
+"t": 6.272,
+"id": "h1"
+},
+{
+"text": "bed,",
+"t": 6.402,
+"id": "h1"
+},
+{
+"text": "do",
+"t": 7.105,
+"id": "h1"
+},
+{
+"text": "not",
+"t": 7.183,
+"id": "h1"
+},
+{
+"text": "drive.",
+"t": 7.43,
+"id": "h1"
+},
+{
+"text": "Don't",
+"t": 8.34,
+"id": "h2"
+},
+{
+"text": "turn",
+"t": 8.493,
+"id": "h2"
+},
+{
+"text": "on",
+"t": 8.754,
+"id": "h2"
+},
+{
+"text": "the",
+"t": 8.845,
+"id": "h2"
+},
+{
+"text": "hallway",
+"t": 8.923,
+"id": "h2"
+},
+{
+"text": "light.",
+"t": 9.288,
+"id": "h2"
+},
+{
+"text": "Don't",
+"t": 10.095,
+"id": "h3"
+},
+{
+"text": "hang",
+"t": 10.235,
+"id": "h3"
+},
+{
+"text": "the",
+"t": 10.457,
+"id": "h3"
+},
+{
+"text": "keys",
+"t": 10.561,
+"id": "h3"
+},
+{
+"text": "back",
+"t": 10.886,
+"id": "h3"
+},
+{
+"text": "on",
+"t": 11.173,
+"id": "h3"
+},
+{
+"text": "the",
+"t": 11.264,
+"id": "h3"
+},
+{
+"text": "hook.",
+"t": 11.342,
+"id": "h3"
+},
+{
+"text": "And",
+"t": 12.1,
+"id": "h4"
+},
+{
+"text": "whatever",
+"t": 12.183,
+"id": "h4"
+},
+{
+"text": "you",
+"t": 12.574,
+"id": "h4"
+},
+{
+"text": "do,",
+"t": 12.717,
+"id": "h4"
+},
+{
+"text": "do",
+"t": 13.405,
+"id": "h4"
+},
+{
+"text": "not",
+"t": 13.472,
+"id": "h4"
+},
+{
+"text": "get",
+"t": 13.694,
+"id": "h4"
+},
+{
+"text": "in",
+"t": 13.837,
+"id": "h4"
+},
+{
+"text": "the",
+"t": 13.902,
+"id": "h4"
+},
+{
+"text": "car.",
+"t": 13.993,
+"id": "h4"
+},
+{
+"text": "I'm",
+"t": 15.275,
+"id": "h5"
+},
+{
+"text": "not",
+"t": 15.34,
+"id": "h5"
+},
+{
+"text": "talking",
+"t": 15.523,
+"id": "h5"
+},
+{
+"text": "about",
+"t": 15.861,
+"id": "h5"
+},
+{
+"text": "a",
+"t": 16.083,
+"id": "h5"
+},
+{
+"text": "dog",
+"t": 16.135,
+"id": "h5"
+},
+{
+"text": "that",
+"t": 16.486,
+"id": "h5"
+},
+{
+"text": "wants",
+"t": 16.616,
+"id": "h5"
+},
+{
+"text": "a",
+"t": 16.838,
+"id": "h5"
+},
+{
+"text": "walk.",
+"t": 16.916,
+"id": "h5"
+},
+{
+"text": "I'm",
+"t": 17.745,
+"id": "h6"
+},
+{
+"text": "talking",
+"t": 17.836,
+"id": "h6"
+},
+{
+"text": "about",
+"t": 18.175,
+"id": "h6"
+},
+{
+"text": "a",
+"t": 18.383,
+"id": "h6"
+},
+{
+"text": "dog",
+"t": 18.448,
+"id": "h6"
+},
+{
+"text": "that",
+"t": 18.865,
+"id": "h6"
+},
+{
+"text": "is",
+"t": 19.008,
+"id": "h6"
+},
+{
+"text": "completely",
+"t": 19.125,
+"id": "h6"
+},
+{
+"text": "silent.",
+"t": 19.685,
+"id": "h6"
+},
+{
+"text": "Its",
+"t": 20.585,
+"id": "h7"
+},
+{
+"text": "tail",
+"t": 20.702,
+"id": "h7"
+},
+{
+"text": "isn't",
+"t": 21.028,
+"id": "h7"
+},
+{
+"text": "moving.",
+"t": 21.249,
+"id": "h7"
+},
+{
+"text": "It's",
+"t": 22.025,
+"id": "h8"
+},
+{
+"text": "sitting",
+"t": 22.134,
+"id": "h8"
+},
+{
+"text": "by",
+"t": 22.395,
+"id": "h8"
+},
+{
+"text": "your",
+"t": 22.551,
+"id": "h8"
+},
+{
+"text": "bed,",
+"t": 22.733,
+"id": "h8"
+},
+{
+"text": "keys",
+"t": 23.615,
+"id": "h8"
+},
+{
+"text": "at",
+"t": 23.814,
+"id": "h8"
+},
+{
+"text": "your",
+"t": 23.892,
+"id": "h8"
+},
+{
+"text": "feet,",
+"t": 24.022,
+"id": "h8"
+},
+{
+"text": "staring",
+"t": 24.74,
+"id": "h8"
+},
+{
+"text": "at",
+"t": 25.103,
+"id": "h8"
+},
+{
+"text": "the",
+"t": 25.194,
+"id": "h8"
+},
+{
+"text": "front",
+"t": 25.285,
+"id": "h8"
+},
+{
+"text": "door.",
+"t": 25.572,
+"id": "h8"
+},
+{
+"text": "Not",
+"t": 26.465,
+"id": "h9"
+},
+{
+"text": "at",
+"t": 26.592,
+"id": "h9"
+},
+{
+"text": "you.",
+"t": 26.697,
+"id": "h9"
+},
+{
+"text": "At",
+"t": 27.42,
+"id": "h10"
+},
+{
+"text": "the",
+"t": 27.503,
+"id": "h10"
+},
+{
+"text": "door.",
+"t": 27.595,
+"id": "h10"
+},
+{
+"text": "If",
+"t": 28.82,
+"id": "h11"
+},
+{
+"text": "it's",
+"t": 28.924,
+"id": "h11"
+},
+{
+"text": "still",
+"t": 29.055,
+"id": "h11"
+},
+{
+"text": "staring",
+"t": 29.367,
+"id": "h11"
+},
+{
+"text": "by",
+"t": 29.784,
+"id": "h11"
+},
+{
+"text": "the",
+"t": 29.914,
+"id": "h11"
+},
+{
+"text": "time",
+"t": 30.018,
+"id": "h11"
+},
+{
+"text": "you",
+"t": 30.318,
+"id": "h11"
+},
+{
+"text": "count",
+"t": 30.435,
+"id": "h11"
+},
+{
+"text": "to",
+"t": 30.734,
+"id": "h11"
+},
+{
+"text": "ten,",
+"t": 30.799,
+"id": "h11"
+},
+{
+"text": "you",
+"t": 31.595,
+"id": "h11"
+},
+{
+"text": "need",
+"t": 31.672,
+"id": "h11"
+},
+{
+"text": "to",
+"t": 31.841,
+"id": "h11"
+},
+{
+"text": "follow",
+"t": 31.932,
+"id": "h11"
+},
+{
+"text": "these",
+"t": 32.31,
+"id": "h11"
+},
+{
+"text": "seven",
+"t": 32.557,
+"id": "h11"
+},
+{
+"text": "rules.",
+"t": 32.948,
+"id": "h11"
+},
+{
+"text": "Rule",
+"t": 34.475,
+"id": "r1a"
+},
+{
+"text": "number",
+"t": 34.636,
+"id": "r1a"
+},
+{
+"text": "one.",
+"t": 34.871,
+"id": "r1a"
+},
+{
+"text": "Do",
+"t": 36.09,
+"id": "r1b"
+},
+{
+"text": "not",
+"t": 36.147,
+"id": "r1b"
+},
+{
+"text": "turn",
+"t": 36.343,
+"id": "r1b"
+},
+{
+"text": "on",
+"t": 36.551,
+"id": "r1b"
+},
+{
+"text": "any",
+"t": 36.707,
+"id": "r1b"
+},
+{
+"text": "lights.",
+"t": 36.863,
+"id": "r1b"
+},
+{
+"text": "I",
+"t": 37.82,
+"id": "r1c"
+},
+{
+"text": "know",
+"t": 37.859,
+"id": "r1c"
+},
+{
+"text": "you'll",
+"t": 38.029,
+"id": "r1c"
+},
+{
+"text": "want",
+"t": 38.172,
+"id": "r1c"
+},
+{
+"text": "to",
+"t": 38.315,
+"id": "r1c"
+},
+{
+"text": "see.",
+"t": 38.367,
+"id": "r1c"
+},
+{
+"text": "Don't.",
+"t": 39.175,
+"id": "r1d"
+},
+{
+"text": "Your",
+"t": 40.115,
+"id": "r1e"
+},
+{
+"text": "dog",
+"t": 40.224,
+"id": "r1e"
+},
+{
+"text": "brought",
+"t": 40.641,
+"id": "r1e"
+},
+{
+"text": "you",
+"t": 40.888,
+"id": "r1e"
+},
+{
+"text": "the",
+"t": 40.993,
+"id": "r1e"
+},
+{
+"text": "keys",
+"t": 41.11,
+"id": "r1e"
+},
+{
+"text": "in",
+"t": 41.566,
+"id": "r1e"
+},
+{
+"text": "the",
+"t": 41.644,
+"id": "r1e"
+},
+{
+"text": "dark",
+"t": 41.761,
+"id": "r1e"
+},
+{
+"text": "for",
+"t": 42.047,
+"id": "r1e"
+},
+{
+"text": "a",
+"t": 42.217,
+"id": "r1e"
+},
+{
+"text": "reason.",
+"t": 42.269,
+"id": "r1e"
+},
+{
+"text": "Something",
+"t": 43.08,
+"id": "r1f"
+},
+{
+"text": "outside",
+"t": 43.396,
+"id": "r1f"
+},
+{
+"text": "is",
+"t": 44.1,
+"id": "r1f"
+},
+{
+"text": "watching",
+"t": 44.203,
+"id": "r1f"
+},
+{
+"text": "for",
+"t": 44.646,
+"id": "r1f"
+},
+{
+"text": "a",
+"t": 44.802,
+"id": "r1f"
+},
+{
+"text": "lit",
+"t": 44.867,
+"id": "r1f"
+},
+{
+"text": "window.",
+"t": 45.101,
+"id": "r1f"
+},
+{
+"text": "Right",
+"t": 46.145,
+"id": "r1g"
+},
+{
+"text": "now,",
+"t": 46.311,
+"id": "r1g"
+},
+{
+"text": "your",
+"t": 46.935,
+"id": "r1g"
+},
+{
+"text": "house",
+"t": 47.041,
+"id": "r1g"
+},
+{
+"text": "looks",
+"t": 47.353,
+"id": "r1g"
+},
+{
+"text": "asleep.",
+"t": 47.601,
+"id": "r1g"
+},
+{
+"text": "Keep",
+"t": 48.51,
+"id": "r1h"
+},
+{
+"text": "it",
+"t": 48.592,
+"id": "r1h"
+},
+{
+"text": "that",
+"t": 48.684,
+"id": "r1h"
+},
+{
+"text": "way.",
+"t": 48.853,
+"id": "r1h"
+},
+{
+"text": "Rule",
+"t": 50.185,
+"id": "r2a"
+},
+{
+"text": "number",
+"t": 50.36,
+"id": "r2a"
+},
+{
+"text": "two.",
+"t": 50.62,
+"id": "r2a"
+},
+{
+"text": "Pick",
+"t": 51.92,
+"id": "r2b"
+},
+{
+"text": "up",
+"t": 52.036,
+"id": "r2b"
+},
+{
+"text": "the",
+"t": 52.167,
+"id": "r2b"
+},
+{
+"text": "keys,",
+"t": 52.271,
+"id": "r2b"
+},
+{
+"text": "but",
+"t": 53.085,
+"id": "r2b"
+},
+{
+"text": "don't",
+"t": 53.156,
+"id": "r2b"
+},
+{
+"text": "let",
+"t": 53.391,
+"id": "r2b"
+},
+{
+"text": "them",
+"t": 53.573,
+"id": "r2b"
+},
+{
+"text": "make",
+"t": 53.703,
+"id": "r2b"
+},
+{
+"text": "a",
+"t": 53.885,
+"id": "r2b"
+},
+{
+"text": "sound.",
+"t": 53.938,
+"id": "r2b"
+},
+{
+"text": "Close",
+"t": 54.865,
+"id": "r2c"
+},
+{
+"text": "your",
+"t": 55.042,
+"id": "r2c"
+},
+{
+"text": "whole",
+"t": 55.172,
+"id": "r2c"
+},
+{
+"text": "hand",
+"t": 55.432,
+"id": "r2c"
+},
+{
+"text": "around",
+"t": 55.68,
+"id": "r2c"
+},
+{
+"text": "them.",
+"t": 56.018,
+"id": "r2c"
+},
+{
+"text": "Dogs",
+"t": 56.76,
+"id": "r2d"
+},
+{
+"text": "hear",
+"t": 57.005,
+"id": "r2d"
+},
+{
+"text": "things",
+"t": 57.213,
+"id": "r2d"
+},
+{
+"text": "we",
+"t": 57.499,
+"id": "r2d"
+},
+{
+"text": "can't,",
+"t": 57.63,
+"id": "r2d"
+},
+{
+"text": "and",
+"t": 58.395,
+"id": "r2d"
+},
+{
+"text": "whatever",
+"t": 58.476,
+"id": "r2d"
+},
+{
+"text": "is",
+"t": 58.867,
+"id": "r2d"
+},
+{
+"text": "outside",
+"t": 59.01,
+"id": "r2d"
+},
+{
+"text": "hears",
+"t": 59.544,
+"id": "r2d"
+},
+{
+"text": "what",
+"t": 59.83,
+"id": "r2d"
+},
+{
+"text": "dogs",
+"t": 59.986,
+"id": "r2d"
+},
+{
+"text": "hear.",
+"t": 60.338,
+"id": "r2d"
+},
+{
+"text": "If",
+"t": 61.24,
+"id": "r2e"
+},
+{
+"text": "the",
+"t": 61.336,
+"id": "r2e"
+},
+{
+"text": "keys",
+"t": 61.428,
+"id": "r2e"
+},
+{
+"text": "jingle,",
+"t": 61.779,
+"id": "r2e"
+},
+{
+"text": "your",
+"t": 62.55,
+"id": "r2e"
+},
+{
+"text": "dog",
+"t": 62.651,
+"id": "r2e"
+},
+{
+"text": "will",
+"t": 62.951,
+"id": "r2e"
+},
+{
+"text": "flatten",
+"t": 63.081,
+"id": "r2e"
+},
+{
+"text": "its",
+"t": 63.55,
+"id": "r2e"
+},
+{
+"text": "ears.",
+"t": 63.706,
+"id": "r2e"
+},
+{
+"text": "That",
+"t": 64.795,
+"id": "r2f"
+},
+{
+"text": "means",
+"t": 64.912,
+"id": "r2f"
+},
+{
+"text": "something",
+"t": 65.147,
+"id": "r2f"
+},
+{
+"text": "heard",
+"t": 65.472,
+"id": "r2f"
+},
+{
+"text": "it,",
+"t": 65.733,
+"id": "r2f"
+},
+{
+"text": "and",
+"t": 66.15,
+"id": "r2f"
+},
+{
+"text": "answered.",
+"t": 66.241,
+"id": "r2f"
+},
+{
+"text": "Rule",
+"t": 67.87,
+"id": "r3a"
+},
+{
+"text": "number",
+"t": 68.076,
+"id": "r3a"
+},
+{
+"text": "three.",
+"t": 68.336,
+"id": "r3a"
+},
+{
+"text": "Follow",
+"t": 69.66,
+"id": "r3b"
+},
+{
+"text": "your",
+"t": 69.838,
+"id": "r3b"
+},
+{
+"text": "dog,",
+"t": 69.968,
+"id": "r3b"
+},
+{
+"text": "not",
+"t": 70.68,
+"id": "r3b"
+},
+{
+"text": "the",
+"t": 70.84,
+"id": "r3b"
+},
+{
+"text": "hallway.",
+"t": 70.918,
+"id": "r3b"
+},
+{
+"text": "Your",
+"t": 71.79,
+"id": "r3c"
+},
+{
+"text": "dog",
+"t": 71.873,
+"id": "r3c"
+},
+{
+"text": "will",
+"t": 72.121,
+"id": "r3c"
+},
+{
+"text": "stand",
+"t": 72.225,
+"id": "r3c"
+},
+{
+"text": "up",
+"t": 72.576,
+"id": "r3c"
+},
+{
+"text": "and",
+"t": 72.865,
+"id": "r3c"
+},
+{
+"text": "walk.",
+"t": 72.98,
+"id": "r3c"
+},
+{
+"text": "It",
+"t": 73.795,
+"id": "r3d"
+},
+{
+"text": "won't",
+"t": 73.886,
+"id": "r3d"
+},
+{
+"text": "go",
+"t": 74.069,
+"id": "r3d"
+},
+{
+"text": "to",
+"t": 74.186,
+"id": "r3d"
+},
+{
+"text": "the",
+"t": 74.264,
+"id": "r3d"
+},
+{
+"text": "front",
+"t": 74.368,
+"id": "r3d"
+},
+{
+"text": "door.",
+"t": 74.629,
+"id": "r3d"
+},
+{
+"text": "It",
+"t": 75.36,
+"id": "r3e"
+},
+{
+"text": "will",
+"t": 75.412,
+"id": "r3e"
+},
+{
+"text": "go",
+"t": 75.53,
+"id": "r3e"
+},
+{
+"text": "somewhere",
+"t": 75.725,
+"id": "r3e"
+},
+{
+"text": "strange.",
+"t": 76.089,
+"id": "r3e"
+},
+{
+"text": "The",
+"t": 77.15,
+"id": "r3f"
+},
+{
+"text": "laundry",
+"t": 77.207,
+"id": "r3f"
+},
+{
+"text": "room.",
+"t": 77.637,
+"id": "r3f"
+},
+{
+"text": "The",
+"t": 78.285,
+"id": "r3g"
+},
+{
+"text": "back",
+"t": 78.332,
+"id": "r3g"
+},
+{
+"text": "bedroom.",
+"t": 78.619,
+"id": "r3g"
+},
+{
+"text": "The",
+"t": 79.41,
+"id": "r3h"
+},
+{
+"text": "bathroom.",
+"t": 79.47,
+"id": "r3h"
+},
+{
+"text": "Follow",
+"t": 80.47,
+"id": "r3i"
+},
+{
+"text": "it.",
+"t": 80.707,
+"id": "r3i"
+},
+{
+"text": "Every",
+"t": 81.32,
+"id": "r3j"
+},
+{
+"text": "step",
+"t": 81.517,
+"id": "r3j"
+},
+{
+"text": "it",
+"t": 81.775,
+"id": "r3j"
+},
+{
+"text": "takes",
+"t": 81.878,
+"id": "r3j"
+},
+{
+"text": "is",
+"t": 82.29,
+"id": "r3j"
+},
+{
+"text": "a",
+"t": 82.419,
+"id": "r3j"
+},
+{
+"text": "floorboard",
+"t": 82.484,
+"id": "r3j"
+},
+{
+"text": "that",
+"t": 83.255,
+"id": "r3j"
+},
+{
+"text": "doesn't",
+"t": 83.386,
+"id": "r3j"
+},
+{
+"text": "creak.",
+"t": 83.682,
+"id": "r3j"
+},
+{
+"text": "If",
+"t": 84.575,
+"id": "r3k"
+},
+{
+"text": "your",
+"t": 84.658,
+"id": "r3k"
+},
+{
+"text": "dog",
+"t": 84.763,
+"id": "r3k"
+},
+{
+"text": "stops,",
+"t": 85.023,
+"id": "r3k"
+},
+{
+"text": "you",
+"t": 85.78,
+"id": "r3k"
+},
+{
+"text": "stop.",
+"t": 85.83,
+"id": "r3k"
+},
+{
+"text": "The",
+"t": 87.45,
+"id": "s1"
+},
+{
+"text": "headlights",
+"t": 87.494,
+"id": "s1"
+},
+{
+"text": "in",
+"t": 88.028,
+"id": "s1"
+},
+{
+"text": "the",
+"t": 88.106,
+"id": "s1"
+},
+{
+"text": "driveway.",
+"t": 88.184,
+"id": "s1"
+},
+{
+"text": "Somewhere",
+"t": 89.9,
+"id": "s2"
+},
+{
+"text": "around",
+"t": 90.247,
+"id": "s2"
+},
+{
+"text": "now,",
+"t": 90.598,
+"id": "s2"
+},
+{
+"text": "you'll",
+"t": 91.265,
+"id": "s2"
+},
+{
+"text": "see",
+"t": 91.38,
+"id": "s2"
+},
+{
+"text": "light",
+"t": 91.64,
+"id": "s2"
+},
+{
+"text": "through",
+"t": 92.21,
+"id": "s2"
+},
+{
+"text": "the",
+"t": 92.278,
+"id": "s2"
+},
+{
+"text": "blinds.",
+"t": 92.382,
+"id": "s2"
+},
+{
+"text": "Headlights.",
+"t": 93.435,
+"id": "s3"
+},
+{
+"text": "They're",
+"t": 94.52,
+"id": "s4"
+},
+{
+"text": "coming",
+"t": 94.619,
+"id": "s4"
+},
+{
+"text": "from",
+"t": 94.919,
+"id": "s4"
+},
+{
+"text": "your",
+"t": 95.088,
+"id": "s4"
+},
+{
+"text": "own",
+"t": 95.244,
+"id": "s4"
+},
+{
+"text": "driveway.",
+"t": 95.427,
+"id": "s4"
+},
+{
+"text": "Your",
+"t": 96.53,
+"id": "s5"
+},
+{
+"text": "car",
+"t": 96.621,
+"id": "s5"
+},
+{
+"text": "is",
+"t": 96.843,
+"id": "s5"
+},
+{
+"text": "parked",
+"t": 96.96,
+"id": "s5"
+},
+{
+"text": "exactly",
+"t": 97.298,
+"id": "s5"
+},
+{
+"text": "where",
+"t": 97.858,
+"id": "s5"
+},
+{
+"text": "you",
+"t": 98.015,
+"id": "s5"
+},
+{
+"text": "left",
+"t": 98.132,
+"id": "s5"
+},
+{
+"text": "it.",
+"t": 98.431,
+"id": "s5"
+},
+{
+"text": "The",
+"t": 99.015,
+"id": "s6"
+},
+{
+"text": "engine",
+"t": 99.08,
+"id": "s6"
+},
+{
+"text": "is",
+"t": 99.38,
+"id": "s6"
+},
+{
+"text": "off.",
+"t": 99.51,
+"id": "s6"
+},
+{
+"text": "The",
+"t": 100.225,
+"id": "s7"
+},
+{
+"text": "keys",
+"t": 100.272,
+"id": "s7"
+},
+{
+"text": "are",
+"t": 100.624,
+"id": "s7"
+},
+{
+"text": "in",
+"t": 100.728,
+"id": "s7"
+},
+{
+"text": "your",
+"t": 100.806,
+"id": "s7"
+},
+{
+"text": "hand.",
+"t": 100.923,
+"id": "s7"
+},
+{
+"text": "But",
+"t": 102.015,
+"id": "s8"
+},
+{
+"text": "the",
+"t": 102.075,
+"id": "s8"
+},
+{
+"text": "headlights",
+"t": 102.166,
+"id": "s8"
+},
+{
+"text": "are",
+"t": 102.596,
+"id": "s8"
+},
+{
+"text": "on.",
+"t": 102.739,
+"id": "s8"
+},
+{
+"text": "Rule",
+"t": 104.24,
+"id": "r4a"
+},
+{
+"text": "number",
+"t": 104.421,
+"id": "r4a"
+},
+{
+"text": "four.",
+"t": 104.66,
+"id": "r4a"
+},
+{
+"text": "Do",
+"t": 106.005,
+"id": "r4b"
+},
+{
+"text": "not",
+"t": 106.067,
+"id": "r4b"
+},
+{
+"text": "look",
+"t": 106.263,
+"id": "r4b"
+},
+{
+"text": "at",
+"t": 106.445,
+"id": "r4b"
+},
+{
+"text": "your",
+"t": 106.536,
+"id": "r4b"
+},
+{
+"text": "car.",
+"t": 106.666,
+"id": "r4b"
+},
+{
+"text": "It",
+"t": 107.41,
+"id": "r4c"
+},
+{
+"text": "will",
+"t": 107.48,
+"id": "r4c"
+},
+{
+"text": "flash",
+"t": 107.598,
+"id": "r4c"
+},
+{
+"text": "its",
+"t": 108.04,
+"id": "r4c"
+},
+{
+"text": "lights",
+"t": 108.183,
+"id": "r4c"
+},
+{
+"text": "twice,",
+"t": 108.509,
+"id": "r4c"
+},
+{
+"text": "like",
+"t": 109.39,
+"id": "r4c"
+},
+{
+"text": "it's",
+"t": 109.512,
+"id": "r4c"
+},
+{
+"text": "unlocking.",
+"t": 109.642,
+"id": "r4c"
+},
+{
+"text": "Like",
+"t": 110.61,
+"id": "r4d"
+},
+{
+"text": "it's",
+"t": 110.719,
+"id": "r4d"
+},
+{
+"text": "ready",
+"t": 110.85,
+"id": "r4d"
+},
+{
+"text": "for",
+"t": 111.058,
+"id": "r4d"
+},
+{
+"text": "you.",
+"t": 111.266,
+"id": "r4d"
+},
+{
+"text": "The",
+"t": 112.15,
+"id": "r4e"
+},
+{
+"text": "people",
+"t": 112.197,
+"id": "r4e"
+},
+{
+"text": "who",
+"t": 112.497,
+"id": "r4e"
+},
+{
+"text": "looked",
+"t": 112.627,
+"id": "r4e"
+},
+{
+"text": "say",
+"t": 112.874,
+"id": "r4e"
+},
+{
+"text": "the",
+"t": 113.109,
+"id": "r4e"
+},
+{
+"text": "driver's",
+"t": 113.213,
+"id": "r4e"
+},
+{
+"text": "seat",
+"t": 113.682,
+"id": "r4e"
+},
+{
+"text": "wasn't",
+"t": 114.007,
+"id": "r4e"
+},
+{
+"text": "empty.",
+"t": 114.294,
+"id": "r4e"
+},
+{
+"text": "Keep",
+"t": 115.475,
+"id": "r4f"
+},
+{
+"text": "your",
+"t": 115.586,
+"id": "r4f"
+},
+{
+"text": "eyes",
+"t": 115.717,
+"id": "r4f"
+},
+{
+"text": "on",
+"t": 115.977,
+"id": "r4f"
+},
+{
+"text": "your",
+"t": 116.081,
+"id": "r4f"
+},
+{
+"text": "dog.",
+"t": 116.185,
+"id": "r4f"
+},
+{
+"text": "Rule",
+"t": 117.745,
+"id": "r5a"
+},
+{
+"text": "number",
+"t": 117.928,
+"id": "r5a"
+},
+{
+"text": "five.",
+"t": 118.162,
+"id": "r5a"
+},
+{
+"text": "If",
+"t": 119.515,
+"id": "r5b"
+},
+{
+"text": "your",
+"t": 119.619,
+"id": "r5b"
+},
+{
+"text": "phone",
+"t": 119.763,
+"id": "r5b"
+},
+{
+"text": "shows",
+"t": 120.036,
+"id": "r5b"
+},
+{
+"text": "a",
+"t": 120.323,
+"id": "r5b"
+},
+{
+"text": "doorbell",
+"t": 120.414,
+"id": "r5b"
+},
+{
+"text": "notification,",
+"t": 120.856,
+"id": "r5b"
+},
+{
+"text": "do",
+"t": 121.96,
+"id": "r5b"
+},
+{
+"text": "not",
+"t": 122.015,
+"id": "r5b"
+},
+{
+"text": "open",
+"t": 122.25,
+"id": "r5b"
+},
+{
+"text": "it.",
+"t": 122.523,
+"id": "r5b"
+},
+{
+"text": "Motion",
+"t": 123.185,
+"id": "r5c"
+},
+{
+"text": "detected",
+"t": 123.516,
+"id": "r5c"
+},
+{
+"text": "at",
+"t": 123.985,
+"id": "r5c"
+},
+{
+"text": "Front",
+"t": 124.076,
+"id": "r5c"
+},
+{
+"text": "Door.",
+"t": 124.349,
+"id": "r5c"
+},
+{
+"text": "Then",
+"t": 125.22,
+"id": "r5d"
+},
+{
+"text": "a",
+"t": 125.306,
+"id": "r5d"
+},
+{
+"text": "second",
+"t": 125.358,
+"id": "r5d"
+},
+{
+"text": "one.",
+"t": 125.723,
+"id": "r5d"
+},
+{
+"text": "Someone",
+"t": 126.465,
+"id": "r5e"
+},
+{
+"text": "is",
+"t": 126.721,
+"id": "r5e"
+},
+{
+"text": "at",
+"t": 126.851,
+"id": "r5e"
+},
+{
+"text": "your",
+"t": 126.955,
+"id": "r5e"
+},
+{
+"text": "door.",
+"t": 127.072,
+"id": "r5e"
+},
+{
+"text": "The",
+"t": 128.0,
+"id": "r5f"
+},
+{
+"text": "thumbnail",
+"t": 128.06,
+"id": "r5f"
+},
+{
+"text": "will",
+"t": 128.78,
+"id": "r5f"
+},
+{
+"text": "be",
+"t": 128.868,
+"id": "r5f"
+},
+{
+"text": "dark.",
+"t": 128.985,
+"id": "r5f"
+},
+{
+"text": "If",
+"t": 129.99,
+"id": "r5g"
+},
+{
+"text": "you",
+"t": 130.094,
+"id": "r5g"
+},
+{
+"text": "open",
+"t": 130.251,
+"id": "r5g"
+},
+{
+"text": "it,",
+"t": 130.563,
+"id": "r5g"
+},
+{
+"text": "the",
+"t": 131.035,
+"id": "r5g"
+},
+{
+"text": "camera",
+"t": 131.071,
+"id": "r5g"
+},
+{
+"text": "will",
+"t": 131.475,
+"id": "r5g"
+},
+{
+"text": "show",
+"t": 131.605,
+"id": "r5g"
+},
+{
+"text": "you,",
+"t": 131.904,
+"id": "r5g"
+},
+{
+"text": "standing",
+"t": 132.495,
+"id": "r5g"
+},
+{
+"text": "on",
+"t": 132.92,
+"id": "r5g"
+},
+{
+"text": "your",
+"t": 133.024,
+"id": "r5g"
+},
+{
+"text": "porch,",
+"t": 133.167,
+"id": "r5g"
+},
+{
+"text": "holding",
+"t": 134.11,
+"id": "r5g"
+},
+{
+"text": "your",
+"t": 134.352,
+"id": "r5g"
+},
+{
+"text": "keys.",
+"t": 134.482,
+"id": "r5g"
+},
+{
+"text": "You",
+"t": 135.77,
+"id": "r5h"
+},
+{
+"text": "are",
+"t": 135.84,
+"id": "r5h"
+},
+{
+"text": "not",
+"t": 135.931,
+"id": "r5h"
+},
+{
+"text": "on",
+"t": 136.153,
+"id": "r5h"
+},
+{
+"text": "your",
+"t": 136.257,
+"id": "r5h"
+},
+{
+"text": "porch.",
+"t": 136.387,
+"id": "r5h"
+},
+{
+"text": "Not",
+"t": 137.445,
+"id": "r5i"
+},
+{
+"text": "yet.",
+"t": 137.606,
+"id": "r5i"
+},
+{
+"text": "Rule",
+"t": 139.175,
+"id": "r6a"
+},
+{
+"text": "number",
+"t": 139.362,
+"id": "r6a"
+},
+{
+"text": "six.",
+"t": 139.597,
+"id": "r6a"
+},
+{
+"text": "Hide",
+"t": 141.045,
+"id": "r6b"
+},
+{
+"text": "the",
+"t": 141.249,
+"id": "r6b"
+},
+{
+"text": "keys",
+"t": 141.34,
+"id": "r6b"
+},
+{
+"text": "where",
+"t": 141.795,
+"id": "r6b"
+},
+{
+"text": "your",
+"t": 141.926,
+"id": "r6b"
+},
+{
+"text": "dog",
+"t": 142.03,
+"id": "r6b"
+},
+{
+"text": "shows",
+"t": 142.316,
+"id": "r6b"
+},
+{
+"text": "you.",
+"t": 142.642,
+"id": "r6b"
+},
+{
+"text": "Eventually,",
+"t": 143.265,
+"id": "r6c"
+},
+{
+"text": "your",
+"t": 144.17,
+"id": "r6c"
+},
+{
+"text": "dog",
+"t": 144.281,
+"id": "r6c"
+},
+{
+"text": "will",
+"t": 144.58,
+"id": "r6c"
+},
+{
+"text": "sit",
+"t": 144.711,
+"id": "r6c"
+},
+{
+"text": "and",
+"t": 145.43,
+"id": "r6c"
+},
+{
+"text": "stare",
+"t": 145.518,
+"id": "r6c"
+},
+{
+"text": "at",
+"t": 145.895,
+"id": "r6c"
+},
+{
+"text": "one",
+"t": 145.987,
+"id": "r6c"
+},
+{
+"text": "spot.",
+"t": 146.195,
+"id": "r6c"
+},
+{
+"text": "A",
+"t": 147.085,
+"id": "r6d"
+},
+{
+"text": "drawer.",
+"t": 147.134,
+"id": "r6d"
+},
+{
+"text": "A",
+"t": 147.95,
+"id": "r6e"
+},
+{
+"text": "shoe.",
+"t": 147.981,
+"id": "r6e"
+},
+{
+"text": "The",
+"t": 148.73,
+"id": "r6f"
+},
+{
+"text": "gap",
+"t": 148.787,
+"id": "r6f"
+},
+{
+"text": "under",
+"t": 149.139,
+"id": "r6f"
+},
+{
+"text": "the",
+"t": 149.308,
+"id": "r6f"
+},
+{
+"text": "dryer.",
+"t": 149.386,
+"id": "r6f"
+},
+{
+"text": "Put",
+"t": 150.385,
+"id": "r6g"
+},
+{
+"text": "the",
+"t": 150.454,
+"id": "r6g"
+},
+{
+"text": "keys",
+"t": 150.546,
+"id": "r6g"
+},
+{
+"text": "there.",
+"t": 150.871,
+"id": "r6g"
+},
+{
+"text": "Then",
+"t": 151.615,
+"id": "r6h"
+},
+{
+"text": "lie",
+"t": 151.74,
+"id": "r6h"
+},
+{
+"text": "down",
+"t": 151.91,
+"id": "r6h"
+},
+{
+"text": "on",
+"t": 152.196,
+"id": "r6h"
+},
+{
+"text": "the",
+"t": 152.287,
+"id": "r6h"
+},
+{
+"text": "floor",
+"t": 152.365,
+"id": "r6h"
+},
+{
+"text": "next",
+"t": 152.73,
+"id": "r6h"
+},
+{
+"text": "to",
+"t": 153.03,
+"id": "r6h"
+},
+{
+"text": "your",
+"t": 153.108,
+"id": "r6h"
+},
+{
+"text": "dog",
+"t": 153.225,
+"id": "r6h"
+},
+{
+"text": "and",
+"t": 153.88,
+"id": "r6h"
+},
+{
+"text": "stay",
+"t": 153.941,
+"id": "r6h"
+},
+{
+"text": "there.",
+"t": 154.214,
+"id": "r6h"
+},
+{
+"text": "Your",
+"t": 155.095,
+"id": "r6i"
+},
+{
+"text": "dog",
+"t": 155.186,
+"id": "r6i"
+},
+{
+"text": "will",
+"t": 155.46,
+"id": "r6i"
+},
+{
+"text": "not",
+"t": 155.59,
+"id": "r6i"
+},
+{
+"text": "fall",
+"t": 155.824,
+"id": "r6i"
+},
+{
+"text": "asleep",
+"t": 156.137,
+"id": "r6i"
+},
+{
+"text": "until",
+"t": 156.65,
+"id": "r6i"
+},
+{
+"text": "it's",
+"t": 156.905,
+"id": "r6i"
+},
+{
+"text": "safe.",
+"t": 157.035,
+"id": "r6i"
+},
+{
+"text": "Rule",
+"t": 158.76,
+"id": "r7a"
+},
+{
+"text": "number",
+"t": 159.013,
+"id": "r7a"
+},
+{
+"text": "seven.",
+"t": 159.299,
+"id": "r7a"
+},
+{
+"text": "In",
+"t": 160.635,
+"id": "r7b"
+},
+{
+"text": "the",
+"t": 160.697,
+"id": "r7b"
+},
+{
+"text": "morning,",
+"t": 160.775,
+"id": "r7b"
+},
+{
+"text": "do",
+"t": 161.515,
+"id": "r7b"
+},
+{
+"text": "not",
+"t": 161.583,
+"id": "r7b"
+},
+{
+"text": "drive",
+"t": 161.804,
+"id": "r7b"
+},
+{
+"text": "to",
+"t": 162.051,
+"id": "r7b"
+},
+{
+"text": "work.",
+"t": 162.156,
+"id": "r7b"
+},
+{
+"text": "When",
+"t": 162.91,
+"id": "r7c"
+},
+{
+"text": "the",
+"t": 162.988,
+"id": "r7c"
+},
+{
+"text": "sun",
+"t": 163.08,
+"id": "r7c"
+},
+{
+"text": "comes",
+"t": 163.366,
+"id": "r7c"
+},
+{
+"text": "up,",
+"t": 163.652,
+"id": "r7c"
+},
+{
+"text": "everything",
+"t": 164.285,
+"id": "r7c"
+},
+{
+"text": "will",
+"t": 164.681,
+"id": "r7c"
+},
+{
+"text": "look",
+"t": 164.824,
+"id": "r7c"
+},
+{
+"text": "normal.",
+"t": 164.994,
+"id": "r7c"
+},
+{
+"text": "Your",
+"t": 165.895,
+"id": "r7d"
+},
+{
+"text": "car",
+"t": 165.978,
+"id": "r7d"
+},
+{
+"text": "will",
+"t": 166.187,
+"id": "r7d"
+},
+{
+"text": "be",
+"t": 166.291,
+"id": "r7d"
+},
+{
+"text": "locked.",
+"t": 166.395,
+"id": "r7d"
+},
+{
+"text": "The",
+"t": 167.22,
+"id": "r7e"
+},
+{
+"text": "headlights",
+"t": 167.264,
+"id": "r7e"
+},
+{
+"text": "will",
+"t": 167.694,
+"id": "r7e"
+},
+{
+"text": "be",
+"t": 167.824,
+"id": "r7e"
+},
+{
+"text": "off.",
+"t": 168.006,
+"id": "r7e"
+},
+{
+"text": "Take",
+"t": 168.755,
+"id": "r7f"
+},
+{
+"text": "the",
+"t": 168.875,
+"id": "r7f"
+},
+{
+"text": "bus.",
+"t": 168.967,
+"id": "r7f"
+},
+{
+"text": "Call",
+"t": 169.72,
+"id": "r7g"
+},
+{
+"text": "a",
+"t": 169.86,
+"id": "r7g"
+},
+{
+"text": "ride.",
+"t": 169.9,
+"id": "r7g"
+},
+{
+"text": "Walk.",
+"t": 170.6,
+"id": "r7h"
+},
+{
+"text": "Because",
+"t": 171.525,
+"id": "r7i"
+},
+{
+"text": "when",
+"t": 171.755,
+"id": "r7i"
+},
+{
+"text": "you",
+"t": 171.898,
+"id": "r7i"
+},
+{
+"text": "finally",
+"t": 172.015,
+"id": "r7i"
+},
+{
+"text": "check",
+"t": 172.458,
+"id": "r7i"
+},
+{
+"text": "the",
+"t": 172.744,
+"id": "r7i"
+},
+{
+"text": "dashboard,",
+"t": 172.848,
+"id": "r7i"
+},
+{
+"text": "it",
+"t": 173.77,
+"id": "r7i"
+},
+{
+"text": "will",
+"t": 173.851,
+"id": "r7i"
+},
+{
+"text": "show",
+"t": 173.968,
+"id": "r7i"
+},
+{
+"text": "forty-three",
+"t": 174.255,
+"id": "r7i"
+},
+{
+"text": "more",
+"t": 174.958,
+"id": "r7i"
+},
+{
+"text": "miles",
+"t": 175.244,
+"id": "r7i"
+},
+{
+"text": "than",
+"t": 175.765,
+"id": "r7i"
+},
+{
+"text": "last",
+"t": 175.934,
+"id": "r7i"
+},
+{
+"text": "night.",
+"t": 176.286,
+"id": "r7i"
+},
+{
+"text": "What",
+"t": 178.8,
+"id": "v1"
+},
+{
+"text": "the",
+"t": 178.886,
+"id": "v1"
+},
+{
+"text": "doorbell",
+"t": 178.991,
+"id": "v1"
+},
+{
+"text": "camera",
+"t": 179.42,
+"id": "v1"
+},
+{
+"text": "showed.",
+"t": 179.772,
+"id": "v1"
+},
+{
+"text": "Cam",
+"t": 181.285,
+"id": "v2"
+},
+{
+"text": "one,",
+"t": 181.436,
+"id": "v2"
+},
+{
+"text": "front",
+"t": 182.035,
+"id": "v2"
+},
+{
+"text": "door.",
+"t": 182.191,
+"id": "v2"
+},
+{
+"text": "Three-oh-seven",
+"t": 183.1,
+"id": "v3"
+},
+{
+"text": "AM.",
+"t": 183.413,
+"id": "v3"
+},
+{
+"text": "Your",
+"t": 185.18,
+"id": "v4"
+},
+{
+"text": "car",
+"t": 185.284,
+"id": "v4"
+},
+{
+"text": "pulls",
+"t": 185.545,
+"id": "v4"
+},
+{
+"text": "out",
+"t": 185.896,
+"id": "v4"
+},
+{
+"text": "of",
+"t": 186.014,
+"id": "v4"
+},
+{
+"text": "the",
+"t": 186.079,
+"id": "v4"
+},
+{
+"text": "driveway",
+"t": 186.17,
+"id": "v4"
+},
+{
+"text": "with",
+"t": 186.73,
+"id": "v4"
+},
+{
+"text": "its",
+"t": 186.912,
+"id": "v4"
+},
+{
+"text": "headlights",
+"t": 187.042,
+"id": "v4"
+},
+{
+"text": "off.",
+"t": 187.485,
+"id": "v4"
+},
+{
+"text": "Four-fifty-two",
+"t": 188.54,
+"id": "v5"
+},
+{
+"text": "AM.",
+"t": 189.046,
+"id": "v5"
+},
+{
+"text": "It",
+"t": 190.59,
+"id": "v6"
+},
+{
+"text": "pulls",
+"t": 190.668,
+"id": "v6"
+},
+{
+"text": "back",
+"t": 190.903,
+"id": "v6"
+},
+{
+"text": "in.",
+"t": 191.202,
+"id": "v6"
+},
+{
+"text": "The",
+"t": 191.955,
+"id": "v7"
+},
+{
+"text": "driver's",
+"t": 192.002,
+"id": "v7"
+},
+{
+"text": "door",
+"t": 192.471,
+"id": "v7"
+},
+{
+"text": "opens.",
+"t": 192.745,
+"id": "v7"
+},
+{
+"text": "Someone",
+"t": 193.915,
+"id": "v8"
+},
+{
+"text": "walks",
+"t": 194.236,
+"id": "v8"
+},
+{
+"text": "up",
+"t": 194.548,
+"id": "v8"
+},
+{
+"text": "to",
+"t": 194.678,
+"id": "v8"
+},
+{
+"text": "your",
+"t": 194.783,
+"id": "v8"
+},
+{
+"text": "front",
+"t": 194.913,
+"id": "v8"
+},
+{
+"text": "door,",
+"t": 195.212,
+"id": "v8"
+},
+{
+"text": "holding",
+"t": 195.965,
+"id": "v8"
+},
+{
+"text": "a",
+"t": 196.163,
+"id": "v8"
+},
+{
+"text": "set",
+"t": 196.215,
+"id": "v8"
+},
+{
+"text": "of",
+"t": 196.462,
+"id": "v8"
+},
+{
+"text": "keys",
+"t": 196.58,
+"id": "v8"
+},
+{
+"text": "that",
+"t": 196.957,
+"id": "v8"
+},
+{
+"text": "look",
+"t": 197.126,
+"id": "v8"
+},
+{
+"text": "exactly",
+"t": 197.296,
+"id": "v8"
+},
+{
+"text": "like",
+"t": 197.908,
+"id": "v8"
+},
+{
+"text": "yours.",
+"t": 198.181,
+"id": "v8"
+},
+{
+"text": "And",
+"t": 199.3,
+"id": "v9"
+},
+{
+"text": "tries",
+"t": 199.357,
+"id": "v9"
+},
+{
+"text": "them",
+"t": 199.709,
+"id": "v9"
+},
+{
+"text": "in",
+"t": 199.826,
+"id": "v9"
+},
+{
+"text": "the",
+"t": 199.904,
+"id": "v9"
+},
+{
+"text": "lock.",
+"t": 199.995,
+"id": "v9"
+},
+{
+"text": "They",
+"t": 201.6,
+"id": "v10"
+},
+{
+"text": "don't",
+"t": 201.65,
+"id": "v10"
+},
+{
+"text": "fit.",
+"t": 201.846,
+"id": "v10"
+},
+{
+"text": "Because",
+"t": 203.865,
+"id": "v11"
+},
+{
+"text": "your",
+"t": 204.165,
+"id": "v11"
+},
+{
+"text": "dog",
+"t": 204.295,
+"id": "v11"
+},
+{
+"text": "hid",
+"t": 204.633,
+"id": "v11"
+},
+{
+"text": "the",
+"t": 204.777,
+"id": "v11"
+},
+{
+"text": "real",
+"t": 204.868,
+"id": "v11"
+},
+{
+"text": "ones.",
+"t": 205.154,
+"id": "v11"
+},
+{
+"text": "So",
+"t": 206.86,
+"id": "o1"
+},
+{
+"text": "if",
+"t": 207.025,
+"id": "o1"
+},
+{
+"text": "your",
+"t": 207.142,
+"id": "o1"
+},
+{
+"text": "dog",
+"t": 207.272,
+"id": "o1"
+},
+{
+"text": "ever",
+"t": 207.705,
+"id": "o1"
+},
+{
+"text": "brings",
+"t": 207.936,
+"id": "o1"
+},
+{
+"text": "you",
+"t": 208.222,
+"id": "o1"
+},
+{
+"text": "your",
+"t": 208.496,
+"id": "o1"
+},
+{
+"text": "car",
+"t": 208.782,
+"id": "o1"
+},
+{
+"text": "keys",
+"t": 209.147,
+"id": "o1"
+},
+{
+"text": "at",
+"t": 209.251,
+"id": "o1"
+},
+{
+"text": "3AM\u2026",
+"t": 209.616,
+"id": "o1"
+},
+{
+"text": "thank",
+"t": 209.785,
+"id": "o1"
+},
+{
+"text": "it.",
+"t": 210.695,
+"id": "o1"
+},
+{
+"text": "Then",
+"t": 211.605,
+"id": "o2"
+},
+{
+"text": "don't",
+"t": 211.725,
+"id": "o2"
+},
+{
+"text": "drive.",
+"t": 211.947,
+"id": "o2"
+}
+],
+"chapters": {
+"intro": 2.3,
+"rule1": 34.47,
+"rule2": 50.19,
+"rule3": 67.87,
+"lights": 87.45,
+"rule4": 104.24,
+"rule5": 117.75,
+"rule6": 139.17,
+"rule7": 158.76,
+"reveal": 178.8
+}
+}

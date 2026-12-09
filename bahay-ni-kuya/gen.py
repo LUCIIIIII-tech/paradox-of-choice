@@ -8,6 +8,8 @@ Scene templates may use:
   {{FACEJS}}              the face()/blink()/tears()/breathe() helpers"""
 import os, re, json, shutil
 from kit import person, FACE_JS
+from room import room, SHARED_DEFS, DUST_JS
+FACE_JS = FACE_JS + DUST_JS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HF = os.path.join(HERE, 'hf')
@@ -52,6 +54,7 @@ def expand(src, t0, dur):
     src = re.sub(r'\{\{LINE:(\w+)\}\}', lambda m: f"{LINES[m[1]]['t0'] - t0:.3f}", src)
     src = re.sub(r'\{\{END:(\w+)\}\}', lambda m: f"{LINES[m[1]]['t1'] - t0:.3f}", src)
     src = re.sub(r'\{\{PERSON:(\{.*?\})\}\}', lambda m: person(**json.loads(m[1])), src)
+    src = re.sub(r'\{\{ROOM:(\{.*?\})\}\}', lambda m: room(**json.loads(m[1])), src)
     return src
 
 
@@ -142,6 +145,7 @@ index = f'''<!doctype html>
     </style>
   </head>
   <body>
+    {SHARED_DEFS}
     <div id="root" data-composition-id="main" data-start="0" data-duration="{END:.3f}" data-fps="24" data-width="1080" data-height="1920">
 {chr(10).join(hosts)}
       <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html"

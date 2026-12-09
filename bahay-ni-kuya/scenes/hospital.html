@@ -31,7 +31,11 @@
       <!-- OUTSIDE: the ward, Nanay, the monitor, a phone ringing that no one may answer -->
       <g clip-path="url(#hs-bot)" id="hs-ward-g">
         <rect x="0" y="720" width="1080" height="1200" fill="url(#hs-ward)"/>
+        <rect x="0" y="720" width="1080" height="1200" filter="url(#f-tex)" opacity=".25"/>
         <rect x="0" y="1110" width="1080" height="810" fill="#55646c"/>
+        <rect x="0" y="1110" width="1080" height="810" filter="url(#f-tex2)" opacity=".5"/>
+        <rect x="300" y="732" width="480" height="18" rx="6" fill="#f2fbff" filter="url(#f-bloom)"/>
+        <polygon points="300,750 780,750 1000,1400 80,1400" fill="url(#g-cone)" opacity=".25" filter="url(#f-dof2)" style="mix-blend-mode:screen"/>
         <g transform="translate(0 -250)">
         <rect x="120" y="1150" width="760" height="190" rx="18" fill="#e9eef0" stroke="#0a0b12" stroke-width="6"/>
         <rect x="130" y="1110" width="190" height="90" rx="30" fill="#f7f9fa" stroke="#0a0b12" stroke-width="5"/>
@@ -42,7 +46,7 @@
         </g>
         <!-- the monitor -->
         <rect x="830" y="820" width="200" height="150" rx="10" fill="#0b1416" stroke="#0a0b12" stroke-width="6"/>
-        <polyline id="hs-ecg" points="840,900 880,900 892,870 904,935 916,900 1020,900" stroke="#4dff9a" stroke-width="4" fill="none"/>
+        <polyline filter="url(#f-bloom)" id="hs-ecg" points="840,900 880,900 892,870 904,935 916,900 1020,900" stroke="#4dff9a" stroke-width="4" fill="none"/>
         <text x="930" y="955" text-anchor="middle" font-family="Oswald" font-size="28" fill="#4dff9a">♥ 58</text>
         <!-- the phone on the table -->
         <g transform="translate(-60 -250)">

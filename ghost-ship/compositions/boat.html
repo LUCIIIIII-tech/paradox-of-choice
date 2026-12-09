@@ -1,0 +1,195 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #boat-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+    #boat-glow-water, #boat-lamp-glow {
+      mix-blend-mode: screen;
+    }
+  </style>
+  <div id="root" data-composition-id="boat" data-width="1080" data-height="1920" data-layout-allow-overlap data-layout-allow-overflow>
+    <svg id="boat-svg" class="clip" data-start="0" data-duration="5" data-track-index="1" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="g-lamp" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#ffd58a" stop-opacity="0.95" />
+          <stop offset="0.18" stop-color="#ff9d3c" stop-opacity="0.55" />
+          <stop offset="0.5" stop-color="#ff7a2a" stop-opacity="0.16" />
+          <stop offset="1" stop-color="#ff6a20" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="g-refl" cx="0.5" cy="0.5" r="0.5">
+          <stop offset="0" stop-color="#ffb35a" stop-opacity="0.55" />
+          <stop offset="0.45" stop-color="#ff8a35" stop-opacity="0.18" />
+          <stop offset="1" stop-color="#ff7a2a" stop-opacity="0" />
+        </radialGradient>
+        <!-- cel shading: hard stop, moonlight from the right -->
+        <linearGradient id="g-hull" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#0d1526" /><stop offset="0.55" stop-color="#0d1526" />
+          <stop offset="0.55" stop-color="#18243d" /><stop offset="1" stop-color="#22324f" />
+        </linearGradient>
+        <linearGradient id="g-shirt" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#4d1c22" /><stop offset="0.5" stop-color="#4d1c22" />
+          <stop offset="0.5" stop-color="#7a2a2f" /><stop offset="1" stop-color="#8f343a" />
+        </linearGradient>
+        <linearGradient id="g-hat" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#6b5530" /><stop offset="0.48" stop-color="#6b5530" />
+          <stop offset="0.48" stop-color="#a88a52" /><stop offset="1" stop-color="#c4a466" />
+        </linearGradient>
+        <linearGradient id="g-sando" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#7d8496" /><stop offset="0.5" stop-color="#7d8496" />
+          <stop offset="0.5" stop-color="#b9c0d2" /><stop offset="1" stop-color="#d4d9e6" />
+        </linearGradient>
+        <linearGradient id="g-skin" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#7a4d33" /><stop offset="0.5" stop-color="#7a4d33" />
+          <stop offset="0.5" stop-color="#b47b55" /><stop offset="1" stop-color="#c98f66" />
+        </linearGradient>
+        <linearGradient id="g-reflfade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity="1" /><stop offset="1" stop-color="#fff" stop-opacity="0" />
+        </linearGradient>
+        <mask id="m-refl" maskUnits="userSpaceOnUse" x="-100" y="1540" width="1300" height="300">
+          <rect x="-100" y="1540" width="1300" height="300" fill="url(#g-reflfade)" />
+        </mask>
+        <linearGradient id="g-shade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#04060c" stop-opacity="0" />
+          <stop offset="1" stop-color="#04060c" stop-opacity="0.85" />
+        </linearGradient>
+      </defs>
+
+      <!-- warm lantern light on the water -->
+      <ellipse id="boat-glow-water" cx="610" cy="1640" rx="300" ry="190" fill="url(#g-refl)" />
+      <!-- ripples -->
+      <g id="boat-ripples" fill="none" stroke="#9fb3e6" stroke-width="3" opacity="0.35">
+        <ellipse id="rip-1" cx="420" cy="1585" rx="470" ry="40" />
+        <ellipse id="rip-2" cx="420" cy="1590" rx="520" ry="52" />
+      </g>
+
+      <g id="boat-rig">
+        <g id="boat-refl-wrap" mask="url(#m-refl)" opacity="0.32"><use href="#boat-art" transform="translate(0 3124) scale(1 -1)" /></g>
+        <g id="boat-art">
+        <!-- far outrigger float -->
+        <path d="M -30 1446 L 905 1452" stroke="#0a0f1c" stroke-width="16" stroke-linecap="round" />
+        <path d="M -30 1441 L 905 1447" stroke="#5f77ad" stroke-width="2.5" stroke-linecap="round" opacity="0.6" />
+        <!-- crossbeams (katig) -->
+        <path d="M 215 1442 Q 214 1560 200 1652" stroke="#0a0f1c" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M 655 1450 Q 660 1560 668 1648" stroke="#0a0f1c" stroke-width="13" fill="none" stroke-linecap="round" />
+        <path d="M 221 1442 Q 220 1560 207 1652" stroke="#6f86bd" stroke-width="2.5" fill="none" opacity="0.55" />
+        <path d="M 661 1450 Q 666 1560 674 1648" stroke="#6f86bd" stroke-width="2.5" fill="none" opacity="0.55" />
+
+        <!-- hull interior -->
+        <path d="M 22 1480 C 200 1456 600 1466 806 1516 C 600 1503 250 1492 22 1480 Z" fill="#070b15" />
+        <!-- people in the boat -->
+        <g id="boat-man">
+          <g id="man-body">
+            <path d="M 500 1505 L 503 1440 M 538 1505 L 536 1440" stroke="#2a1a14" stroke-width="13" stroke-linecap="round" />
+            <rect x="484" y="1402" width="72" height="46" rx="10" fill="#1c2438" stroke="#05070d" stroke-width="5" />
+            <rect x="474" y="1326" width="92" height="88" rx="26" fill="url(#g-shirt)" stroke="#05070d" stroke-width="5" />
+            <path d="M 486 1346 L 556 1346 M 482 1372 L 562 1372 M 482 1396 L 560 1396 M 506 1330 L 506 1410 M 534 1330 L 534 1410" stroke="#b54a50" stroke-width="3" opacity="0.45" />
+            <path d="M 563 1340 Q 570 1370 564 1404" stroke="#a9c1ff" stroke-width="3.5" fill="none" opacity="0.8" />
+            <!-- left arm hanging -->
+            <path d="M 480 1342 Q 462 1378 470 1416" stroke="#05070d" stroke-width="17" fill="none" stroke-linecap="round" />
+            <path d="M 480 1342 Q 462 1378 470 1416" stroke="#6e4630" stroke-width="10" fill="none" stroke-linecap="round" />
+          </g>
+          <g id="man-head">
+            <circle cx="520" cy="1300" r="33" fill="#15151d" stroke="#05070d" stroke-width="5" />
+            <path d="M 546 1286 Q 556 1300 548 1318" stroke="#a9c1ff" stroke-width="3" fill="none" opacity="0.8" />
+            <!-- salakot -->
+            <path d="M 440 1293 Q 520 1214 600 1293 Q 520 1306 440 1293 Z" fill="url(#g-hat)" stroke="#05070d" stroke-width="5" stroke-linejoin="round" />
+            <path d="M 470 1286 Q 520 1250 520 1236 M 570 1286 Q 520 1250 520 1236 M 495 1292 Q 518 1255 520 1236 M 545 1292 Q 522 1255 520 1236" stroke="#5a4626" stroke-width="2.5" fill="none" />
+            <path d="M 562 1262 Q 590 1280 598 1292" stroke="#e8f0ff" stroke-width="3" fill="none" opacity="0.75" />
+          </g>
+          <!-- right arm holding the lantern -->
+          <g id="man-arm">
+            <path d="M 560 1345 Q 590 1360 604 1388" stroke="#05070d" stroke-width="17" fill="none" stroke-linecap="round" />
+            <path d="M 560 1345 Q 590 1360 604 1388" stroke="#b47b55" stroke-width="10" fill="none" stroke-linecap="round" />
+            <g id="lantern">
+              <path d="M 595 1392 Q 606 1378 617 1392" stroke="#05070d" stroke-width="4" fill="none" />
+              <rect x="592" y="1396" width="28" height="36" rx="4" fill="#2a1d10" stroke="#05070d" stroke-width="4" />
+              <rect x="597" y="1401" width="18" height="24" rx="3" fill="#ffcf7a" />
+              <ellipse cx="606" cy="1414" rx="5" ry="8" fill="#fff4d6" />
+              <circle id="boat-lamp-glow" cx="606" cy="1414" r="190" fill="url(#g-lamp)" />
+            </g>
+          </g>
+        </g>
+
+        <g id="boat-kid">
+          <g id="kid-body">
+            <path d="M 226 1500 Q 236 1478 262 1482" stroke="#2a1a14" stroke-width="11" fill="none" stroke-linecap="round" />
+            <rect x="206" y="1428" width="60" height="64" rx="20" fill="url(#g-sando)" stroke="#05070d" stroke-width="5" />
+            <path d="M 266 1440 Q 272 1460 266 1484" stroke="#a9c1ff" stroke-width="3" fill="none" opacity="0.8" />
+          </g>
+          <g id="kid-arm">
+            <path d="M 214 1442 L 132 1390" stroke="#05070d" stroke-width="15" fill="none" stroke-linecap="round" />
+            <path d="M 214 1442 L 132 1390" stroke="#b47b55" stroke-width="8" fill="none" stroke-linecap="round" />
+          </g>
+          <g id="kid-head">
+            <circle cx="236" cy="1398" r="31" fill="url(#g-skin)" stroke="#05070d" stroke-width="5" />
+            <path d="M 205 1392 Q 210 1362 240 1366 Q 268 1368 268 1396 Q 262 1384 250 1386 Q 252 1376 240 1380 Q 226 1374 214 1394 Z" fill="#101018" stroke="#05070d" stroke-width="4" stroke-linejoin="round" />
+            <path d="M 236 1368 Q 230 1352 242 1350" stroke="#101018" stroke-width="5" fill="none" stroke-linecap="round" />
+            <ellipse id="kid-eye" cx="214" cy="1402" rx="4.5" ry="6" fill="#05070d" />
+            <path d="M 262 1386 Q 270 1400 262 1416" stroke="#a9c1ff" stroke-width="3" fill="none" opacity="0.8" />
+          </g>
+        </g>
+
+        <!-- hull side, painted stripes -->
+        <path d="M 14 1478 C 120 1498 420 1510 808 1520 L 794 1560 C 560 1588 220 1584 58 1538 Z" fill="url(#g-hull)" stroke="#04060c" stroke-width="5" stroke-linejoin="round" />
+        <path d="M 40 1498 C 200 1515 450 1524 800 1532" stroke="#a8343a" stroke-width="7" fill="none" />
+        <path d="M 46 1510 C 200 1528 450 1537 798 1544" stroke="#d6dbe8" stroke-width="4" fill="none" opacity="0.8" />
+        <path d="M 14 1478 C 120 1498 420 1510 808 1520" stroke="#9fb6ef" stroke-width="3" fill="none" opacity="0.7" />
+        <path d="M 58 1538 C 220 1584 560 1588 794 1560 L 808 1520" fill="url(#g-shade)" opacity="0.6" />
+        <path id="foam-hull" d="M 50 1538 C 220 1590 560 1594 800 1562" stroke="#d6e1ff" stroke-width="5" fill="none" opacity="0.7" stroke-dasharray="60 14 30 10" />
+
+        <!-- near outrigger float -->
+        <path d="M -40 1656 L 960 1648" stroke="#070b15" stroke-width="24" stroke-linecap="round" />
+        <path d="M -40 1646 L 960 1638" stroke="#7d93c8" stroke-width="3" opacity="0.55" />
+        <path id="foam-near" d="M -40 1668 Q 100 1660 240 1668 T 520 1666 T 800 1664 T 980 1660" stroke="#c9d6ff" stroke-width="4" fill="none" opacity="0.55" />
+        <path id="foam-far" d="M -30 1454 Q 150 1450 330 1456 T 690 1458 T 905 1458" stroke="#c9d6ff" stroke-width="2.5" fill="none" opacity="0.4" />
+        </g>
+      </g>
+    </svg>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // the bangka bobs and rocks on the swell (finite keyframes over the full 5 s)
+    tl.fromTo("#boat-rig", { y: 0, rotation: 0, svgOrigin: "450 1560" },
+      { keyframes: [
+        { y: -9, rotation: -1.1, duration: 1.25, ease: "sine.inOut" },
+        { y: 4, rotation: 0.8, duration: 1.25, ease: "sine.inOut" },
+        { y: -8, rotation: -0.9, duration: 1.25, ease: "sine.inOut" },
+        { y: 0, rotation: 0.3, duration: 1.25, ease: "sine.inOut" } ], svgOrigin: "450 1560" }, 0);
+    tl.fromTo("#boat-glow-water", { scaleX: 1, opacity: 0.9, transformOrigin: "50% 50%" },
+      { keyframes: [ { scaleX: 1.08, opacity: 1, duration: 1.25 }, { scaleX: 0.96, opacity: 0.8, duration: 1.25 },
+        { scaleX: 1.06, opacity: 1, duration: 1.25 }, { scaleX: 1, opacity: 0.9, duration: 1.25 } ] }, 0);
+    tl.fromTo("#rip-1", { scale: 0.92, opacity: 0.5, transformOrigin: "50% 50%" }, { scale: 1.12, opacity: 0, duration: 2.5, ease: "sine.out" }, 0);
+    tl.fromTo("#foam-hull", { strokeDashoffset: 0 }, { strokeDashoffset: -228, duration: 5, ease: "none" }, 0);
+    tl.fromTo("#foam-near", { x: 0 }, { x: -40, duration: 5, ease: "none" }, 0);
+    tl.fromTo("#rip-2", { scale: 0.92, opacity: 0.5, transformOrigin: "50% 50%" }, { scale: 1.12, opacity: 0, duration: 2.5, ease: "sine.out" }, 2.5);
+    // lantern flicker (seeded steps, deterministic)
+    const flick = [1, 0.82, 0.95, 0.76, 1, 0.88, 0.7, 0.97, 0.85, 1, 0.8, 0.93, 0.9, 1, 0.78, 0.96, 0.86, 1, 0.74, 0.94];
+    tl.fromTo("#boat-lamp-glow", { opacity: 1, scale: 1, transformOrigin: "50% 50%" },
+      { keyframes: flick.map(v => ({ opacity: v, scale: 0.94 + v * 0.06, duration: 0.25, ease: "sine.inOut" })) }, 0);
+    // the kid sees it first: arm rises to point at the ship as it appears
+    tl.fromTo("#kid-arm", { rotation: 58, svgOrigin: "214 1442" }, { rotation: 0, duration: 0.45, ease: "back.out(2.2)", svgOrigin: "214 1442" }, 1.45);
+    tl.fromTo("#kid-head", { rotation: 0, svgOrigin: "236 1420" }, { rotation: -8, duration: 0.4, ease: "power2.out", svgOrigin: "236 1420" }, 1.4);
+    tl.fromTo("#man-head", { rotation: 0, svgOrigin: "520 1325" }, { rotation: -10, duration: 0.6, ease: "power2.inOut", svgOrigin: "520 1325" }, 1.9);
+    tl.fromTo("#man-arm", { rotation: 0, svgOrigin: "560 1345" }, { rotation: -22, duration: 0.6, ease: "power2.out", svgOrigin: "560 1345" }, 2.0);
+    // lightning strike: both flinch
+    tl.fromTo("#boat-kid", { y: 0 }, { keyframes: [ { y: -26, duration: 0.09, ease: "power2.out" }, { y: 0, duration: 0.35, ease: "bounce.out" } ] }, 3.08);
+    tl.fromTo("#boat-man", { x: 0, rotation: 0, svgOrigin: "520 1505" },
+      { keyframes: [ { x: 8, rotation: 4, duration: 0.1, ease: "power2.out" }, { x: 3, rotation: 1.5, duration: 0.6, ease: "sine.out" } ], svgOrigin: "520 1505" }, 3.08);
+    tl.fromTo("#kid-eye", { scaleY: 1, scale: 1, transformOrigin: "50% 50%" }, { scale: 1.6, duration: 0.12, ease: "power3.out" }, 3.08);
+    // flash lights the boat
+    tl.fromTo("#boat-rig", { filter: "brightness(1)" },
+      { keyframes: [ { filter: "brightness(1.6)", duration: 0.04 }, { filter: "brightness(1)", duration: 0.06 },
+        { filter: "brightness(1)", duration: 0.02 }, { filter: "brightness(2.6)", duration: 0.04 },
+        { filter: "brightness(1)", duration: 0.5, ease: "power2.out" } ] }, 2.93);
+    window.__timelines["boat"] = tl;
+  </script>
+</template>

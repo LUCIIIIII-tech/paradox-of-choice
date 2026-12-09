@@ -11,7 +11,7 @@
         <radialGradient id="ct-tv" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff5050" stop-opacity=".45"/><stop offset="1" stop-color="#ff5050" stop-opacity="0"/></radialGradient>
       </defs>
       <g id="ct-world">
-        <rect width="1080" height="1920" fill="url(#ct-wall)"/>
+<g id="ct-bg" filter="url(#f-dof)">{{ROOM:{"id":"ct","wall":"#dcc796","side":"#a98d58","floor":"#6e5038","ceil":"#4e3d2a","light":"#fff0c4","warm":0.55,"boards":false,"lampx":540,"dust":16}}}</g>
         <!-- menu boards -->
         <rect x="70" y="300" width="300" height="190" rx="10" fill="#2a1e14" stroke="#0a0b12" stroke-width="5"/>
         <g stroke="#e9d8b0" stroke-width="6" stroke-linecap="round" opacity=".7"><path d="M 100 350 L 260 350"/><path d="M 100 395 L 300 395"/><path d="M 100 440 L 230 440"/></g>
@@ -30,7 +30,8 @@
         <rect x="0" y="1020" width="640" height="300" fill="url(#ct-ctr)" stroke="#0a0b12" stroke-width="6"/>
         <rect x="0" y="1000" width="660" height="34" fill="#efe6d2" stroke="#0a0b12" stroke-width="5"/>
         <rect x="430" y="930" width="150" height="72" rx="8" fill="#2b2f3a" stroke="#0a0b12" stroke-width="5"/>
-        <rect x="0" y="1320" width="1080" height="600" fill="#2a2018"/>
+        <rect x="0" y="1320" width="1080" height="600" fill="#3a2a1e"/>
+        <rect x="0" y="1320" width="1080" height="600" filter="url(#f-tex2)" opacity=".5"/>
       </g>
     </svg>
     {{FX}}
@@ -40,6 +41,7 @@
     {{FACEJS}}
     const D = {{DUR}}, C1 = {{LINE:c1}}, NGITI = {{LINE:s13}}, HINDI = {{CUE:s13:5}}, S14 = {{LINE:s14}}, KAR = {{CUE:s14:3}};
     breathe(tl, "ct-me", D); breathe(tl, "ct-cu", D);
+    dust(tl, "#ct-dust", D);
     face(tl, "ct-me", "neutral", 0); face(tl, "ct-cu", "neutral", 0);
     blink(tl, "ct-me", .9);
     // the customer recognises you, points and laughs

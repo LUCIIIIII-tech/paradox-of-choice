@@ -1,0 +1,121 @@
+{
+ "dur": 5.2,
+ "start": 0.06,
+ "words": [
+  {
+   "w": "If",
+   "text": "If",
+   "t": 0.06
+  },
+  {
+   "w": "your",
+   "text": "your",
+   "t": 0.153
+  },
+  {
+   "w": "dog",
+   "text": "dog",
+   "t": 0.269
+  },
+  {
+   "w": "ever",
+   "text": "ever",
+   "t": 0.76
+  },
+  {
+   "w": "wakes",
+   "text": "wakes",
+   "t": 0.975
+  },
+  {
+   "w": "you",
+   "text": "you",
+   "t": 1.207
+  },
+  {
+   "w": "up",
+   "text": "up",
+   "t": 1.334
+  },
+  {
+   "w": "at",
+   "text": "at",
+   "t": 1.461
+  },
+  {
+   "w": "three",
+   "text": "three",
+   "t": 1.554
+  },
+  {
+   "w": "in",
+   "text": "in",
+   "t": 1.774
+  },
+  {
+   "w": "the",
+   "text": "the",
+   "t": 1.843
+  },
+  {
+   "w": "morning",
+   "text": "morning,",
+   "t": 1.913
+  },
+  {
+   "w": "and",
+   "text": "and",
+   "t": 2.56
+  },
+  {
+   "w": "drops",
+   "text": "drops",
+   "t": 2.619
+  },
+  {
+   "w": "your",
+   "text": "your",
+   "t": 2.92
+  },
+  {
+   "w": "car",
+   "text": "car",
+   "t": 3.012
+  },
+  {
+   "w": "keys",
+   "text": "keys",
+   "t": 3.244
+  },
+  {
+   "w": "on",
+   "text": "on",
+   "t": 3.487
+  },
+  {
+   "w": "your",
+   "text": "your",
+   "t": 3.591
+  },
+  {
+   "w": "bed",
+   "text": "bed,",
+   "t": 3.707
+  },
+  {
+   "w": "do",
+   "text": "do",
+   "t": 4.33
+  },
+  {
+   "w": "not",
+   "text": "not",
+   "t": 4.401
+  },
+  {
+   "w": "drive",
+   "text": "drive.",
+   "t": 4.621
+  }
+ ]
+}

@@ -19,11 +19,7 @@
           <circle cx="24" cy="-12" r="9" fill="url(#cm-r)"/><circle cx="24" cy="-12" r="4" fill="#ff4040"/>
         </g>
       </defs>
-      <rect width="1080" height="1920" fill="url(#cm-wall)"/>
-      <rect x="0" y="1320" width="1080" height="600" fill="#080a14"/>
-      <path d="M 0 1320 L 1080 1320" stroke="#2c3866" stroke-width="3"/>
-      <ellipse cx="540" cy="1320" rx="420" ry="70" fill="url(#cm-spot)"/>
-      <path d="M 400 0 L 680 0 L 900 1330 L 180 1330 Z" fill="#cdd9ff" opacity=".05"/>
+      <g id="cm-bg">{{ROOM:{"id":"cm","wall":"#28304f","side":"#171c33","floor":"#2c2420","ceil":"#10131f","light":"#cfe0ff","warm":0.45,"window":"right","moon":"#8fa6ff"}}}</g>
       <g id="cm-cams"></g>
       {{PERSON:{"id":"cm-me","x":540,"y":1330,"s":1.2,"shirt":"#3f6aa8","pattern":"stripes"}}}
       <!-- three places with a red light: bed, mirror, bathroom door -->
@@ -64,6 +60,8 @@
       g.appendChild(c); cams.push(c);
     }
     breathe(tl, "cm-me", D);
+    dust(tl, "#cm-dust", D);
+    tl.fromTo("#cm-bg", { scale: 1, svgOrigin: "540 900" }, { scale: 1.05, svgOrigin: "540 900", duration: D, ease: "none" }, 0);
     face(tl, "cm-me", "neutral", 0);
     const t0 = 0.6, step = Math.max(.03, (CAM - t0) / 47);
     const counter = { v: 0 };

@@ -17,6 +17,10 @@
       <g id="ex-stage">
         <rect width="1080" height="1920" fill="#0b0d18"/>
         <circle cx="540" cy="760" r="620" fill="url(#ex-door)" opacity=".75"/>
+        <g style="mix-blend-mode:screen" filter="url(#f-dof2)">
+          <polygon id="ex-b0" points="120,0 220,0 640,1300 360,1300" fill="url(#g-cone)" opacity=".35"/>
+          <polygon id="ex-b1" points="860,0 960,0 720,1300 440,1300" fill="url(#g-cone)" opacity=".35"/>
+          <polygon id="ex-b2" points="500,0 580,0 760,1300 320,1300" fill="url(#g-cone)" opacity=".22"/></g>
         <rect x="380" y="430" width="320" height="640" fill="#fff8e6"/>
         <rect x="380" y="430" width="320" height="640" fill="none" stroke="#2b2f45" stroke-width="14"/>
         <rect x="0" y="1070" width="1080" height="850" fill="#11131f"/>
@@ -31,31 +35,41 @@
           <rect x="760" y="1060" width="34" height="56" rx="5"/><rect x="920" y="1020" width="34" height="56" rx="5"/></g>
         <g id="ex-me"><g transform="translate(540 1080) scale(1.12 1.12)">
   <defs><pattern id="ex-me-pat" width="18" height="18" patternUnits="userSpaceOnUse"><rect width="18" height="18" fill="#3f6aa8"/><rect y="11" width="18" height="5" fill="#000" opacity=".22"/></pattern>
-    <clipPath id="ex-me-headclip"><circle cx="0" cy="-372" r="78"/></clipPath></defs>
-  <ellipse cx="0" cy="4" rx="70" ry="12" fill="#000" opacity=".35"/>
+    <clipPath id="ex-me-headclip"><circle cx="0" cy="-372" r="78"/></clipPath>
+    <radialGradient id="ex-me-hg" cx=".62" cy=".32" r=".78"><stop offset="0" stop-color="#e2b08a"/><stop offset=".45" stop-color="#c08a63"/><stop offset="1" stop-color="#8d5d40"/></radialGradient>
+    <linearGradient id="ex-me-bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".42"/><stop offset=".55" stop-color="#000" stop-opacity=".05"/><stop offset=".85" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>
+    <linearGradient id="ex-me-ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient></defs>
+  <ellipse cx="0" cy="6" rx="96" ry="20" fill="#000" opacity=".55" filter="url(#f-soft)"/>
+  <ellipse cx="0" cy="2" rx="52" ry="8" fill="#000" opacity=".55"/>
   <g id="ex-me-legs">
     <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#0a0b12" stroke-width="13" stroke-linecap="round"/>
     <path d="M -16 -150 L -20 -6 M 16 -150 L 20 -6" stroke="#1d2234" stroke-width="6" stroke-linecap="round"/>
     <ellipse cx="-26" cy="-4" rx="18" ry="9" fill="#0a0b12"/><ellipse cx="26" cy="-4" rx="18" ry="9" fill="#0a0b12"/>
   </g>
-  <g id="ex-me-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ex-me-arm-l"><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M -36 -284 Q -58 -232 -56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M -34 -284 Q -55 -232 -53 -178" stroke="#8d5d40" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/></g>
   <g id="ex-me-body">
     <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ex-me-pat)" stroke="#0a0b12" stroke-width="5"/>
-    <path d="M -46 -266 Q -46 -300 -14 -300 L -14 -144 L -12 -144 Q -46 -144 -46 -178 Z" fill="#000" opacity=".22"/>
-    <path d="M 44 -270 Q 48 -220 44 -170" stroke="#bcd0ff" stroke-width="3.5" fill="none" opacity=".55"/>
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ex-me-bg)"/>
+    <rect x="-46" y="-300" width="92" height="156" rx="34" fill="url(#ex-me-ag)"/>
+    <path d="M -30 -290 Q 0 -278 30 -290" stroke="#000" stroke-width="10" fill="none" opacity=".18" stroke-linecap="round"/>
+    <path d="M 42 -276 Q 49 -222 43 -168" stroke="#d4e2ff" stroke-width="4" fill="none" opacity=".6" stroke-linecap="round"/>
   </g>
-  <g id="ex-me-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+  <g id="ex-me-arm-r"><path d="M 36 -284 Q 58 -232 56 -176" stroke="#0a0b12" stroke-width="20" fill="none" stroke-linecap="round"/><path d="M 36 -284 Q 58 -232 56 -176" stroke="#c08a63" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M 34 -284 Q 55 -232 53 -178" stroke="#8d5d40" stroke-width="4" fill="none" stroke-linecap="round" opacity=".6"/></g>
   <rect x="-10" y="-308" width="20" height="16" fill="#8d5d40"/>
   <g id="ex-me-head">
-    <circle cx="0" cy="-372" r="78" fill="#c08a63"/>
-    <g clip-path="url(#ex-me-headclip)"><circle cx="-34" cy="-372" r="86" fill="#8d5d40" opacity=".55" transform="translate(-58 0)"/></g>
-    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="5"/>
-    <path d="M 52 -420 Q 76 -392 72 -350" stroke="#cfe0ff" stroke-width="4" fill="none" opacity=".6"/>
+    <ellipse cx="0" cy="-300" rx="40" ry="10" fill="#000" opacity=".35" filter="url(#f-soft2)"/>
+    <circle cx="0" cy="-372" r="78" fill="url(#ex-me-hg)"/>
+    <g clip-path="url(#ex-me-headclip)"><circle cx="0" cy="-372" r="78" fill="none" stroke="#000" stroke-width="22" opacity=".16" filter="url(#f-soft2)"/>
+      <ellipse cx="0" cy="-306" rx="70" ry="22" fill="#8d5d40" opacity=".45" filter="url(#f-soft2)"/></g>
+    <circle cx="0" cy="-372" r="78" fill="none" stroke="#0a0b12" stroke-width="4.5"/>
+    <path d="M 46 -428 Q 78 -396 72 -346" stroke="#dbe7ff" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>
+    <ellipse cx="30" cy="-414" rx="14" ry="8" fill="#fff" opacity=".22" transform="rotate(-30 30 -414)"/>
     <ellipse id="ex-me-blush" cx="0" cy="-346" rx="60" ry="10" fill="#ff7a7a" opacity="0"/>
     <path d="M -80 -372 C -84 -452 -20 -470 10 -462 C 60 -456 88 -424 80 -372 C 70 -404 40 -420 6 -414 C -24 -420 -60 -404 -80 -372 Z" fill="#15141b" stroke="#0a0b12" stroke-width="5" stroke-linejoin="round"/>
     <g id="ex-me-eyes">
-      <ellipse cx="-27" cy="-372" rx="9" ry="12" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="9" ry="12" fill="#0a0b12"/>
-      <circle cx="-24" cy="-376" r="3" fill="#fff"/><circle cx="30" cy="-376" r="3" fill="#fff"/>
+      <ellipse cx="-27" cy="-372" rx="10" ry="13" fill="#0a0b12"/><ellipse cx="27" cy="-372" rx="10" ry="13" fill="#0a0b12"/>
+      <circle cx="-23" cy="-377" r="3.6" fill="#fff"/><circle cx="31" cy="-377" r="3.6" fill="#fff"/>
+      <circle cx="-30" cy="-366" r="1.6" fill="#fff" opacity=".8"/><circle cx="24" cy="-366" r="1.6" fill="#fff" opacity=".8"/>
     </g>
     <path id="ex-me-brow-l" d="M -42 -398 L -14 -400" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
     <path id="ex-me-brow-r" d="M 14 -400 L 42 -398" stroke="#0a0b12" stroke-width="6" stroke-linecap="round"/>
@@ -104,12 +118,12 @@
     
 const MOUTHS = ['smile', 'flat', 'sad', 'open', 'forced', 'cry'];
 const MOODS = {
-  happy:   { m: 'smile',  bl: [0, -6, -8],   br: [0, -6, 8],   blush: .35 },
+  happy:   { m: 'smile',  bl: [0, -8, 0],    br: [0, -8, 0],   blush: .35 },
   neutral: { m: 'flat',   bl: [0, 0, 0],     br: [0, 0, 0],    blush: 0 },
-  sad:     { m: 'sad',    bl: [0, -2, 16],   br: [0, -2, -16], blush: 0 },
-  cry:     { m: 'cry',    bl: [0, -6, 22],   br: [0, -6, -22], blush: .25 },
+  sad:     { m: 'sad',    bl: [0, -4, -16],  br: [0, -4, 16], blush: 0 },
+  cry:     { m: 'cry',    bl: [0, -8, -22],  br: [0, -8, 22], blush: .25 },
   shock:   { m: 'open',   bl: [0, -16, 0],   br: [0, -16, 0],  blush: 0 },
-  forced:  { m: 'forced', bl: [0, -4, 12],   br: [0, -4, -12], blush: 0 },
+  forced:  { m: 'forced', bl: [0, -4, -12],  br: [0, -4, 12], blush: 0 },
 };
 // set a mood at time t (a 0.18 s change); brows turn about their inner ends
 function face(tl, id, mood, t, d = 0.18) {
@@ -138,8 +152,17 @@ function breathe(tl, id, dur, amt = .012) {
   tl.fromTo(`#${id}-body`, { scaleY: 1 }, { scaleY: 1 + amt, svgOrigin: '0 -144', duration: 1.2, ease: 'sine.inOut', yoyo: true, repeat: n * 2 - 1 }, 0);
 }
 
+function dust(tl, sel, D) {
+  document.querySelectorAll(sel + ' circle').forEach((c, i) => {
+    const h = (k) => { const v = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return v - Math.floor(v); };
+    tl.fromTo(c, { x: 0, y: 0 }, { x: (h(5) - .5) * 80, y: -40 - h(6) * 90, duration: D, ease: 'sine.inOut' }, 0);
+  });
+}
+
     const D = 6.152, SIKAT = 2.437, BASH = 3.228;
     face(tl, "ex-me", "shock", 0);
+    tl.fromTo("#ex-b0", { rotation: -10, svgOrigin: "170 0" }, { rotation: 8, svgOrigin: "170 0", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#ex-b1", { rotation: 10, svgOrigin: "910 0" }, { rotation: -8, svgOrigin: "910 0", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
     face(tl, "ex-me", "happy", .5);
     breathe(tl, "ex-me", D);
     tl.fromTo("#ex-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -140, svgOrigin: "36 -284", duration: .35, ease: "back.out(2)" }, .6);

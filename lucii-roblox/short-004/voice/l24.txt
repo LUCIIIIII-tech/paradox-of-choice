@@ -1,0 +1,3 @@
+file 'p24_0.mp3'
+inpoint 0.074
+outpoint 1.622

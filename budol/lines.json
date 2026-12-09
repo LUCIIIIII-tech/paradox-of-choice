@@ -1,0 +1,15 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Binigay niya ang lahat ng alahas niya sa estranghero.", "key": ["binigay", "alahas", "estranghero"]},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "At hindi niya maalala kung bakit.", "key": ["maalala", "bakit"]},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Si Aling Rosa, pauwi galing palengke. May lumapit na babae, nagtatanong ng daan.", "key": ["rosa", "lumapit"]},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Tapos may sumingit na lalaki, may dalang bungkos ng pera. Kailangan daw nila ng tulong.", "key": ["lalaki", "pera", "tulong"]},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Ilang minuto lang, nasa bahay na si Aling Rosa, kinukuha ang alahas niya.", "key": ["minuto", "kinukuha"]},
+ {"id": "x1", "shot": "x1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Binalot nila sa panyo, kasama ang pera nila. Pag-uwi niya, binuksan niya. Papel lang ang laman.", "key": ["binalot", "binuksan", "papel"]},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-save mo 'to. Kailangan mo 'to bago pa mangyari.", "key": ["save"]},
+ {"id": "r1", "shot": "r1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Una, kapag may estrangherong biglang mabait at nagmamadali, huminto ka at umatras.", "key": ["una", "nagmamadali", "umatras"]},
+ {"id": "r2", "shot": "r2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangalawa, huwag sumama kahit saan, at huwag maglabas ng pera o alahas.", "key": ["sumama", "maglabas"]},
+ {"id": "r3", "shot": "r3", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pangatlo, tawagan muna ang kapamilya bago ka magdesisyon.", "key": ["tawagan", "kapamilya"]},
+ {"id": "r4", "shot": "r4", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "Pang-apat, kapag naloko ka, tumawag sa nine-one-one, at tandaan ang mukha nila.", "key": ["naloko", "nine", "tandaan"]},
+ {"id": "c2", "shot": "c2", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "May nanay o lola ka bang mag-isang namamalengke? Oo o hindi?", "key": ["lola", "oo"]},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.1, "maxp": 0.25, "text": "I-send mo 'to sa nanay at lola mo. DARK PSYCHE. Nandito ako para sabihin.", "key": ["isend", "dark"]}
+]

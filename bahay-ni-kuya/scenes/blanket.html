@@ -13,7 +13,8 @@
       <g id="bl-world">
         <rect width="1080" height="1920" fill="#070912"/>
         <!-- window light falling across the bed -->
-        <path d="M 120 0 L 520 0 L 900 1500 L 200 1500 Z" fill="#7f97d9" opacity=".07"/>
+        <rect width="1080" height="1920" filter="url(#f-tex)" opacity=".18"/>
+        <path d="M 120 0 L 520 0 L 900 1500 L 200 1500 Z" fill="#9fb4ff" opacity=".12" filter="url(#f-dof2)"/>
         <circle cx="540" cy="760" r="520" fill="url(#bl-moon)"/>
         <!-- the bed -->
         <rect x="80" y="980" width="920" height="420" rx="30" fill="#141a30" stroke="#05060b" stroke-width="6"/>
@@ -29,7 +30,7 @@
         <circle id="bl-rglow" cx="900" cy="420" r="260" fill="url(#bl-red)"/>
         <rect x="860" y="390" width="80" height="54" rx="9" fill="#20263f" stroke="#05060b" stroke-width="5"/>
         <circle cx="890" cy="417" r="16" fill="#05060b" stroke="#3a4570" stroke-width="3"/>
-        <circle id="bl-rec" cx="924" cy="403" r="7" fill="#ff3a3a"/>
+        <circle id="bl-rec" cx="924" cy="403" r="7" fill="#ff3a3a" filter="url(#f-bloom)"/>
         <circle cx="380" cy="880" r="280" fill="url(#bl-red)" opacity=".35" id="bl-redon"/>
       </g>
     </svg>

@@ -17,6 +17,10 @@
       <g id="ex-stage">
         <rect width="1080" height="1920" fill="#0b0d18"/>
         <circle cx="540" cy="760" r="620" fill="url(#ex-door)" opacity=".75"/>
+        <g style="mix-blend-mode:screen" filter="url(#f-dof2)">
+          <polygon id="ex-b0" points="120,0 220,0 640,1300 360,1300" fill="url(#g-cone)" opacity=".35"/>
+          <polygon id="ex-b1" points="860,0 960,0 720,1300 440,1300" fill="url(#g-cone)" opacity=".35"/>
+          <polygon id="ex-b2" points="500,0 580,0 760,1300 320,1300" fill="url(#g-cone)" opacity=".22"/></g>
         <rect x="380" y="430" width="320" height="640" fill="#fff8e6"/>
         <rect x="380" y="430" width="320" height="640" fill="none" stroke="#2b2f45" stroke-width="14"/>
         <rect x="0" y="1070" width="1080" height="850" fill="#11131f"/>
@@ -64,6 +68,8 @@
     {{FACEJS}}
     const D = {{DUR}}, SIKAT = {{CUE:s10:2}}, BASH = {{CUE:s10:5}};
     face(tl, "ex-me", "shock", 0);
+    tl.fromTo("#ex-b0", { rotation: -10, svgOrigin: "170 0" }, { rotation: 8, svgOrigin: "170 0", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
+    tl.fromTo("#ex-b1", { rotation: 10, svgOrigin: "910 0" }, { rotation: -8, svgOrigin: "910 0", duration: 1.6, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0);
     face(tl, "ex-me", "happy", .5);
     breathe(tl, "ex-me", D);
     tl.fromTo("#ex-me-arm-r", { rotation: 0, svgOrigin: "36 -284" }, { rotation: -140, svgOrigin: "36 -284", duration: .35, ease: "back.out(2)" }, .6);

@@ -1,0 +1,3 @@
+file 'p23_0.mp3'
+inpoint 0.049
+outpoint 1.072

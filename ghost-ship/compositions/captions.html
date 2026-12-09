@@ -1,0 +1,99 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #root .cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1010px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1;
+      color: #fff;
+    }
+    #root .line {
+      display: flex;
+      justify-content: center;
+      gap: 0.26em;
+      white-space: nowrap;
+    }
+    #root .w {
+      display: inline-block;
+      margin: 0;
+      text-shadow:
+        0 0 0 #000, 5px 0 0 #000, -5px 0 0 #000, 0 5px 0 #000, 0 -5px 0 #000,
+        4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000,
+        0 10px 0 rgba(0, 0, 0, 0.9), 0 14px 34px rgba(0, 0, 0, 0.75);
+    }
+    #root .s { font-size: 104px; }
+    #root .sm { font-size: 84px; margin-bottom: 10px; }
+    #root .xl { font-size: 156px; letter-spacing: -0.01em; }
+    #root .xl2 { font-size: 118px; }
+    #c3w { display: flex; flex-direction: column; align-items: center; }
+    #root .gold {
+      color: #ffd54a;
+      text-shadow:
+        5px 0 0 #000, -5px 0 0 #000, 0 5px 0 #000, 0 -5px 0 #000,
+        4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000,
+        0 10px 0 rgba(0, 0, 0, 0.9), 0 0 40px rgba(255, 196, 60, 0.55), 0 14px 34px rgba(0, 0, 0, 0.75);
+    }
+    #root .red {
+      color: #ff4040;
+      text-shadow:
+        5px 0 0 #000, -5px 0 0 #000, 0 5px 0 #000, 0 -5px 0 #000,
+        4px 4px 0 #000, -4px 4px 0 #000, 4px -4px 0 #000, -4px -4px 0 #000,
+        0 10px 0 rgba(0, 0, 0, 0.9), 0 0 44px rgba(255, 40, 40, 0.6), 0 14px 34px rgba(0, 0, 0, 0.75);
+    }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div id="cap-1" class="cap clip" data-start="0" data-duration="1.4" data-track-index="1">
+      <span class="line s" id="c1l"><span class="w" id="c1a">Isang</span><span class="w" id="c1b">gabi,</span></span>
+    </div>
+    <div id="cap-2" class="cap clip" data-start="1.4" data-duration="1.15" data-track-index="1">
+      <span class="line s"><span class="w" id="c2a">lumitaw</span><span class="w" id="c2b">ang</span></span>
+    </div>
+    <div id="cap-3" class="cap clip" data-start="2.55" data-duration="1.35" data-track-index="1">
+      <div id="c3w"><span class="line sm"><span class="w" id="c3a">barkong</span></span>
+      <span class="line xl" id="c3l"><span class="w gold" id="c3b">multo</span></span></div>
+    </div>
+    <div id="cap-4" class="cap clip" data-start="3.9" data-duration="1.1" data-track-index="1">
+      <div id="c4w" style="display:flex;flex-direction:column;align-items:center"><span class="line sm"><span class="w" id="c4a">walang</span></span>
+      <span class="line xl xl2"><span class="w red" id="c4b">nakabalik</span></span></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (ids, at, step) =>
+      ids.forEach((id, i) =>
+        tl.fromTo("#" + id,
+          { scale: 0.55, opacity: 0, y: 26 },
+          { scale: 1, opacity: 1, y: 0, duration: 0.22, ease: "back.out(3)" },
+          at + i * step));
+    // frame 0 is the hook: first group already on screen, gentle drift
+    tl.fromTo("#c1l", { scale: 1.0 }, { scale: 1.06, duration: 1.35, ease: "none" }, 0);
+    pop(["c2a", "c2b"], 1.4, 0.16);
+    pop(["c3a"], 2.55, 0);
+    tl.fromTo("#c3b", { scale: 1.8, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.26, ease: "power4.out" }, 2.7);
+    // lightning strike shake
+    tl.fromTo("#c3l", { x: 0, rotation: 0 },
+      { keyframes: [
+        { x: -16, rotation: -2.5, duration: 0.04 }, { x: 14, rotation: 2, duration: 0.04 },
+        { x: -10, rotation: -1.2, duration: 0.04 }, { x: 6, rotation: 0.6, duration: 0.04 },
+        { x: 0, rotation: 0, duration: 0.06 } ] }, 3.08);
+    tl.fromTo("#c3w", { scale: 1 }, { scale: 1.08, duration: 0.7, ease: "power2.out" }, 3.08);
+    pop(["c4a"], 3.9, 0);
+    tl.fromTo("#c4b", { scale: 2.2, opacity: 0, y: 0 },
+      { scale: 1, opacity: 1, y: 0, duration: 0.3, ease: "expo.out" }, 4.02);
+    tl.fromTo("#c4w", { scale: 1 }, { scale: 1.05, duration: 0.65, ease: "none" }, 4.32);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

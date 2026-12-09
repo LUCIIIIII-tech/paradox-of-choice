@@ -1,0 +1,3 @@
+file 'p01_0.mp3'
+inpoint 0.049
+outpoint 0.455

@@ -1,0 +1,14 @@
+[
+ {"id": "h1", "shot": "h1", "voice": "narrator", "gap": 0.1, "text": "Nakita mo na 'tong litrato ng mga lobo.", "key": ["litrato", "lobo"], "scene": "hook", "seed": 7},
+ {"id": "h2", "shot": "h2", "voice": "narrator", "gap": 0.2, "text": "Sabi ng caption: nasa unahan ang matatanda at may sakit. Sa gitna, ang malalakas. At sa pinakadulo, ang lider.", "key": ["matatanda", "malalakas", "lider"], "scene": "hook"},
+ {"id": "h3", "shot": "h3", "voice": "narrator", "gap": 0.3, "text": "Magandang aral, 'di ba? Pero gawa-gawa lang ito.", "key": ["aral", "gawa-gawa"], "scene": "fake"},
+ {"id": "a1", "shot": "a1", "voice": "narrator", "gap": 0.4, "text": "Totoo ang litrato. 2011, sa Canada, minus apatnapung degrees.", "key": ["2011", "canada"], "scene": "real"},
+ {"id": "a2", "shot": "a2", "voice": "narrator", "gap": 0.3, "text": "Pero ang nasa unahan, hindi mahina. Siya ang pinakamalakas.", "key": ["hindi", "pinakamalakas"], "scene": "front"},
+ {"id": "a3", "shot": "a3", "voice": "narrator", "gap": 0.2, "text": "Siya ang bumabasag sa makapal na niyebe, para makatipid ng lakas ang mga sumusunod.", "key": ["bumabasag", "niyebe"], "scene": "front"},
+ {"id": "a4", "shot": "a4", "voice": "narrator", "gap": 0.2, "text": "Ang mahina at may sakit? Hindi nila kakayanin ang unahan.", "key": ["mahina", "kakayanin"], "scene": "front"},
+ {"id": "b1", "shot": "b1", "voice": "narrator", "gap": 0.4, "text": "At ang alpha? Galing 'yan sa pag-aaral sa mga lobong nakakulong.", "key": ["alpha", "nakakulong"], "scene": "alpha"},
+ {"id": "b2", "shot": "b2", "voice": "narrator", "gap": 0.2, "text": "Sa ligaw, pamilya ang grupo. Magulang at mga anak.", "key": ["pamilya", "anak"], "scene": "family"},
+ {"id": "b3", "shot": "b3", "voice": "narrator", "gap": 0.2, "text": "Ang siyentipikong nagpasikat ng salitang alpha, ilang taon nang sinusubukang bawiin ito.", "key": ["siyentipikong", "bawiin"], "scene": "alpha2"},
+ {"id": "c1", "shot": "c1", "voice": "narrator", "gap": 0.4, "text": "Ayon sa orihinal na caption, ang nangunguna sa litratong ito... ang inang lobo.", "key": ["orihinal", "inang"], "scene": "mother"},
+ {"id": "z1", "shot": "z1", "voice": "narrator", "gap": 0.4, "text": "Kaya kapag masyadong maganda ang aral para maging totoo, alamin mo muna. I-share mo sa naniwala dito.", "key": ["totoo", "i-share"], "scene": "end"}
+]
